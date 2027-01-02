@@ -1,0 +1,461 @@
+</br></br></br>
+
+
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+            <title>Statistik Pinjaman Pendidikan</title>
+    <meta name="description"
+          content="Pinjaman Pendidikan Tinggi:  cicilan ringan, tenor panjang & tanpa agunan. Pinjam di DANAdidik sekarang!"/>
+    <meta name="keywords" content="danadidik, danadidik.com, pinjaman pendidikan, pinjaman dana pendidikan,
+     pinjaman kuliah, teman kuliah, uang kuliah, kta mahasiswa, pinjaman mahasiswa, pinjaman dana tanpa bunga, pinjaman dana tanpa jaminan, pinjaman dana tanpa syarat, pinjaman online, pinjaman dana cepat cair, pinjaman dana murah, kta"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+<meta name="csrf-token" content="kYkCi5MlMzOzs2PxGNKrPE5KowwdTFxwnoInOOov">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!-- <title>DANAdidik - Pinjaman Pendidikan Pertama di Indonesia</title> -->
+
+<!-- Favicon -->
+<link rel="shortcut icon" href="assets/favicon.ico">        <!-- plugins css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- page plugins css -->
+
+<!-- core css -->
+<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/global.css">
+<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/main.css">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T8M7KS9');</script>
+<!-- End Google Tag Manager -->            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css"/>
+    <link rel="stylesheet" href="https://danadidik.id/assets/stylesheets/production/views/welcome/welcome.min.css">
+
+    <style media="screen">
+        .progress-bar-info {
+            background-color: #139fec;
+        }
+
+        .progress-bar-striped {
+            background-image: linear-gradient(45deg, rgba(255, 255, 255, .10) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, .10) 50%, rgba(255, 255, 255, .10) 75%, transparent 75%, transparent)
+        }
+    </style>
+            </head>
+    <body>
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8M7KS9"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-64144571-11"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'UA-64144571-11');
+        </script>
+
+        <!-- Animate (c) https://codepen.io/lukasoe/pen/MJVxpN  -->
+		<div id="pre-loading">
+			<svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+				<defs>
+					<filter id="goo">
+						<feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+						<feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 35 -10" result="goo" />
+						<feBlend in="SourceGraphic" in2="goo" operator="atop" />
+					</filter>
+				</defs>
+			</svg>
+
+			<h1 class="logo"><b>DANA<b>didik</h1>
+			<div class="loader">
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+			</div>
+		</div>        <nav class="navbar navbar-fixed-top active" role="navigation">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navigation-menu">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+
+					<a class="navbar-brand logo-white" href="https://danadidik.id">
+						<b>DANA</b>didik
+					</a>
+                    <img src="https://danadidik.id/assets/storages/images/branding/logo-ojk.png" width="160px" height="70px">
+				</div>
+
+        <div class="collapse navbar-collapse" id="navigation-menu">
+                <ul class="nav navbar-nav navbar-right nav-non-login-right">
+                                    <li>
+                        <a href="https://danadidik.id/daftar">Daftar</a>
+                    </li>
+
+                    <li>
+                        <a href="https://danadidik.id/login">Login</a>
+                    </li>
+                                <!-- Tidak jadi pakai cart
+                            <li class="cart visible-lg-block visible-md-block">
+                                <a href="https://danadidik.id/konfirmasi-investasi" >
+                                    <img src="https://danadidik.id/assets/storages/images/component/cart.png">
+                                    <span class="label label-danger" id="cart_result">1</span>
+                                </a>
+                            </li>
+                            -->
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="false">
+                                                    ID
+                            <img src="https://danadidik.id/assets/storages/images/component/id-ID.jpg" width="30" class="flag">
+                        
+                        <i
+                                class="fa fa-arrow-circle-o-down"></i></a>
+                    <ul class="dropdown-menu" style="min-width: 32px">
+
+                                                    <li>
+                                <a href="https://danadidik.id/setlocale/en" style="padding: 5px">
+                                    <img src="https://danadidik.id/assets/storages/images/component/EN.jpg" width="32"
+                                         class="flag">
+                                </a>
+                            </li>
+                        
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav navbar-nav navbar-left">
+                <li>
+                    <a href="https://danadidik.id/kampanye">Danai</a>
+                </li>
+
+                <li>
+                    <a href="daftar">Ajukan Dana</a>
+                </li>
+
+                <li>
+                    <a href="http://help.danadidik.id/">Pertanyaan</a>
+                </li>
+
+                <li>
+                    <a href="https://danadidik.id/temankuliah">Teman Kuliah</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+        
+<section class="white bg3" id="status-pinjaman">
+        <article class="container about-section">
+            <div class="row">
+                <div class="col-md-10 col-md-offset-1">
+                    <div class="status-pinjaman">
+                        <div class="table-responsive">
+                            <table  class="table">
+                                <tr>
+                                    <td><b>TKB90</b></td>
+                                    <td><b>94.42%</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>TWP90</b></td>
+                                    <td><b>5.58%</b></td> 
+                                </tr>
+                                <tr>
+                                    <td><b>Tingkat Bunga</b></td>
+                                    <td><b> 12 – 20% flat /per tahun (23 – 39% eff /per tahun)</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Tenor</b></td>
+                                    <td><b>2 tahun</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Pinjaman Pendidikan terbit (sejak berdiri)</b></td>
+                                    <td><b>Rp 2.493.700.201,-</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Pinjaman Pendidikan terbit (tahun ini)</b></td>
+                                    <td><b>Rp 460.700.000,-</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Total Outstanding Pinjaman</b></td>
+                                    <td><b>Rp 1.810.664.118,-</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Jumlah Akumulasi Borrower</b></td>
+                                    <td><b>398</b></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Jumlah Borrower Aktif</b></td>
+                                    <td><b>379</b></td>
+                                </tr>
+                            </table>
+                            <p class="text-capitalize"><b>Notes</b></p>
+                            <p class="text-capitalize"><b>TKB90</b> adalah ukurang tingkat keberhasilanpenelenggara Fintech P2P Lending dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari sejak tanggal jatuh tempo.</p>
+                            <p class="text-capitalize"><b>TWP90</b> adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+</section>
+
+<section class="white bg3" id="total-implementation">
+        <article class="container about-section">
+            <div class="row">
+                <div class="col-md-10 col-md-offset-1">
+                    <div class="implementation">
+                        <div id="total-implementation" align="center"><h3>Total Penyelenggaraan Edukasi dan Sosialisasi</h3></div></br>
+                        <div class="table-responsive">
+                            <table  class="table">
+                                <tr class="table">
+                                    <td><b>Nama Kota</b></td>
+                                    <td><b>Telah Terlaksana 2018</b></td>
+                                    <td><b>Telah Terlaksana 2019</b></td>
+                                    <td><b>Rencana 2019</b></td>
+                                </tr>
+                                <tr class="info">
+                                    <td>Jawa</td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td>Jakarta</td>
+                                    <td>1 Kali</td>
+                                    <td>6 Kali</td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td>Bandung</td>
+                                    <td>2 Kali</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td>Yogyakarta</td>
+                                    <td>1 Kali</td>
+                                    <td></td>
+                                    <td>1 Kali</td>
+                                </tr>
+                                <tr>
+                                    <td>Jawa Timur</td>
+                                    <td>1 Kali</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="info">
+                                    <td>Luar Jawa</td>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td>Bali</td>
+                                    <td>1 Kali</td>
+                                    <td></td>
+                                    <td>1 Kali</td>
+                                </tr>
+                                <tr>
+                                    <td>Sumatera Selatan</td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>1 Kali</td>
+                                </tr>
+                                <tr>
+                                    <td>Lampung</td>
+                                    <td></td>
+                                    <td></td>
+                                    <td>1 Kali</td>
+                                </tr>
+                                <tr class="warning">
+                                    <td>Total</td>
+                                    <td>7 Kali</td>
+                                    <td>6 Kali</td>
+                                    <td>4 Kali</td>
+                                </tr>
+                                <tr class="danger">
+                                    <td>Grand Total</td>
+                                    <td>7 Kali</td>
+                                    <td>13 Kali</td>
+                                    <td>17 Kali</td>
+                                </tr>
+                        </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+
+  
+
+        <footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+						<p><span style="letter-spacing: 0.2px;">DISCLAIMER RISIKO:</span><br></p><p>1.<span style="white-space:pre">	</span>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p><p>2.<span style="white-space:pre">	</span>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p><p>3.<span style="white-space:pre">	</span>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p><p>4.<span style="white-space:pre">	</span>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</p><p>5.<span style="white-space:pre">	</span>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</p><p>6.<span style="white-space:pre">	</span>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p><p>7.<span style="white-space:pre">	</span>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</p><p>8.<span style="white-space:pre">	</span>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</p><p>9.<span style="white-space:pre">	</span>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p><p>PT Pasar Dana Teknologi merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing&nbsp; sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p><p>Isi dan materi yang tersedia pada situs DANAdidik dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p><p>Pendanaan dan pinjaman yang ditempatkan di rekening&nbsp;<span style="letter-spacing: 0.2px;">DANAdidik&nbsp;</span>adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p><p><br></p><p><span style="letter-spacing: 0.2px;">DANAdidik.id adalah situs penggalangan dana (crowdfunding) untuk pinjaman pendidikan tinggi, yang dijalankan oleh PT Pasar Dana Teknologi, dengan bekerja sama dengan Yayasan Dana Abadi Pelajar. Dana Abadi Pendidikan (atau disebut juga dana bergilir) dapat terus menerus membantu mahasiswa-mahasiswi Indonesia.</span></p><p><span style="letter-spacing: 0.2px;">Blog </span><a href="http://dianarima360.blogspot.com" target="_blank">dianarima360.blogspot.com</a><span style="letter-spacing: 0.2px;">&nbsp;tidak terafiliasi dengan DANAdidik</span></p><p><br></p><p>
+</p>
+					</div>
+
+					<div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<h5 class="title"><b>Take Action</b></h5>
+							<ul>
+								<li>
+									<a href="https://danadidik.id/kampanye">Donasi</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/kampanye">Donasi semua #AnakDidik</a>
+								</li>
+								<li>
+									<a href="daftar">For Corporation/CSR</a>
+								</li>
+								<li>
+									<a href="daftar">Ajukan Dana Pendidikan</a>
+								</li>
+								<li>
+									<a href="temankuliah">Teman Kuliah</a>
+								</li>
+							</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<h5 class="title"><b>Info Lainnya</b></h5>
+							<ul>
+							    <li>
+									<a href="http://help.danadidik.com/">Pertanyaan Umum - FAQ</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/tentang-kami">Tentang Kami</a>
+								</li>
+								<!-- <li>
+								    <a href="http://danadidik.com/zakat">Zakat & Wakaf</a>
+								</li> -->
+								<li>
+									<a href="http://danadidikabadi.org/">Yayasan Dana Abadi Pelajar</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/syarat-ketentuan">Syarat Ketentuan</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/kebijakan-privasi">Kebijakan Privasi</a>
+								</li>
+								<li>
+									<a href="stats_pinjamanpendidikan">Statistik Pinjaman Pendidikan</a>
+								</li>
+							</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<ul class="address">
+							<h5 class="title"><b>Contact Us</b></h5>
+									<li>info@danadidik.id</li>
+									<li>0811-177-430 / 021-7179-4288</li>
+								</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<div>
+								<ul class="address">
+									<li><h5 class="title"></h5></li>
+									<li></li>
+								</ul>
+							</div>
+							<div>
+								<ul class="address">
+									<li><h5 class="title">PT Pasar Dana Teknologi</h5></li>
+									<li>Jl. Bangka XIA No. 30 Pela Mampang. Mampang Prapatan Jakarta Selatan 12720, Indonesia</li>
+								</ul>
+							</div>
+						</div>
+				 	</div>
+
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+						<div class="text-block">
+							<h5 data-block="left">&copy; 2019 DANAdidik All rights reserved</h5>
+							<h5 data-block="right">
+								PT. Pasar Dana Teknologi telah terdaftar dan diawasi oleh
+								<img src="https://danadidik.id/assets/storages/images/branding/branding-ojk.png">
+							</h5>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>    	
+    	<!-- plugins js -->
+<script type="text/javascript" src="https://danadidik.id/assets/frontend/js/jquery.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<!-- endbuild -->
+
+<!-- build:js assets/js/app.min.js -->
+<!-- core js -->
+<script src="https://danadidik.id/js/app.js"></script>
+
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '609121512892330');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=609121512892330&ev=PageView&noscript=1"/>
+  </noscript>
+<!-- End Facebook Pixel Code -->
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/5b472a534af8e57442dc91a6/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->    	    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <script>
+        $(document).ready(function ($) {
+            $("#pre-loading").show();
+        });
+        $(window).load(function () {
+            $('#pre-loading').fadeOut();
+        });
+    </script>
+    <script src="https://danadidik.id/assets/frontend/js/welcome.min.js"></script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/5b472a534af8e57442dc91a6/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+            </body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+     <title>KFUND | Platform P2P Indonesia</title>
+
+    <!-- Styles -->
+    <link href="../assets/css/page.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="../assets/img/kfund-favicon.png">
+    <link rel="icon" href="../assets/img/kfund-favicon.png">
+  </head>
+
+  <body>
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-stick-dark" data-navbar="sticky">
+      <div class="container">
+
+        <div class="navbar-left">
+          <button class="navbar-toggler" type="button">&#9776;</button>
+          <a class="navbar-brand" href="../index.html">
+            <img class="logo-dark" src="../assets/img/logo-dark.png" alt="logo">
+            <img class="logo-light" src="../assets/img/logo-light.png" alt="logo">
+          </a>
+        </div>
+
+         <section class="navbar-mobile">
+          <nav class="nav nav-navbar ml-auto">
+          
+          
+             <a class="nav-link" href="..">Home</a>
+            <a class="nav-link" href="../pendanaan">Pendanaan</a>
+             <a class="nav-link" href="../peminjam">Peminjam</a>
+              <a class="nav-link" href="../page/about.html">Tentang Kami</a>
+            <a class="nav-link" href="../#download">Download</a>
+            <a class="nav-link" href="../#contact">Contact</a>
+          </nav>
+        </section>
+
+      
+
+      </div>
+    </nav><!-- /.navbar -->
+
+
+    <!-- Header -->
+    <header class="header" style="background-image: linear-gradient(135deg, #f9f7ff 0%, #fff 50%, #f6f3ff 100%); padding-top: 90px; padding-bottom:30px;">
+       
+<section id="download" class="section bg-fixed py-10" style="background-image: url(https://koinworks.com/assets/bg-borrow-e7bf6fe83241770a74b2470dd0daa2d1.jpg);padding-bottom: 6rem !important;padding-top: 6rem !important;" >
+    
+     <h1 style="text-align: center;padding-bottom: 30px;font-weight: 500;font-family: 'Helvetica', sans-serif;">Jenis Pinjaman <b>di Kfund</b></h1>
+        <div class="container">
+            
+          <div class="row">
+            <div class="col-md-6 col-xl-4 mx-auto">
+             <a href="../">
+              
+              <div class="section-dialog bg-dark text-white text-center" style="background-color: rgba(255,255,255,0.82) !important; margin-bottom: 20px;">
+        
+                 <i class="icon-hover hidden-sm"></i>
+              <img src="https://koinworks.com/assets/kb_color-a6d302f31f7a524299cd8e5a9405959f.png" class="img-responsive visible-sm">
+                <h4 class="mb-5" style="color: black;">Dana <strong>Talangan</strong></h4>
+             
+
+
+              </div>
+               </a>
+            </div>
+            
+             <div class="col-md-6 col-xl-4 mx-auto">
+            <a href="../">
+              
+              <div class="section-dialog bg-dark text-white text-center" style="background-color: rgba(255,255,255,0.82) !important; margin-bottom: 20px;">
+         
+                 <i class="icon-hover hidden-sm"></i>
+              <img src="https://koinworks.com/assets/kp_color-51e794bfdf172ca5df482ea29d288057.png" class="img-responsive visible-sm">
+                <h4 class="mb-5" style="color: black;">Dana <strong>Cepat</strong></h4>
+             
+
+
+              </div>
+                </a>
+            </div>
+             
+           
+              <div class="col-md-6 col-xl-4 mx-auto">
+            <a href="../">
+              
+              <div class="section-dialog bg-dark text-white text-center" style="background-color: rgba(255,255,255,0.82) !important; margin-bottom: 20px;">
+         
+                 <i class="icon-hover hidden-sm"></i>
+              <img src="https://koinworks.com/assets/ks_color-034a3e26a9bf7aa78cbdd66adba34b31.png" class="img-responsive visible-sm">
+                <h4 class="mb-5" style="color: black;">Dana <strong>Langganan</strong></h4>
+             
+
+
+              </div>
+                </a>
+            </div>
+            
+            
+          </div>
+        </div>
+      </section>
+
+
+    </header><!-- /.header -->
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+
+<section class="section">
+        <div class="container">
+          <div class="row gap-y align-items-center">
+<h2 style="color: #14617a;text-align: center;">Manfaat Untuk <strong>Peminjam</strong></h2>
+              <hr style="width: 100%;">
+           <div class="col-lg-6 mb-7 mb-lg-0">
+              <div class="video-btn-wrapper mt-2">
+                <img class="shadow-4 rounded-lg" src="../assets/img/thumb/29.jpg" alt="watch a video">
+                <a class="btn btn-circle btn-xl btn-info" href="https://www.youtube.com/watch?v=ah4pcPbRi2M" data-provide="lightbox"><i class="fa fa-play"></i></a>
+              </div>
+            </div>
+
+
+            <div class="col-md-6 col-lg-6 mx-auto" style="text-align: justify;">
+            
+              
+              <p>Target utama KFUND adalah pengusaha Mikro yang belum tersentuh layanan perbankan konvensional, hal ini berarti membuka peluang bagi para pelaku usaha mikro dan Kecil mendapatkan akses pembiayaan yang lebih mudah dan cepat. Dengan Riwayat pinjaman yang baik di KFUND, kami berharap dapat dijadikan referensi bagi para Peminjam  dalam mendapatkan pembiayaan lebih besar dari bank atau lembaga keuangan lainnya di masa depan.</p>
+              
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+<section class="section" style="padding-bottom: 3rem;padding-top: 3rem;">
+        <div class="container" style="background: #fff;border-radius: 5px;padding-top: 2rem;box-shadow: 0 0 9px 1px rgba(0,0,0,.1);">
+          <header class="section-header">
+            <h2 style="color: #14617a;"><strong style='font-weight: 700;font-size: 2rem;font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";'> Persyaratan Minimum
+            </strong></h2>
+           
+          </header>
+
+          <div class="row gap-y text-center">
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="https://danabijak.com/images/landing/indonesia-citizen.png" alt="..."></p>
+              <h5>Warga Negara Indonesia</h5>
+              
+            </div>
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="https://danabijak.com/images/landing/age-21.png" alt="..."></p>
+              <h5> Usia 21 hingga 60 Tahun</h5>
+             
+            </div>
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="https://danabijak.com/images/landing/income.png" alt="..."></p>
+              <h5>Bekerja atau berpenghasilan</h5>
+             <p>(Pekerja swasta & PNS) </p>
+            </div>
+           
+          </div>
+          
+          
+
+        </div>
+      </section>
+
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Featured articles
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+      <section id="how-it-works" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2 style="color: #14617a;">
+            Mulai <strong>Pinjaman</strong>
+            Dengan beberapa Langkah Mudah
+            </h2>
+            <hr >
+           
+          </header>
+
+
+          <div class="row">
+
+
+            <div class="col-lg-5 mx-auto">
+              <ol class="step">
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">1</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Daftar</strong></h5>
+                    <p>Download Aplikasi KFUND dari Google Playstore/ IOS App Store</p>
+                  </div>
+                </li>
+
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">2</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Ajukan Pinjaman Online</strong></h5>
+                    <p>Anda dapat menyelesaikan proses pendaftaran hanya dalam waktu 15 menit</p>
+                  </div>
+                </li>
+
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">3</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Pra - Persetujuan</strong></h5>
+                    <p>Kami akan memberitahukan tingkat suku bunga pinjaman Anda</p>
+                  </div>
+                </li>
+                
+             
+                
+              </ol>
+            </div>
+            
+             <div class="col-lg-5 mx-auto">
+              <ol class="step">
+                 <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">4</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Unggah Dokumen</strong></h5>
+                    <p>Unggah semua dokumen yang dibutuhkan untuk pengajuan pinjaman Anda</p>
+                  </div>
+                </li>
+                
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">5</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Proses Pendanaan</strong></h5>
+                    <p>Setiap Pendana dapat mulai mendanai untuk memenuhi pinjaman Anda</p>
+                  </div>
+                </li>
+                
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">6</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h5><strong>Pinjaman Dicairkan</strong></h5>
+                    <p>Dana Pinjaman akan dicairkan ke rekening bank yang Anda tunjuk</p>
+                  </div>
+                </li>
+                
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+ <!-- Header -->
+      <header class="header half-fullscreen" style="background-image: url(http://kfund.id/tes/assets/img/kfundd.png);">
+        <div class="container text-center">
+          <div class="row align-items-center h-100">
+            <div class="col-md-12">
+
+              <h1>
+             <b> Ajukan Pinjaman Online Sekarang
+                </b></h1>
+                
+             <p class="col-md-8 col-lg-6 mx-auto" style="font-weight: 500;"> Jangan ragu untuk mengajukan pinjaman online di Kfund sekarang juga. Mulai dari kebutuhan Pinjaman Bisnis, Kesehatan, maupun Pendidikan</p>
+              <br><br>
+              <a class="btn btn-lg btn-label px-7" href="#demo" style="background-color: #14617a;color: white;">Ajukan Pinjaman</a>
+
+            </div>
+          </div>
+        </div>
+      </header><!-- /.header -->
+
+
+
+    </main><!-- /.main-content -->
+
+
+
+    <footer class="footer" style="background-color: #103353;">
+        <div class="container text-center">
+
+
+          <h6 class="small" style="color: white;">Perlu Bantuan? Hubungi (021)-293278996 atau kirim email ke cs@kfund.id
+               <br> Hari Senin sampai Jumat 09:00-18:00 (GMT +7) </h6>
+
+        </div>
+      </footer>
+
+    <footer class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8 col-lg-8 mx-auto">
+
+              <div class="nav nav-bold nav-uppercase nav-center">
+                <a class="nav-link" href="../">Karir</a>
+              <a class="nav-link" href="../pendanaan">Blog</a>
+               <a class="nav-link" href="../peminjam">Syarat & Ketentuan</a>
+              <a class="nav-link" href="page/about.html">Kebijakan Privasi</a>
+              <a class="nav-link" href="../block/faq.html">FAQ</a>
+              </div>
+
+              
+
+              <div class="col-12 text-center">
+              <br>
+              <small>©Kfund 2019. All Rights Reserved. PT. Kinerja Simpan Pinjam Indonesia 
+</small>
+            </div>
+
+            </div>
+          </div>
+        </div>
+      </footer>
+
+
+ <!-- Footer -->
+      <footer class="footer py-7" style="text-align: justify;font-size: 12px;">
+        <div class="container">
+          <div class="row gap-y">
+
+            <div class="col-100% col-md">
+              <h6 class="mb-4"><strong>Perhatian :</strong></h6>
+              <ol>	
+              
+                <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi (“Fintech Lending”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+              <li>Resiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+              <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+              <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+              <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+              <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+              
+              <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+              
+              <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+              <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+              
+              </ol>
+             
+            </div>
+
+
+        
+
+          </div>
+        </div>
+      </footer><!-- /.footer -->
+
+    <!-- Scroll top -->
+    <button class="btn btn-circle scroll-top" style="background-color: #14617a;color: white;"><i class="fa fa-angle-up"></i></button>
+
+
+    <!-- Scripts -->
+    <script src="../assets/js/page.min.js"></script>
+    <script src="../assets/js/script.js"></script>
+
+  </body>
+</html>

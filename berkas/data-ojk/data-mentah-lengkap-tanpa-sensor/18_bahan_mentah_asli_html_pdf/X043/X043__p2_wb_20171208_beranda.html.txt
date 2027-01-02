@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html class="no-js">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Syarfi</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+        
+        <!-- Fonts -->
+        <!-- Lato -->
+        <link href='http://fonts.googleapis.com/css?family=Lato:400,300,700' rel='stylesheet' type='text/css'>
+        <link rel="stylesheet" href="http://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+
+        <!-- CSS -->
+
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+        <link rel="stylesheet" href="css/owl.carousel.css">
+        <link rel="stylesheet" href="css/animate.css">
+        <link rel="stylesheet" href="css/main.css">
+        <!-- Responsive Stylesheet -->
+        <link rel="stylesheet" href="css/responsive.css">
+    </head>
+
+    <body id="body">
+	    <section id="hero-area">
+	        <div class="container">
+	            <div class="row">
+					<center><img src="images/logo.png" style="height:200px; width:200px;"></center>
+	                <div class="col-md-6">
+	                    <div class="block">
+	                        <h3 style="color:white;" class="wow fadeInDown">Bismillah</h1>
+							<h1 class="wow fadeInDown">Coming Soon</h1>
+	                        <p class="wow fadeInDown" data-wow-delay="0.3s">“Dan Allah telah menghalalkan jual beli dan mengharamkan riba.”<br>[Al-Baqarah: 275]</p>
+	                        <div class="wow fadeInDown" data-wow-delay="0.3s">
+	                        	<div class="form-group">
+                                <input type="text" class="form-control" placeholder="Enter Your Email Address">
+								<!--	<button class="btn btn-default btn-submit" type="submit">Get Notified</button>-->
+								<a class="btn btn-default btn-home" role="button">Subscribe</a>
+								</div>
+	                        </div>
+							<p class="social">
+							<a  style="color:white; padding:5px;" href="https://www.facebook.com/Syarfi-472466949792782/" title="" class="facebook">
+								<i class="fa fa-facebook"></i>
+							</a>
+							<a  style="color:white; padding:5px;" href="https://twitter.com/Syarfi_ID" title="" class="twitter">
+								<i class="fa fa-twitter"></i>
+							</a>
+							<a  style="color:white; padding:5px;" href="https://www.instagram.com/syarfi.id/" title="" class="instagram">
+								<i class="fa fa-instagram"></i>
+							</a>
+							<a  style="color:white; padding:5px;" href="https://www.linkedin.com/company/13390913/" title="" class="linkedin">
+								<i class="fa fa-linkedin"></i>
+							</a>
+							</p>
+	                    </div>
+	                </div>
+	                <div class="col-md-6 wow zoomIn">
+	                    <div class="block">
+	                        <div class="counter text-center">
+	                            <ul id="countdown_dashboard">
+	                                <li>
+	                                    <div class="dash days_dash">
+	                                        <div id="day" class="digit"></div>
+	                                        <span class="dash_title">Days</span>
+	                                    </div>
+	                                </li>
+	                                <li>
+	                                    <div class="dash hours_dash">
+	                                        <div id="hour" class="digit"></div>
+	                                        <span class="dash_title">Hours</span>
+	                                    </div>
+	                                </li>
+	                                <li>
+	                                    <div class="dash minutes_dash">
+	                                        <div id="minute" class="digit"></div>
+	                                        <span class="dash_title">Minutes</span>
+	                                    </div>
+	                                </li>
+	                                <li>
+	                                    <div class="dash seconds_dash">
+	                                        <div id="second" class="digit"></div>
+	                                        <span class="dash_title">Seconds</span>
+	                                    </div>
+	                                </li>
+	                            </ul>
+	                        </div>
+	                    </div>
+	                </div>
+	            </div><!-- .row close -->
+	        </div><!-- .container close -->
+	    </section><!-- header close -->
+		
+   <script>
+// Set the date we're counting down to
+	var countDownDate = new Date("Dec 15, 2017 09:30:00").getTime();
+
+// Update the count down every 1 second
+	var x = setInterval(function() {
+
+    // Get todays date and time
+    var now = new Date().getTime();
+    
+    // Find the distance between now an the count down date
+    var distance = countDownDate - now;
+    
+    // Time calculations for days, hours, minutes and seconds
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+	var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+    // Output the result in an element with id="demo"
+    document.getElementById("day").innerHTML = days ;
+    document.getElementById("hour").innerHTML = hours ;
+    document.getElementById("minute").innerHTML = minutes ;
+    document.getElementById("second").innerHTML = seconds ;
+
+    
+    // If the count down is over, write some text 
+    if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("demo").innerHTML = "EXPIRED";
+    }
+}, 1000);
+</script>
+
+
+
+
+        <!-- Js -->
+        <script src="js/vendor/modernizr-2.6.2.min.js"></script>
+        <script src="js/vendor/jquery-1.10.2.min.js"></script>
+        <script src="https://maps.googleapis.com/maps/api/js?sensor=false"></script>
+        <script src="js/jquery.lwtCountdown-1.0.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/jquery.validate.min.js"></script>
+        <script src="js/jquery.form.js"></script>
+        <script src="js/jquery.nav.js"></script>
+        <script src="js/jquery.sticky.js"></script>
+        <script src="js/plugins.js"></script>
+        <script src="js/wow.min.js"></script>
+        <script src="js/main.js"></script>
+        
+    </body>
+</html>

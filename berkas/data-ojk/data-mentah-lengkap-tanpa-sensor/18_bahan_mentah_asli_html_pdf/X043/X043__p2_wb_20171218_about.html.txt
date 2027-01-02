@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Syarfi Teknologi Finansial</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="" />
+<!-- css -->
+<link href="css/bootstrap.min.css" rel="stylesheet" />
+<link href="css/fancybox/jquery.fancybox.css" rel="stylesheet"> 
+<link href="css/flexslider.css" rel="stylesheet" />
+<link href="css/style.css" rel="stylesheet" />
+ 
+<!-- HTML5 shim, for IE6-8 support of HTML5 elements -->
+<!--[if lt IE 9]>
+      <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+
+</head>
+<body>
+<div id="wrapper">
+	<!-- start header -->
+		<header>
+        <div class="navbar navbar-default navbar-static-top">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                  <a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="logo"/></a>
+                </div>
+                <div class="navbar-collapse collapse ">
+                    <ul class="nav navbar-nav">
+                        <li><a href="index.html">Beranda</a></li> 
+                       	<li class="active"><a href="about.html">Tentang Kami</a></li>	 
+						<!--<li><a href="produk.html">Produk Kami</a></li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="berita.html">Berita</a></li>-->
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+	</header><!-- end header -->
+	<section id="inner-headline">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12">
+				<h2 class="pageTitle">About Us</h2>
+			</div>
+		</div>
+	</div>
+	</section>
+	<section id="content">
+	<section class="section-padding">
+		<div class="container">
+			<div class="row showcase-section">
+				<div class="col-md-6">
+					<img src="img/team.jpg" alt="showcase image">
+				</div>
+				<div class="col-md-6">
+					<div class="about-text">
+						<h3>Sekilas Tentang Perusahaan</h3>
+						<p>PT Syarfi Teknologi Finansial (Syarfi), berlokasi di Menara MTH, lantai 10, Suite 1008, JL. MT Haryono Kay.23, Jakarta Selatan, syarfi adalah perusahaan swasta yang mengkhususkan pada layanan Peer-to-Peer Lending dan berbasis Syariah.</p>
+						 <p>Dengan tagline "Your Islamic Crowdfunding" Syarfi mencoba menghubungkan antara investor dari berbagai negara dan masyarakat Indonesia yang membutuhkan dana untuk pembiayaan yang baik, pembiayaan layanan dan pembiayaan usaha di Indonesia, baik untuk satu individu atau perusahaan bisnis.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="container">
+		<div class="about">
+			<div class="row">
+							<div class="col-md-4">
+								<!-- Heading and para -->
+								<div class="block-heading-two">
+									<h3><span>VISI</span></h3>
+								</div>
+								<p>Menjadi perusahaan kelas dunia di bidang teknologi keuangan berbasis syariah</p>
+							</div>
+							<div class="col-md-4">
+								<div class="block-heading-two">
+									<h3><span>MISI</span></h3>
+								</div>		
+								<!-- Accordion starts -->
+								<div class="panel-group" id="accordion-alt3">
+								 <!-- Panel. Use "panel-XXX" class for different colors. Replace "XXX" with color. -->
+								  <div class="panel">	
+									<!-- Panel heading -->
+									 <div class="panel-heading">
+										<h4 class="panel-title">
+										  <a data-toggle="collapse" data-parent="#accordion-alt3" href="#collapseOne-alt3">
+											<i class="fa fa-angle-right"></i> Untuk memanusiakan layanan keuangan.
+										  </a>
+										</h4>
+									 </div>
+									 </div>
+								  <div class="panel">
+									 <div class="panel-heading">
+										<h4 class="panel-title">
+										  <a data-toggle="collapse" data-parent="#accordion-alt3" href="#collapseTwo-alt3">
+											<i class="fa fa-angle-right"></i> Menyediakan prosedur sederhana untuk memenuhi kebutuhan pelanggan.
+										  </a>
+										</h4>
+									 </div>
+									 </div>
+								  <div class="panel">
+									 <div class="panel-heading">
+										<h4 class="panel-title">
+										  <a data-toggle="collapse" data-parent="#accordion-alt3" href="#collapseThree-alt3">
+											<i class="fa fa-angle-right"></i> Menyampaikan pelayanan terbaik melalui peningkatan kwalitas terus menerus dalam semua aspek oprasional.
+										  </a>
+										</h4>
+									 </div>
+									
+								  </div>
+								  <div class="panel">
+									</div>
+								</div>
+								<!-- Accordion ends -->
+								
+							</div>
+							
+							<div class="col-md-4">
+								<div class="block-heading-two">
+									<h3><span>NILAI</span></h3>
+								</div>								
+								<p>Ibadah</P>
+								<P>Kepercayaan</P>
+								<P>Kebahagiaan</P>
+							</div>
+								</div>
+							</div>
+						</div>
+					</div>
+									
+				</div>
+	</section>
+	<footer>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3 col-sm-3">
+				<div class="widget">
+					<h5 class="widgetheading">Kontak Kami</h5>
+					<ul class="link-list">
+						<li><a href="#">Pembiayaan Barang</a></li>
+						<li><a href="#">Pembiayaan Jasa</a></li>
+						<!-- <li><a href="#">Privacy policy</a></li>
+						<li><a href="#">Career</a></li> -->
+						<li><a href="contact.html">Kontak Kami</a></li>
+					</ul>
+					<!--<address>
+					<strong>Bootstrap company Inc</strong><br>
+					JC Main Road, Near Silnile tower<br>
+					 Pin-21542 NewYork US.</address>
+					<p>
+						<i class="icon-phone"></i> (123) 456-789 - 1255-12584 <br>
+						<i class="icon-envelope-alt"></i> email@domainname.com
+					</p> -->
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-3">
+				<div class="widget">
+					<h5 class="widgetheading">Bergabung Dengan Kami</h5>
+					<ul class="link-list">
+						<li><a href="#">Mulai Berinvestasi</a></li>
+						<li><a href="#">Raih Bantuan</a></li>
+						<li><a href="#">Menjadi Pertner Kami</a></li>
+						</ul>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-3">
+				<div class="widget">
+					<h5 class="widgetheading">Navigasi</h5>
+					<ul class="link-list">
+						<li><a href="index.html">Beranda</a></li>
+						<li><a href="about.html">Tentang Kami</a></li>
+						<!--<li><a href="#">FAQ</a></li>
+						<li><a href="#">Blog</a></li>
+						<li><a href="#">Berita</a></li> -->
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="sub-footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6">
+					<div class="copyright">
+						<p>
+							<span>PT Syarfi Teknologi Finansial. Hak cipta dilindungi undang-undang. Syarfi dan logo Syarfi adalah merek dagang PT Syarfi Teknologi Finansial.
+							</span><a href="http://webthemez.com/free-bootstrap-templates/" target="_blank">PT Syarfi Teknologi Finansial, Menara MTH - 10th Floor, Suite 1008
+							Jl. MT Haryono Kav.23, Jakarta 12820
+							Tel : +62 21 8378-2337, Fax : +62 21 8378-2338
+							www.syarfi.id</a>
+						</p>
+					</div>
+				</div>
+				<div class="col-lg-6">
+					<ul class="social-network">
+						<li><a href="https://www.facebook.com/Syarfi-472466949792782/" data-placement="top" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="https://twitter.com/Syarfi_ID" data-placement="top" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+						<li><a href="https://www.linkedin.com/company/13390913/" data-placement="top" title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+						<li><a href="https://www.instagram.com/syarfi.id/" data-placement="top" title="instagram"><i class="fa fa-instagram"></i></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	</footer>
+</div>
+<a href="#" class="scrollup"><i class="fa fa-angle-up active"></i></a>
+<!-- javascript
+    ================================================== -->
+<!-- Placed at the end of the document so the pages load faster -->
+<script src="js/jquery.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.pack.js"></script>
+<script src="js/jquery.fancybox-media.js"></script> 
+<script src="js/jquery.flexslider.js"></script>
+<script src="js/animate.js"></script>
+<!-- Vendor Scripts -->
+<script src="js/modernizr.custom.js"></script>
+<script src="js/jquery.isotope.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/animate.js"></script>
+<script src="js/custom.js"></script>
+</body>
+</html>

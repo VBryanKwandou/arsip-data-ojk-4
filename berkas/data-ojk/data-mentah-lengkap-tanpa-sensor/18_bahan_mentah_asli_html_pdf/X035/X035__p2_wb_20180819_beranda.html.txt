@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=9,IE=8,IE=7,IE=6,IE=edge,chrome=1">
+        <meta http-equiv="content-language" content="en-id" />
+        <meta http-equiv="cache-control" content="cache" />
+        <meta http-equiv="pragma" content="cache" />
+        <title>Qreditt.com | A Peer-to-Peer Lending Market Place</title>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <meta name="description" content="Qreditt.com | Peer-to-Peer Lending Market Place, Qreditt adalah pionir layanan pinjam meminjam dana yang bersifat jangka
+              pendek melalui mekanisme lelang langsung antar Peminjam (Borrower)
+              dan Pemberi Pinjaman (Lender) sehingga menghasilkan kesepakatan
+              bunga pinjaman yang adil untuk Peminjam namun tetap menguntungkan
+              bagi Pemberi Pinjaman" />
+
+        <meta name="keywords" content="Qreditt.com | Peer-to-Peer, Lending, Market, Place" />
+        <meta name="rating" content="general" />
+        <meta name="copyright" content="Qreditt.com" />
+        <meta name="author" content="Qreditt.com" />
+        <meta name="distribution" content="global" />
+        <meta name="robots" content="index,follow" />
+        <meta name="search engines" content="Aeiwi, Ask, Alexa, AllTheWeb, AltaVista, AOL Netfind, Anzwers, Baidu, Go, Google, HotBot, InfoMak, Kanoodle, Lycos, MasterSite, National Directory, Northern Light, SearchIt, SimpleSearch, Teoma, WebsMostLinked, WebTop, What-U-Seek, AOL, Yahoo, WebCrawler, Googlebot, MSN, Bing, Yahoobot, Bingbot" />
+        <meta name="expires" content="never"/>
+        <meta property="og:site_name" content="Qreditt.com" />
+        <meta property="og:title" content="Qreditt.com | Peer-to-Peer Lending Market Place" />
+        <meta property="og:type" content="website" />
+        <meta property="og:description" content="Qreditt.com | Peer-to-Peer Lending Market Place" />
+        <meta property="og:image" content="https://qreditt.com/assets/img/icons/favicon.png" />
+        <meta name="msapplication-TileColor" content="#f8f8f8">
+        <meta name="theme-color" content="#f8f8f8">
+        <link rel="canonical" href="http://qreditt.com/"/>
+        <link rel="publisher" href="https://plus.google.com/101784965745253650599">
+        <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
+        <link rel="dns-prefetch" href="//www.google-analytics.com" />
+        <link rel="dns-prefetch" href="//www.facebook.com">
+        <link rel="dns-prefetch" href="//connect.facebook.net">
+        <link rel="dns-prefetch" href="//scontent.xx.fbcdn.net">
+        <link rel="stylesheet" href="https://qreditt.com/assets/css/notification.css?time=0.94894500 1534673345">
+        <link rel="stylesheet" href="https://qreditt.com/assets/css/jquery.bxslider.css?time=0.94895300 1534673345">
+        <link rel="stylesheet" href="https://qreditt.com/assets/ltestyle/plugins/datepicker/datepicker3.css?time=0.94895700 1534673345">
+
+
+        <link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/bootstrap.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/bootstrap-dropdown-multilevel.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/style.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/simple-sidebar.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/style_1.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/font-awesome.css?time=1534673345" /><link rel="stylesheet" type="text/css" href="https://qreditt.com/assets/css/front_cms_css.css?time=1534673345" /><script type="text/javascript" src="https://qreditt.com/assets/js/jquery-1.9.1.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/bootstrap.min.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/bootstrap-dropdown-multilevel.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/general.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/form_ajax.plugin.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/autocomplete.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/amcharts/amcharts.js?time=1534673345"></script><script type="text/javascript" src="https://qreditt.com/assets/js/front_cms_js.js?time=1534673345"></script>        <script src="https://qreditt.com/assets/ltestyle/plugins/datepicker/bootstrap-datepicker.js"></script>
+        <script src="https://qreditt.com/assets/js/jquery.bxslider.js"></script>
+
+        <script type="text/javascript">
+            var BASE_URL = 'https://qreditt.com/';
+
+
+
+        </script>
+
+        <style type="text/css" >
+            @media print{
+                * { -webkit-print-color-adjust: exact; }
+            }
+            [title] {
+                position: inherit;
+            }
+        </style>
+
+        <link rel="shortcut icon" href="https://qreditt.com/assets/img/icons/favicon.png?_=1534673345"/>
+        <link rel="search" type="application/opensearchdescription+xml" href="https://qreditt.com/osd.xml" title="Qreditt" />
+
+    </head>
+    <body>
+
+        <div class="ref-link" id="TopOfPage" itemscope="itemscope" itemtype="http://schema.org/WebPage">
+
+
+
+<div class="scallar-frame">
+    <div class="frame_header_content_front">
+
+        <div class="center_logo_content_front">
+            <a href="https://qreditt.com/">
+                <i class="sprite-logo-qreditt-top"></i>
+            </a>
+        </div>
+
+        <div class="header_col_custom_full_width">
+
+            <div class="content_left">
+                <!--<img class="phone_image_front_left" src="https://qreditt.com/assets/img/icons/hp.gif?time=1534673345" alt="A Peer-to-Peer Lending Market Place on Google Play & Apple Store" />-->
+                <!--<img class="phone_image_front_left" src="https://qreditt.com/assets/img/icons/hp_new.png?time=1534673345" alt="A Peer-to-Peer Lending Market Place on Google Play & Apple Store" />-->
+                <!--<img class="phone_image_front_left" src="https://qreditt.com/assets/img/icons/hp_490.png?time=1534673345" alt="A Peer-to-Peer Lending Market Place on Google Play & Apple Store" />-->
+                <img class="phone_image_front_left" src="https://qreditt.com/assets/img/icons/hp_470.png?time=1534673345" alt="A Peer-to-Peer Lending Market Place on Google Play & Apple Store" />
+            </div>
+            <div class="content_right content_front_right">
+                <h1 class="heading_1_front_right">A Peer-to-Peer Lending Market Place</h1>
+                <h3 class="heading_3_front_right">Qreditt adalah salah satu pionir layanan <i>peer-to-peer lending</i> berbasis teknologi
+                    finansial yang menyalurkan dana dari Pemberi Pinjaman kepada masyarakat
+                    berpotensi melalui sinergi bersama mitranya yang berupa lembaga keuangan
+                    mikro untuk ikut mendukung pertumbuhan ekonomi Indonesia dan membentuk
+                    dunia keuangan yang lebih inklusif.
+                </h3>
+                <h3 class="heading_3_front_right_download">
+                    Download now 
+                </h3>
+                <div class="frame_link_header">
+                    <a target="_blank" href="https://play.google.com/store/apps/details?id=com.qreditt2" class="link_download_header_left">
+                        <i class="sprite-logo-play-store"></i>
+                    </a>
+                    <a target="_blank" href="https://itunes.apple.com/id/app/qreditt/id1320729354?mt=8"  class="link_download_header_right">
+                        <i class="sprite-logo-apple-store"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="center_scrolldown_content_front">
+            <a class="scroll_to_next_div" href="#schema_area">
+                <i class="sprite-scrolldown"></i>
+                <p>Scroll Down</p>
+            </a>
+        </div>
+
+    </div>
+
+
+    <div class="frame_bottom_content_front bg_presentase">
+        <div class="title_center_schema_front">
+            <h1>SKEMA TRANSAKSI PINJAM MEMINJAM DANA</h1>
+        </div>
+        <div class="child_grid_success_condition_old inline-block">
+            <div class="col-lg-6">
+                <div style="width: 65%">
+                    <img style="width: 100%;" src="https://qreditt.com/assets/image_slider/skema_pinjaman.png?time=1534673345" />
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div style="width: 80%">
+                    <img style="width: 100%;" src="https://qreditt.com/assets/image_slider/text_skema.png?time=1534673345" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--slider start-->
+    <div class="bxslider c_desktop">
+        <div><img src="https://qreditt.com/assets/image_slider/memajukan_pinjaman.jpg"></div>
+        <div>
+            <a href="https://qreditt.com/contact_us.php">
+                <img src="https://qreditt.com/assets/image_slider/pemberi_pinjaman.jpg">
+            </a>
+        </div>
+        <div>
+            <a href="https://qreditt.com/contact_us.php">
+                <img src="https://qreditt.com/assets/image_slider/prog_kemitraan.jpg">
+            </a>
+        </div>
+    </div>
+
+    <div class="bxslider_mobile c_mobile">
+        <div><img src="https://qreditt.com/assets/image_slider/q1.jpg"></div>
+        <div>
+            <a href="https://qreditt.com/contact_us.php">
+                <img src="https://qreditt.com/assets/image_slider/q2.jpg">
+            </a>
+        </div>
+        <div>
+            <a href="https://qreditt.com/contact_us.php">
+                <img src="https://qreditt.com/assets/image_slider/q3.jpg">
+            </a>
+        </div>
+    </div>
+    <!--slider end-->
+
+
+    <div class="frame_bottom_content_front bg_sukses" id="success_area">
+        <div class="title_center_success_front">
+            <h1 style="margin-top: 0;margin-bottom: 25px;">SUKSESKAN QREDITT</h1>
+            <p>Kesuksesan layanan ini sangat ditentukan oleh jumlah <i>user</i> yang bergabung dan <i>volume</i> transaksi peminjaman.
+            </p>
+            <p>
+                <b>Qreditt</b> memiliki program insentif untuk <i>user</i> yang turut mensukseskan layanan ini, sebagai berikut :
+            </p>
+        </div>
+
+        <div class="grid_success_condition">
+            <div class="child_grid_success_condition">
+                <i class="sprite-success-condition-commision"></i>
+                <h3>3% Referral Commission</h3>
+                <p>
+                    bagi hasil atas setiap pendapatan pinjaman
+                    <i>user</i> yang direferensikan untuk bergabung
+                </p>
+            </div>
+<!--            <div class="child_grid_success_condition">
+                <i class="sprite-success-condition-referral"></i>
+                <h3>Referral Bonus IDR 10.000</h3>
+                <p>
+                    insentif berjenjang atas bergabungnya
+                    setiap <i>user</i> baru di dalam jaringan referensi
+                </p>
+            </div>-->
+            <div class="child_grid_success_condition">
+                <i class="sprite-success-condition-cashback"></i>
+                <h3>Referral Reward IDR 200.000</h3>
+                <p>
+                    insentif langsung atas setiap <i>user</i> yang
+                    direferensikan untuk bergabung
+                </p>
+            </div>
+        </div>
+
+        <p class="warn_count_center" style="font-style: normal;margin: 0;margin-top: 15px;">perhitungan dan pemberian insentif sesuai dengan ketentuan yang berlaku</p>
+
+    </div>
+    <div class="frame_bottom_content_front col-lg-12" style="background: #f7f7f7;border-bottom: 1px solid #ddd;padding: 8px 15px 10px 15px;">
+        <div class="title_center_success_front" style="margin-bottom: 0">
+            <h2>DISCLAIMER</h2>
+        </div>
+        <div class="grid_success_condition_old">
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">1</div>
+                <div class="content_tiga_kanan">
+                    Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima
+                    Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">4</div>
+                <div class="content_tiga_kanan">
+                    Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan
+                    layanan ini.
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">7</div>
+                <div class="content_tiga_kanan">
+                    Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+                </div>
+            </div>
+        </div>
+        <div class="grid_success_condition_old">
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">2</div>
+                <div class="content_tiga_kanan">
+                    Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung
+                    jawab atas risiko gagal bayar ini.
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">5</div>
+                <div class="content_tiga_kanan">
+                    Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam
+                    melunasi pinjaman.
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">8</div>
+                <div class="content_tiga_kanan">
+                    Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, 
+                    baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan
+                    perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                </div>
+            </div>
+        </div>
+        <div class="grid_success_condition_old">
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">3</div>
+                <div class="content_tiga_kanan">
+                    Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima
+                    Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna
+                    ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon
+                    seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem
+                    elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan
+                    mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan
+                    yang dimaksud.          
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">6</div>
+                <div class="content_tiga_kanan">
+                    Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                </div>
+            </div>
+            <div class="child_grid_success_condition_old inline-block">
+                <div class="content_tiga_kiri">9</div>
+                <div class="content_tiga_kanan">
+                    Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam
+                    antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan
+                    melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa
+                    Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan
+                    pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran
+                    hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-
+                    masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak
+                    Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style type="text/css">
+    @media screen and (min-width: 769px) {
+        /* STYLES HERE */
+        .c_desktop{
+            display: block;
+        }
+        .wrapper_desktop{
+            display: block;
+        }
+        .c_mobile{
+            display: none;
+        }
+        .wrapper_mobile{
+            display: none;
+        }
+    }
+    @media screen and (max-width: 769px) {
+        /* STYLES HERE */
+        .c_desktop{
+            display: none;
+        }
+        .wrapper_desktop{
+            display: none;
+        }
+        .c_mobile{
+            display: block;
+        }
+        .wrapper_mobile{
+            display: block;
+        }
+        .header_col_custom_full_width{
+            width: 100% !important;
+            display: table !important;
+            height: 800px !important;
+        }
+        .header_col_custom_full_width .content_left{
+            display: table !important;
+            float: none;
+            margin-top: 218px;
+            text-align: center;
+        }
+        .phone_image_front_left{
+            width: 33% !important;
+            text-align: center;
+            right: 0 !important;
+        }
+    }
+</style>
+
+<script>
+    $(function () {
+        $('.bxslider').bxSlider({
+            auto: true,
+//            autoControls: true,
+//            stopAutoOnClick: true,
+            pager: false,
+            scrollOverflow: true,
+            wrapperClass: 'bx-wrapper wrapper_desktop',
+            touchEnabled: false
+        });
+        $('.bxslider_mobile').bxSlider({
+            auto: true,
+//            autoControls: true,
+//            stopAutoOnClick: true,
+            pager: false,
+            scrollOverflow: true,
+            wrapperClass: 'bx-wrapper wrapper_mobile',
+            touchEnabled: false
+        });
+    });
+</script>    <div class="footer_content_front">
+
+        <div class="go_to_top_right">
+            <a class="go_to_top_link" href="#TopOfPage">
+                <img src="https://qreditt.com/assets/img/icons/back-to-top.png?time=1534673345" alt="Go to top"/>
+            </a>
+        </div>
+
+        <div class="frame_footer_bottom">
+            <div class="content_footer_left">
+                <p class="font_faq">
+                    <a href="https://qreditt.com/about_us.php">About Us</a> | <a href="https://qreditt.com/contact_us.php">Contact Us</a> | <a href="https://qreditt.com/faq.php">FAQ</a> | <a href="https://qreditt.com/announcement.php">Syarat Penggunaan</a>
+                </p>
+                <p class="copyright_desktop" style="font-weight: normal;">Copyright 2018 - All Rights Reserved</p>
+            </div>
+            <div class="content_footer_middle">
+                <p style="text-align: center;">Download now </p>
+                <p style="text-align: center;">  
+                    <a href="https://play.google.com/store/apps/details?id=com.qreditt2" target="_blank">
+                        <i class="sprite-logo-play-store"></i>
+                    </a>
+                    <a href="https://itunes.apple.com/id/app/qreditt/id1320729354?mt=8" target="_blank">
+                        <i class="sprite-logo-apple-store"></i>
+                    </a> 
+                </p>
+            </div>
+            <div class="content_footer_right">
+
+                <div class="content_footer_verified_full_width">
+                    <div class="content_footer_verified_full_width_left">
+                        <p>PT. Qreditt Indonesia Satu</p>
+                        <p style="font-size: 12px">telah terdaftar dan diawasi oleh: </p>
+                    </div>
+                    <div class="content_footer_verified_full_width_right">
+                        <img class="image_ojk_verification" src="https://qreditt.com/assets/img/icons/ojk_1.png" alt="Qreditt Terdaftar Oleh OJK"/>
+                        <img class="image_kominfo_verification" src="https://qreditt.com/assets/img/icons/kominfo_1.png" alt="Qreditt Terdaftar Oleh Kominfo"/>
+                    </div>
+                    <div class="" style="width:100%;float: left;font-weight: 100;font-size: 15px;display: none">
+                        <p class="lokasi_desktop" style="font-weight: normal;">Total Building 5th Floor Suite 0502. Jakarta Barat 11440</p>
+                        <p class="lokasi_mobile" style="font-weight: normal;">Total Building 5th Floor Suite 0502. Jakarta Barat 11440</p>
+                    </div>
+                </div>
+
+                <p class="copyright_mobile" style="font-weight: bold;font-size: 15px;">Copyright 2018 - All Rights Reserved</p>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+<script type="text/javascript">
+
+    console.log('Masuk Sini');
+
+    $(document).on('click', 'a[href^="#"]', function (e) {
+// target element id
+        var id = $(this).attr('href');
+// target element
+        var $id = $(id);
+        if ($id.length === 0) {
+            return;
+        }
+// prevent standard hash navigation (avoid blinking in IE)
+        e.preventDefault();
+// top position relative to the document
+        var pos = $id.offset().top;
+// animated top scrolling
+        $('body, html').animate({scrollTop: pos});
+    });
+
+
+    $(window).scroll(function () {
+        var scrollTop = $(window).scrollTop();
+
+        if (parseInt(scrollTop) > 600) {
+            $('.go_to_top_right').fadeIn("slow");
+        } else {
+            $('.go_to_top_right').fadeOut("slow");
+        }
+    });
+
+
+    $(window).on('resize', function () {
+        console.log('Lebar : ' + $(window).width());
+    });
+</script>
+
+</body>
+</html>

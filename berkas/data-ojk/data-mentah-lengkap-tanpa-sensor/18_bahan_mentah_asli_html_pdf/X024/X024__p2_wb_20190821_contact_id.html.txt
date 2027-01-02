@@ -1,0 +1,220 @@
+<!DOCTYPE html><html class="html" lang="id" prefix="og: http://ogp.me/ns#" xml:lang="id"><head>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"84acb5f65f","applicationID":"130865410","transactionName":"IglaREUNClhcS0kRVgYDRx9ECglD","queueTime":0,"applicationTime":807,"agent":""}</script>
+<script type="text/javascript">window.NREUM||(NREUM={}),__nr_require=function(e,n,t){function r(t){if(!n[t]){var o=n[t]={exports:{}};e[t][0].call(o.exports,function(n){var o=e[t][1][n];return r(o||n)},o,o.exports)}return n[t].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<t.length;o++)r(t[o]);return r}({1:[function(e,n,t){function r(){}function o(e,n,t){return function(){return i(e,[c.now()].concat(u(arguments)),n?null:this,t),n?void 0:this}}var i=e("handle"),a=e(3),u=e(4),f=e("ee").get("tracer"),c=e("loader"),s=NREUM;"undefined"==typeof window.newrelic&&(newrelic=s);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],d="api-",l=d+"ixn-";a(p,function(e,n){s[n]=o(d+n,!0,"api")}),s.addPageAction=o(d+"addPageAction",!0),s.setCurrentRouteName=o(d+"routeName",!0),n.exports=newrelic,s.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(e,n){var t={},r=this,o="function"==typeof n;return i(l+"tracer",[c.now(),e,t],r),function(){if(f.emit((o?"":"no-")+"fn-start",[c.now(),r,o],t),o)try{return n.apply(this,arguments)}catch(e){throw f.emit("fn-err",[arguments,this,e],t),e}finally{f.emit("fn-end",[c.now()],t)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(e,n){m[n]=o(l+n)}),newrelic.noticeError=function(e,n){"string"==typeof e&&(e=new Error(e)),i("err",[e,c.now(),!1,n])}},{}],2:[function(e,n,t){function r(e,n){if(!o)return!1;if(e!==o)return!1;if(!n)return!0;if(!i)return!1;for(var t=i.split("."),r=n.split("."),a=0;a<r.length;a++)if(r[a]!==t[a])return!1;return!0}var o=null,i=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var u=navigator.userAgent,f=u.match(a);f&&u.indexOf("Chrome")===-1&&u.indexOf("Chromium")===-1&&(o="Safari",i=f[1])}n.exports={agent:o,version:i,match:r}},{}],3:[function(e,n,t){function r(e,n){var t=[],r="",i=0;for(r in e)o.call(e,r)&&(t[i]=n(r,e[r]),i+=1);return t}var o=Object.prototype.hasOwnProperty;n.exports=r},{}],4:[function(e,n,t){function r(e,n,t){n||(n=0),"undefined"==typeof t&&(t=e?e.length:0);for(var r=-1,o=t-n||0,i=Array(o<0?0:o);++r<o;)i[r]=e[n+r];return i}n.exports=r},{}],5:[function(e,n,t){n.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(e,n,t){function r(){}function o(e){function n(e){return e&&e instanceof r?e:e?f(e,u,i):i()}function t(t,r,o,i){if(!d.aborted||i){e&&e(t,r,o);for(var a=n(o),u=v(t),f=u.length,c=0;c<f;c++)u[c].apply(a,r);var p=s[y[t]];return p&&p.push([b,t,r,a]),a}}function l(e,n){h[e]=v(e).concat(n)}function m(e,n){var t=h[e];if(t)for(var r=0;r<t.length;r++)t[r]===n&&t.splice(r,1)}function v(e){return h[e]||[]}function g(e){return p[e]=p[e]||o(t)}function w(e,n){c(e,function(e,t){n=n||"feature",y[t]=n,n in s||(s[n]=[])})}var h={},y={},b={on:l,addEventListener:l,removeEventListener:m,emit:t,get:g,listeners:v,context:n,buffer:w,abort:a,aborted:!1};return b}function i(){return new r}function a(){(s.api||s.feature)&&(d.aborted=!0,s=d.backlog={})}var u="nr@context",f=e("gos"),c=e(3),s={},p={},d=n.exports=o();d.backlog=s},{}],gos:[function(e,n,t){function r(e,n,t){if(o.call(e,n))return e[n];var r=t();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,n,{value:r,writable:!0,enumerable:!1}),r}catch(i){}return e[n]=r,r}var o=Object.prototype.hasOwnProperty;n.exports=r},{}],handle:[function(e,n,t){function r(e,n,t,r){o.buffer([e],r),o.emit(e,n,t)}var o=e("ee").get("handle");n.exports=r,r.ee=o},{}],id:[function(e,n,t){function r(e){var n=typeof e;return!e||"object"!==n&&"function"!==n?-1:e===window?0:a(e,i,function(){return o++})}var o=1,i="nr@id",a=e("gos");n.exports=r},{}],loader:[function(e,n,t){function r(){if(!E++){var e=x.info=NREUM.info,n=l.getElementsByTagName("script")[0];if(setTimeout(s.abort,3e4),!(e&&e.licenseKey&&e.applicationID&&n))return s.abort();c(y,function(n,t){e[n]||(e[n]=t)}),f("mark",["onload",a()+x.offset],null,"api");var t=l.createElement("script");t.src="https://"+e.agent,n.parentNode.insertBefore(t,n)}}function o(){"complete"===l.readyState&&i()}function i(){f("mark",["domContent",a()+x.offset],null,"api")}function a(){return O.exists&&performance.now?Math.round(performance.now()):(u=Math.max((new Date).getTime(),u))-x.offset}var u=(new Date).getTime(),f=e("handle"),c=e(3),s=e("ee"),p=e(2),d=window,l=d.document,m="addEventListener",v="attachEvent",g=d.XMLHttpRequest,w=g&&g.prototype;NREUM.o={ST:setTimeout,SI:d.setImmediate,CT:clearTimeout,XHR:g,REQ:d.Request,EV:d.Event,PR:d.Promise,MO:d.MutationObserver};var h=""+location,y={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-1130.min.js"},b=g&&w&&w[m]&&!/CriOS/.test(navigator.userAgent),x=n.exports={offset:u,now:a,origin:h,features:{},xhrWrappable:b,userAgent:p};e(1),l[m]?(l[m]("DOMContentLoaded",i,!1),d[m]("load",r,!1)):(l[v]("onreadystatechange",o),d[v]("onload",r)),f("mark",["firstbyte",u],null,"api");var E=0,O=e(5)},{}]},{},["loader"]);</script><title>Hubungi Kami: hotline, email, whatsApp. - Cashwagon.id</title><meta content="yes" name="apple-mobile-web-app-capable" /><meta content="width=device-width,initial-scale=1.0,minimum-scale=1.0,user-scalable=1" name="viewport" /><meta content="Ue2qdVpM_xvcV1Htw7qFMEk0GVGxCDeHleXT6qfwV6M" name="google-site-verification" /><meta content="Disini Anda bisa mendapatkan: alamat, email, telepon, whatsApp, detail. Kami senang menjawab pertanyaan Anda." name="description" /><meta content="pinjaman uang tunai, pinjaman indonesia, pinjaman uang cepat, dapatkan pinjaman di indonesia, cashwagon, cash wagon, Pinjaman online cepat" name="keywords" /><meta property="og:title" content="Pinjaman tunai. proses cepat untuk kebutuhan pribadi anda | Cashwagon.id" /><meta property="og:type" content="website" /><meta property="og:url" content="https://cashwagon.id/id/contact-us" /><meta property="og:image" content="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/logo-og-df98c6084a238619d2d447280842ccbe66c6692aed694706adc84e591126aa6b.jpg" /><meta property="og:image:type" content="image/png" /><meta property="og:image:width" content="400" /><meta property="og:image:height" content="400" /><meta property="og:description" content="Disini Anda bisa mendapatkan: alamat, email, telepon, whatsApp, detail. Kami senang menjawab pertanyaan Anda." /><meta property="og:locale" content="en_EN" /><meta property="og:site_name" content="CashWagon" /><link href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/favicons/favicon-4a15468ff08366fb994efbec565f96265fb1d2997761f45237d342bfe7a06510.ico" rel="icon" type="image/x-icon" /><link href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/favicons/48-9758a50973fa581cf2043ce57c8b78275f64d57e4e08c83a4b37142ad18132db.png" rel="icon" sizes="48x48" type="image/png" /><link href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/favicons/32-3db90747bc4f79d5d0f1dc958db21d89bda0c7378752212e688719148cb7e5c0.png" rel="icon" sizes="32x32" type="image/png" /><link href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/favicons/16-e07a81045db4a2c65fed80c68b3d20f022885f54c4082e71218d45076f357010.png" rel="icon" sizes="16x16" type="image/png" /><link rel="stylesheet" media="screen" href="//fonts.googleapis.com/css?family=Ubuntu:400,500,700" /><link rel="stylesheet" media="screen" href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/main/global/application-c0bb01e37fd8ebecc1d4ce571668c6ef7f3e7300b088ebaa2a0f4d8cee547306.css" />
+<link rel="stylesheet" media="screen" href="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/main/desktop/application-0c7403b322b3f8572c53cf7b12abf9418e71dffe0cdafe122004ae686d338986.css" /><script>
+//<![CDATA[
+window.gon={};gon.locale="id";gon.mobileDevice=false;gon.translations={"js.slider.needAmount":"Rp","js.slider.tip":"Nilai pinjaman lebih dari Rp 2.000.000 hanya tersedia untuk pinjaman berikutnya","errors.massages.phone.should.by.valid":"Nomor ponsel yang Anda masukkan salah. Masukkan nomor ponsel yang benar","application.steps.step.1.other.messenger":"Lainnya"};gon.calculator={"amount":[500000,750000,1000000,1250000,1500000,1750000,2000000],"term":[10],"amountLimitation":2000000,"amountDefault":1250000,"serviceFeeMatrix":{"500000":{"10":12500,"15":18750,"20":25000,"30":37500,"40":50000},"750000":{"10":18750,"15":28125,"20":37500,"30":56250,"40":75000},"1000000":{"10":25000,"15":37500,"20":50000,"30":75000,"40":100000},"1250000":{"10":31250,"15":46875,"20":62500,"30":93750,"40":125000},"1500000":{"10":37500,"15":56250,"20":75000,"30":112500,"40":150000},"1750000":{"10":43750,"15":65625,"20":87500,"30":131250,"40":175000},"2000000":{"10":50000,"15":75000,"20":100000,"30":150000,"40":200000},"2250000":{"10":56250,"15":84375,"20":112500,"30":168750,"40":225000},"2500000":{"10":62500,"15":93750,"20":125000,"30":187500,"40":250000},"2750000":{"10":68750,"15":103125,"20":137500,"30":206250,"40":275000},"3000000":{"10":75000,"15":112500,"20":150000,"30":225000,"40":300000},"3250000":{"10":81250,"15":121875,"20":162500,"30":243750,"40":325000},"3500000":{"10":87500,"15":131250,"20":175000,"30":262500,"40":350000},"3750000":{"10":93750,"15":140625,"20":187500,"30":281250,"40":375000},"4000000":{"10":100000,"15":150000,"20":200000,"30":300000,"40":400000},"4250000":{"10":106250,"15":159375,"20":212500,"30":318750,"40":425000},"4500000":{"10":112500,"15":168750,"20":225000,"30":337500,"40":450000},"4750000":{"10":118750,"15":178125,"20":237500,"30":356250,"40":475000},"5000000":{"10":125000,"15":187500,"20":250000,"30":375000,"40":500000}},"consultingFeeMatrix":{"500000":{"10":27500,"15":41250,"20":55000,"30":82500,"40":110000},"750000":{"10":41250,"15":61875,"20":82500,"30":123750,"40":165000},"1000000":{"10":55000,"15":82500,"20":110000,"30":165000,"40":220000},"1250000":{"10":68750,"15":103125,"20":137500,"30":206250,"40":275000},"1500000":{"10":82500,"15":123750,"20":165000,"30":247500,"40":330000},"1750000":{"10":96250,"15":144375,"20":192500,"30":288750,"40":385000},"2000000":{"10":110000,"15":165000,"20":220000,"30":330000,"40":440000},"2250000":{"10":123750,"15":185625,"20":247500,"30":371250,"40":495000},"2500000":{"10":137500,"15":206250,"20":275000,"30":412500,"40":550000},"2750000":{"10":151250,"15":226875,"20":302500,"30":453750,"40":605000},"3000000":{"10":165000,"15":247500,"20":330000,"30":495000,"40":660000},"3250000":{"10":178750,"15":268125,"20":357500,"30":536250,"40":715000},"3500000":{"10":192500,"15":288750,"20":385000,"30":577500,"40":770000},"3750000":{"10":206250,"15":309375,"20":412500,"30":618750,"40":825000},"4000000":{"10":220000,"15":330000,"20":440000,"30":660000,"40":880000},"4250000":{"10":233750,"15":350625,"20":467500,"30":701250,"40":935000},"4500000":{"10":247500,"15":371250,"20":495000,"30":742500,"40":990000},"4750000":{"10":261250,"15":391875,"20":522500,"30":783750,"40":1045000},"5000000":{"10":275000,"15":412500,"20":550000,"30":825000,"40":1100000}},"membershipFeeMatrix":{"500000":{"10":100000,"15":100000,"20":100000,"30":100000,"40":100000},"750000":{"10":100000,"15":100000,"20":100000,"30":100000,"40":100000},"1000000":{"10":150000,"15":150000,"20":150000,"30":150000,"40":150000},"1250000":{"10":150000,"15":150000,"20":150000,"30":150000,"40":150000},"1500000":{"10":200000,"15":200000,"20":200000,"30":200000,"40":200000},"1750000":{"10":200000,"15":200000,"20":200000,"30":200000,"40":200000},"2000000":{"10":300000,"15":300000,"20":300000,"30":300000,"40":300000},"2250000":{"10":300000,"15":300000,"20":300000,"30":300000,"40":300000},"2500000":{"10":300000,"15":300000,"20":300000,"30":300000,"40":300000},"2750000":{"10":300000,"15":300000,"20":300000,"30":300000,"40":300000},"3000000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"3250000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"3500000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"3750000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"4000000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"4250000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"4500000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"4750000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000},"5000000":{"10":400000,"15":400000,"20":400000,"30":400000,"40":400000}}};
+//]]>
+</script><meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="RZEu40dBQ771brELkzitXlnG1FIqTIx2aMXHyZy5dNrWmPUYXUWiCN/81FQwZnulawryLVgye307zyWf4Yr7uw==" /><link rel="alternate" hreflang="en" href="https://cashwagon.id/en/contact-us" /><style>.async-hide { opacity: 0 !important} </style>
+<script>(function(a,s,y,n,c,h,i,d,e){s.className+=' '+y;h.start=1*new Date;
+h.end=i=function(){s.className=s.className.replace(RegExp(' ?'+y),'')};
+(a[n]=a[n]||[]).hide=h;setTimeout(function(){i();h.end=null},c);h.timeout=c;
+})(window,document.documentElement,'async-hide','dataLayer',4000,
+{'GTM-PQWRSMR':true});</script><script>var dataLayer = [];</script><!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KMGJQ82');</script>
+<!-- End Google Tag Manager --><script defer="defer" src="https://wchat.freshchat.com/js/widget.js"></script><script src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/main/global/application-57b0dafa3c20bbfe149ecea92a26f78435ffa0325f0546b5199c5324a191a379.js"></script>
+<script src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/main/desktop/application-354fe23e1640ff81a13e8b18bcd30a1bd7561f00ba73057292709163521d2910.js"></script></head><body class="body"><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMGJQ82"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><div class="container" role="container"><div class="navbar navbar-pages" role="navbar"><div class="navbar__wrap"><a class="navbar__burger" role="navbarBurger" href="#"><span></span></a><div class="navbar__header"><a class="navbar__logo" href="https://cashwagon.id/id">Cash Wagon</a><div></div><div class="navbar__logo_iso"></div><div class="navbar__logo_tkb">TKB90:96,64%</div></div><div class="navbar__dark_bg" role="darkBg"></div><ul class="navbar__nav" role="navbarNav"><li class="navbar__item navbar__item-home"><a class="navbar__pages navbar__pages-home" href="https://cashwagon.id/id">Kembali ke awal</a></li><li class="navbar__item false"><a class="navbar__pages" href="/id/faqs">Tanya Jawab</a></li><li class="navbar__item false"><a class="navbar__pages" href="/id/about-cash-wagon">Layanan</a></li><li class="navbar__item false"><a class="navbar__pages" href="/id/loan-repayment">Cara Bayar</a></li><li class="navbar__item false"><a class="navbar__pages" href="/id/apply-for-loan">Ketentuan Pinjam</a></li><li class="navbar__item navbar__item-active "><a class="navbar__pages" href="/id/contact-us">Hubungi Kami</a></li><li class="navbar__item false"><a class="navbar__pages" href="/blog/id">Blog</a></li><li class="navbar__item"><button class="navbar__item-repeat_btn" id="btn_repeat">Pinjaman Ulang</button></li><div class="navbar__locales"><li class="navbar__item"><a class="navbar__pages" href="/en">EN</a></li><li class="navbar__item navbar__item-active "><a class="navbar__pages" href="/id">ID</a></li></div></ul></div></div><div class="wrapper_large"><div class="static_page"><h2>Hubungi kami</h2>
+<p></p>
+<div class="row">
+  <div class="col-md-3">
+    Telepon:</div>
+  <div class="col-md-9"><strong>(021) - 50858788 / (021) - 50858789</strong></div>
+</div>
+<p></p>
+<p></p>
+<div class="row">
+  <div class="col-md-3">Jam Kerja:</div>
+  <div class="col-md-9"><strong>09:00 AM - 18:00 PM</strong><br>
+    <strong>
+      Senin - Minggu</strong></div>
+</div>
+<p></p>
+<p></p>
+<div class="row">
+  <div class="col-md-3">E-mail:</div>
+  <div class="col-md-9">
+    <a href="mailto:customercare@cashwagon.id">customercare@cashwagon.id</a></div>
+</div>
+<p></p>
+<div class="row">
+  <div class="col-md-3">Facebook:</div>
+  <div class="col-md-9">
+    <a href="https://www.facebook.com/cashwagonidn">www.facebook.com/cashwagonidn</a></div>
+</div>
+<p></p>
+<div class="row">
+  <div class="col-md-3">Twitter:</div>
+  <div class="col-md-9">
+    <a href="https://www.twitter.com/cashwagonid">www.twitter.com/cashwagonid</a></div>
+</div>
+<p></p>
+<h2>Alamat perusahaan</h2>
+<p><strong>PT. Kas Wagon Indonesia</strong></p>
+<p>Oleos 2 building.
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <p>Jalan Kebagusan 1 Kav 6, Ps. Minggu
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <p>Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12520</p>
+    <h2>PROSEDUR PELAYANAN DAN PENYELESAIAN PENGADUAN PELANGGAN CASHWAGON</h2>
+    <p>Cashwagon contact center merupakan sarana terdapan dalam menyediakan pelayanan bagi pelanggann, senantiasa terus berupaya untuk memberikan layanan terbaik, termasuk penyelesaian atas setiap pengaduan pelanggannya sesuai dengan arahan dan ketentuan dalam Peraturan Otoritas Jasa Keuangan Nomor 18/POJK.07/2018 tentang Layanan Pengaduan Konsumen di Sektor Jasa Keuangan dan Surat Edaran Otoritas Jasa Keuangan No. 2/SEOJK.07/2014 tentang Pelayanan dan Penyelesaian Pengaduan Konsumen pada Pelaku Usaha Jasa Keuangan.</p>
+    <p>Nasabah Cashwagon diberikan kemudahan mengakses layanan pengaduan dengan berbagai pilihan media baik melalui lisan maupun tertulis.
+    </p>
+    <h2>MEDIA PENYAMPAIAN PENGADUAN PELANGGAN CASHWAGON</h2>
+    <img src="/images/cw-lisan.png" style="max-width: 100%">
+    <img src="/images/cw-tulisan.png" style="max-width: 100%">
+    <h2>PENYAMPAIAN PENGADUAN DAN PERMINTAAN INFORMASI</h2>
+    <p>Cashwagon menyediakan layanan bagi para pelanggan untuk menyampaikan pengaduan ataupun meminta informasi mengenai produk Perusahaan melalui layanan Customer Care dengan ruang lingkup:</p>
+    <ul>
+      <li>Melayani seluruh pertanyaan, keluhan, masukan, saran dan kritik untuk membantu Cashwagon menjadi lebih baik dalam melayani pelanggannya.</li>
+      <li>Memberikan solusi kepada pelanggan sehubungan dengan permasalahan yang disampaikan.</li>
+      <li>Melakukan klarifikasi kembali atas permintaan informasi dan/atau keluhan kepada Pelanggan untuk memastikan bahwa tidak ada kesalahpahaman dan kedua belah pihak mengenai permintaan informasi dan/atau keluhan Pelanggan yang disampaikan.</li>
+    </ul>
+    <h2>ALUR PENYELESAIAN PENGADUAN NASABAH</h2>
+    <img src="/images/cw-balagan.png" style="max-width: 100%"><div class="row"><div class="col-md-4"><a class="btn btn-main btn-primary btn-block" href="/id">Dapatkan uang sekarang!</a></div></div></div></div><div aria-hidden="true" class="repeat_modal modal fade" id="repeat_modal" role="dialog" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal__body"><button class="close" data-dismiss="modal" type="button"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button><div class="container"><div class="repeat_modal__main"><img class="repeat_modal__pic" src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/icons/repeat_enter-2d8843e1625da363e0354daa700c64afdcb6bee354c45f5b5ad39135d2808f79.png" alt="Repeat enter" /><div class="repeat_modal__title">Apakah pinjaman Anda telah Lunas?</div><div class="repeat_modal__text">Maka penawaran istimewa ini untuk Anda, Masukan no ponsel Anda dan dapatkan uang lebih besar dan lebih cepat di rekening bank Anda.<div class="repeat_modal__mobile_phone"><form role="repeat_form" id="repeat_form" novalidate="novalidate" class="simple_form new_application" action="/id/applications" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="authenticity_token" value="cikL459K93PEgq2H77b0Fj7l9Z8fm3wU9fsO2StVxT/hINAYhU4Wxe4QyNhM6CLtDCnT4G3lix+m8eyPVmZKXg==" /><div role="formFloatGroup" class="form_float__group tel optional application_mobile_phone"><input role="repeatMobilePhone" class="string tel optional re form_float__input" autocomplete="false" placeholder="0810 1234 5678" type="tel" name="application[mobile_phone]" id="application_mobile_phone" /><label class="tel optional form_float__label" for="application_mobile_phone">Nomor HP</label></div><input input_html="{:value=&gt;&quot;first_name&quot;}" type="hidden" name="application[first_name]" id="application_first_name" /><input input_html="{:value=&gt;&quot;last_name&quot;}" type="hidden" name="application[last_name]" id="application_last_name" /></form></div><button class="btn-main btn-primary btn-get_repeat">Lanjutkan</button></div></div><div class="repeat_modal__fail"><div class="fail__have_open_contract"><img class="repeat_modal__pic" src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/icons/repeat_cash-6020e41ac2c2f3e191f98876c45771a986652727d36e69724063b2d8693305de.png" alt="Repeat cash" /><div class="repeat_modal__title">Ups...</div><div class="have_open_contract__text">Pinjaman ulang tersedia bagi nasabah yang melunasi pinjaman sebelumnya secara penuh. Pastikan Anda telah membayar pinjaman Anda. Jika Anda sudah melakukan pembayaran, harap tunggu proses dan silakan kembali setelah Anda menerima SMS yang menginformasikan bahwa pinjaman telah dibayar.</div></div><div class="fail__not_our_client"><img class="repeat_modal__pic" src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/icons/repeat_user-662eb21e80864c6a9148cf200ae4fbe069ac21657c24e329f4acd06daa9a054e.png" alt="Repeat user" /><div class="repeat_modal__title">Anda belum manjadi nasabah kami</div><div class="repeat_modal__text">Mohon isi applikasi dan dapatkan pinjaman pertama Anda</div></div><div class="fail__not_have_repeat_availability"><img class="repeat_modal__pic" src="https://d1nef3uo5fwar5.cloudfront.net/site/id/production/assets/icons/repeat_user-662eb21e80864c6a9148cf200ae4fbe069ac21657c24e329f4acd06daa9a054e.png" alt="Repeat user" /><div class="repeat_modal__title">Kami mohon maaf</div><div class="repeat_modal__text">Saat ini kami belum dapat menyetujui pinjaman Anda. Kami akan memberitahu Anda setelah kami memiliki produk yang sesuai untuk Anda</div></div><button class="btn-main btn-primary btn-repeat_ok" data-dismiss="modal">OK</button></div></div></div></div></div></div></div><div class="footer"><div class="wrapper_large"><div class="footer__head"><ul class="footer__navbar"><li class="footer__item false"><a class="footer__link" href="/id/terms-and-conditions">Syarat &amp; Ketentuan</a></li><li class="footer__item footer__item-active "><a class="footer__link" href="/id/contact-us">Hubungi Kami</a></li><li class="footer__item false"><a class="footer__link" href="/id/privacy-policy">Kebijakan Privasi</a></li><li class="footer__item false"><a class="footer__link" href="/id/Penyelenggaraan-Edukasi2">Kalendar Kegiatan</a></li></ul><div class="footer__social"><div class="footer__item footer__item-icon footer__item-facebook"><a target="_blank" class="footer__link" href="https://www.facebook.com/cashwagonidn">cashwagonidn</a></div><div class="footer__item footer__item-icon footer__item-instagram"><a target="_blank" class="footer__link" href="https://www.instagram.com/cashwagonid">@cashwagonid</a></div></div></div><div class="footer__body"><div class="footer__copy">PT. Kas Wagon Indonesia. Oleos 2 Building, Jl. Kebagusan, Jakarta selatan. 12520</div><div class="footer__copy"><div class="footer__text">Nomor Registrasi S-5475/NB.111/2017 Diberikan oleh Otoritas Jasa Keuangan di Indonesia<div class="footer__flags">We are an international company<a class="flag__vietnam" href="http://cashwagon.vn"></a><a class="flag__phil" href="http://cashwagon.ph"></a><a class="flag__camb" href="http://cashwagon.com.kh"></a><a class="flag__srilanka" href="http://cashwagon.lk"></a><a class="flag__malaysia" href="http://cashwagon.my"></a></div></div><a class="footer__link footer__link-p-0" href="mailto:customercare@cashwagon.id">customercare@cashwagon.id</a></div></div></div></div><script src="//mpsnare.iesnare.com/snare.js"></script><script>$(document).ready(function(){
+  window.fcWidget.init({
+    token: "ee49ecce-8660-491a-b80b-86cbf365b65a",
+    host: "https://wchat.freshchat.com",
+    config: {
+      content: {
+        placeholders: {
+          search_field: 'Cari',
+          reply_field: 'Balas disini...',
+          csat_reply: 'Masukan komentar Anda disini'
+        },
+        actions: {
+          csat_yes: 'Ya',
+          csat_no: 'Tidak',
+          push_notify_yes: 'Ya',
+          push_notify_no: 'Tidak',
+          tab_faq: 'Tanya Jawab',
+          tab_chat: 'CHAT',
+          csat_submit: 'KIRIM'
+        },
+        headers: {
+          chat: 'Hubungi Kami',
+          chat_help: 'Hai! Apa yang dapat kami bantu',
+          faq: 'Pertanyaan yang sering diajukan',
+          faq_help: 'Lihat bagian tanya jawab untuk informasi yang Anda cari',
+          faq_not_available: 'Pencarian tidak ditemukan',
+          faq_search_not_available: 'Pencarian untuk kata {{query}} tidak ditemukan',
+          faq_useful: 'Apakah ini berguna?',
+          faq_thankyou: 'Terimakasih atas masukan Anda!',
+          faq_message_us: 'Hubungi Kami',
+          push_notification: 'Jangan lupa membalas pesan! dipersilahkan memberikan Notifikasi?',
+          csat_question: 'Apakah infromasi yang diberikan membantu?',
+          csat_yes_question: 'Berapa penilaian anda terhadap agent kami?',
+          csat_no_question: 'Bagaimana kami dapat membantu lebih baik lagi?',
+          csat_thankyou: 'Terima kasih untuk respon nya',
+          csat_rate_here: 'Nilai disini',
+          channel_response: {
+            offline: 'Silakan tinggalkan pesan Anda, kami akan segera menghubungi Anda.',
+            online: {
+              minutes: {
+                one: "Kami respon dalam waktu kurang dari satu menit",
+                more: "Akan dibalas dalam {!time!} menit"
+              },
+              hours: {
+                one: "Saat ini akan dibalas kurang dari satu jam",
+                more: "Akan dibalas dalam {!time!} jam ",
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+});</script></body></html>

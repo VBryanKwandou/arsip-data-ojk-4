@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+     <title>KFUND | Platform P2P Indonesia</title>
+
+    <!-- Styles -->
+    <link href="../assets/css/page.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="../assets/img/kfund-favicon.png">
+    <link rel="icon" href="../assets/img/kfund-favicon.png">
+  </head>
+
+  <body>
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-stick-dark" data-navbar="sticky">
+      <div class="container">
+
+        <div class="navbar-left">
+          <button class="navbar-toggler" type="button">&#9776;</button>
+          <a class="navbar-brand" href="../index.html">
+            <img class="logo-dark" src="../assets/img/logo-dark.png" alt="logo">
+            <img class="logo-light" src="../assets/img/logo-light.png" alt="logo">
+          </a>
+        </div>
+
+         <section class="navbar-mobile">
+          <nav class="nav nav-navbar ml-auto">
+          
+          
+             <a class="nav-link" href="..">Home</a>
+            <a class="nav-link" href="../pendanaan">Pendanaan</a>
+             <a class="nav-link" href="../peminjam">Peminjam</a>
+              <a class="nav-link" href="../page/about.html">Tentang Kami</a>
+            <a class="nav-link" href="../#download">Download</a>
+            <a class="nav-link" href="../#contact">Contact</a>
+          </nav>
+        </section>
+
+      
+
+      </div>
+    </nav><!-- /.navbar -->
+
+
+    <!-- Header -->
+    <header class="header" style="background-image: linear-gradient(135deg, #f9f7ff 0%, #fff 50%, #f6f3ff 100%);">
+      <div class="container">
+        <div class="row align-items-center">
+
+          <div class="col-lg-6">
+            <h1>MITRA TERPERCAYA <br>untuk <br>USAHA MIKRO </h1>
+            <p class="lead mt-5 mb-8">Solusi berinvestasi bagi
+        Anda yang ingin mendapat Keuntungan sekaligus meningkatkan
+        Perekonomian Rakyat</p>
+            
+          </div>
+
+          <div class="col-lg-5 ml-auto d-none d-lg-block">
+            <img src="../assets/img/thumb/16.jpg" alt="img">
+          </div>
+
+        </div>
+      </div>
+    </header><!-- /.header -->
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Explore
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+      <section class="section" style="background-image: url(../assets/img/feature/BG_Section2_pendanna.jpg); padding-bottom: 3rem;padding-top: 3rem;">
+        <div class="container">
+          <header class="section-header">
+            <h2 style="color: #14617a;"><strong>Mengapa Mendanai Melalui KFUND?
+            </strong></h2>
+           
+          </header>
+
+          <div class="row gap-y text-center">
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="../assets/img/feature/1.png" alt="..."></p>
+              <h5>Resiko Terukur</h5>
+              <p> Telah terdaftar dan diawasi OJK dan menggunakan sistem pengelolaan risiko terintegrasi di lapangan, teknologi, dan jaminan pendanaan oleh Jamkrindo </p>
+            </div>
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="../assets/img/feature/2.png" alt="..."></p>
+              <h5> Tim yang Berpengalaman </h5>
+              <p>Penyaluran Dana Investor dilakukan dengan menggunakan <i>credit scoring </i>dan mitigasi risiko yang baik. Tim kami memiliki pengalaman di perbankan terutama di segmen kredit mikro</p>
+            </div>
+
+            <div class="col-md-5 col-xl-4 feature-1">
+              <p class="feature-icon"><img src="../assets/img/feature/3.png" alt="..."></p>
+              <h5> Peduli Perekonomian Rakyat </h5>
+             <p>Menciptakan perubahan perekonomian masyarakat dengan cara meminjamkan modal usaha bagi pengusaha mikro dan konsumtif karyawan</p>
+            </div>
+           
+            
+           
+          </div>
+          
+           <div class="row gap-y text-center">
+
+            <div class="col-md-5 col-xl-6 feature-1">
+              <p class="feature-icon"><img src="../assets/img/feature/4.png" alt="..."></p>
+              <h5>Kompetitif</h5>
+              <p>Pendana akan memperoleh imbal hasil lebih tinggi dibandingkan rata-rata dari instrumen investasi konvensional. Imbal jasa yang diberlakukan kepada peminjam lebih kompetitif dan struktur <i>credit</i> yang tepercaya.</p>
+            </div>
+
+            <div class="col-md-5 col-xl-6 feature-1">
+              <p class="feature-icon"><img src="../assets/img/feature/5.png" alt="..."></p>
+              <h5>Koin untuk Negeri</h5>
+              <p>Setiap pembayaran angsuran tepat waktu dan tepat jumlah yang telah Anda berikan, maka anda akan mendapatkan Satu Koin untuk negeri. Satu Koin untuk negeri senilai seribu rupiah akan disalurkan untuk membangun pendidikan di Indonesia</p>
+              
+            </div>
+
+           
+          </div>
+
+        </div>
+      </section>
+      
+   
+
+
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Featured articles
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+      <section id="how-it-works" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>
+            Mulai Mendanai
+            Dengan beberapa Langkah Mudah
+            </h2>
+            <hr >
+           
+          </header>
+
+
+          <div class="row">
+
+            <div class="col-lg-6 mb-7 mb-lg-0">
+              <div class="video-btn-wrapper mt-2">
+                <img class="shadow-4 rounded-lg" src="../assets/img/thumb/29.jpg" alt="watch a video">
+                <a class="btn btn-circle btn-xl btn-info" href="https://www.youtube.com/watch?v=ah4pcPbRi2M" data-provide="lightbox"><i class="fa fa-play"></i></a>
+              </div>
+            </div>
+
+            <div class="col-lg-5 mx-auto">
+              <ol class="step">
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">1</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h6><strong>Daftar</strong></h6>
+                    <p>Download Aplikasi KFUND dari Google Playstore/ IOS App Store</p>
+                  </div>
+                </li>
+
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">2</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h6><strong>Pilih produk Pendanaan</strong></h6>
+                    <p>Cari produk pendanaan yang sesuai dan tentukan jumlah dana yang hendak disalurkan.</p>
+                  </div>
+                </li>
+
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">3</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h6><strong>Transfer</strong></h6>
+                    <p>Transfer dana ke Virtual Account Anda dan mulailah mendanai.</p>
+                  </div>
+                </li>
+                
+                <li class="step-item">
+                  <div class="step-icon">
+                    <span class="iconbox">4</span>
+                  </div>
+
+                  <div class="step-content">
+                    <h6><strong>Hubungkan</strong></h6>
+                    <p>Temukan Peminjam yang tepat dengan menghubungkan akun media sosial Anda.</p>
+                  </div>
+                </li>
+                
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+ <!-- Header -->
+      <header class="header half-fullscreen" style="background-image: url(http://kfund.id/tes/assets/img/kfundd.png);">
+        <div class="container text-center">
+          <div class="row align-items-center h-100">
+            <div class="col-md-12">
+
+              <h1>
+                Pendanaan Anda akan berdampak positif untuk meningkatkan kualitas hidup masyarakat luas
+                </h1>
+             
+              <br><br>
+              <a class="btn btn-lg btn-label px-7" href="#demo" style="background-color: #14617a;color: white;">Mulai Mendanai</a>
+
+            </div>
+          </div>
+        </div>
+      </header><!-- /.header -->
+
+
+
+    </main><!-- /.main-content -->
+
+
+
+    <footer class="footer" style="background-color: #103353;">
+        <div class="container text-center">
+
+
+          <h6 class="small" style="color: white;">Perlu Bantuan? Hubungi (021)-293278996 atau kirim email ke cs@kfund.id
+               <br> Hari Senin sampai Jumat 09:00-18:00 (GMT +7) </h6>
+
+        </div>
+      </footer>
+
+    <footer class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8 col-lg-8 mx-auto">
+
+              <div class="nav nav-bold nav-uppercase nav-center">
+                <a class="nav-link" href="../">Karir</a>
+              <a class="nav-link" href="../pendanaan">Blog</a>
+               <a class="nav-link" href="../peminjam">Syarat & Ketentuan</a>
+              <a class="nav-link" href="page/about.html">Kebijakan Privasi</a>
+              <a class="nav-link" href="../block/faq.html">FAQ</a>
+              </div>
+
+              
+
+              <div class="col-12 text-center">
+              <br>
+              <small>©Kfund 2019. All Rights Reserved. PT. Kinerja Simpan Pinjam Indonesia 
+</small>
+            </div>
+
+            </div>
+          </div>
+        </div>
+      </footer>
+
+
+ <!-- Footer -->
+      <footer class="footer py-7" style="text-align: justify;font-size: 12px;">
+        <div class="container">
+          <div class="row gap-y">
+
+            <div class="col-100% col-md">
+              <h6 class="mb-4"><strong>Perhatian :</strong></h6>
+              <ol>	
+              
+                <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi (“Fintech Lending”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+              <li>Resiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+              <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+              <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+              <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+              <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+              
+              <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+              
+              <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+              <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+              
+              </ol>
+             
+            </div>
+
+
+        
+
+          </div>
+        </div>
+      </footer><!-- /.footer -->
+
+    <!-- Scroll top -->
+    <button class="btn btn-circle scroll-top" style="background-color: #14617a;color: white;"><i class="fa fa-angle-up"></i></button>
+
+
+    <!-- Scripts -->
+    <script src="../assets/js/page.min.js"></script>
+    <script src="../assets/js/script.js"></script>
+
+  </body>
+</html>

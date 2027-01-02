@@ -1,0 +1,583 @@
+<!-- saved from url=(0033)https://pinjamin.com/tentang-kami -->
+<html lang="id"><head>
+    <meta charset="UTF-8">
+    <style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Pro";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Pro";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-regular: normal 400 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-light: normal 300 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-thin: normal 100 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-duotone-solid: normal 900 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-regular: normal 400 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-light: normal 300 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-thin: normal 100 1em/1 "Font Awesome 6 Sharp Duotone";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-counter-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(-1 * var(--fa-li-width, 2em));
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  animation-name: fa-beat;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  animation-name: fa-bounce;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  animation-name: fa-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-beat-fade {
+  animation-name: fa-beat-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-flip {
+  animation-name: fa-flip;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-shake {
+  animation-name: fa-shake;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin {
+  animation-name: fa-spin;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 2s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin-reverse {
+  --fa-animation-direction: reverse;
+}
+
+.fa-pulse,
+.fa-spin-pulse {
+  animation-name: fa-spin;
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, steps(8));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fa-beat,
+.fa-bounce,
+.fa-fade,
+.fa-beat-fade,
+.fa-flip,
+.fa-pulse,
+.fa-shake,
+.fa-spin,
+.fa-spin-pulse {
+    animation-delay: -1ms;
+    animation-duration: 1ms;
+    animation-iteration-count: 1;
+    transition-delay: 0s;
+    transition-duration: 0s;
+  }
+}
+@keyframes fa-beat {
+  0%, 90% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(var(--fa-beat-scale, 1.25));
+  }
+}
+@keyframes fa-bounce {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+  }
+  30% {
+    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+  }
+  50% {
+    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+  }
+  57% {
+    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+  }
+  64% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+@keyframes fa-fade {
+  50% {
+    opacity: var(--fa-fade-opacity, 0.4);
+  }
+}
+@keyframes fa-beat-fade {
+  0%, 100% {
+    opacity: var(--fa-beat-fade-opacity, 0.4);
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(var(--fa-beat-fade-scale, 1.125));
+  }
+}
+@keyframes fa-flip {
+  50% {
+    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+  }
+}
+@keyframes fa-shake {
+  0% {
+    transform: rotate(-15deg);
+  }
+  4% {
+    transform: rotate(15deg);
+  }
+  8%, 24% {
+    transform: rotate(-18deg);
+  }
+  12%, 28% {
+    transform: rotate(18deg);
+  }
+  16% {
+    transform: rotate(-22deg);
+  }
+  20% {
+    transform: rotate(22deg);
+  }
+  32% {
+    transform: rotate(-12deg);
+  }
+  36% {
+    transform: rotate(12deg);
+  }
+  40%, 100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes fa-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.fa-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.fa-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.fa-rotate-270 {
+  transform: rotate(270deg);
+}
+
+.fa-flip-horizontal {
+  transform: scale(-1, 1);
+}
+
+.fa-flip-vertical {
+  transform: scale(1, -1);
+}
+
+.fa-flip-both,
+.fa-flip-horizontal.fa-flip-vertical {
+  transform: scale(-1, -1);
+}
+
+.fa-rotate-by {
+  transform: rotate(var(--fa-rotate-angle, 0));
+}
+
+.fa-stack {
+  display: inline-block;
+  vertical-align: middle;
+  height: 2em;
+  position: relative;
+  width: 2.5em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: var(--fa-stack-z-index, auto);
+}
+
+.svg-inline--fa.fa-stack-1x {
+  height: 1em;
+  width: 1.25em;
+}
+.svg-inline--fa.fa-stack-2x {
+  height: 2em;
+  width: 2.5em;
+}
+
+.fa-inverse {
+  color: var(--fa-inverse, #fff);
+}
+
+.sr-only,
+.fa-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:not(:focus),
+.fa-sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.svg-inline--fa .fa-primary {
+  fill: var(--fa-primary-color, currentColor);
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa .fa-secondary {
+  fill: var(--fa-secondary-color, currentColor);
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-primary {
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-secondary {
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa mask .fa-primary,
+.svg-inline--fa mask .fa-secondary {
+  fill: black;
+}</style><link rel="icon" type="image/svg+xml" href="/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <script type="module" crossorigin="" src="/assets/index-DSv8PhU_.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-BYJ_2KE6.css">
+      <title>Tentang Pinjamin | PT Progo Puncak Group</title>
+    <meta name="description" content="Kenali Pinjamin, platform LPBBTI dari PT Progo Puncak Group yang berizin dan diawasi OJK serta terdaftar sebagai anggota AFPI.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://www.pinjamin.com/tentang-kami">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tentang Pinjamin | PT Progo Puncak Group">
+    <meta property="og:description" content="Kenali Pinjamin, platform LPBBTI dari PT Progo Puncak Group yang berizin dan diawasi OJK serta terdaftar sebagai anggota AFPI.">
+    <meta property="og:url" content="https://www.pinjamin.com/tentang-kami">
+    <meta property="og:image" content="https://www.pinjamin.com/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tentang Pinjamin | PT Progo Puncak Group">
+    <meta name="twitter:description" content="Kenali Pinjamin, platform LPBBTI dari PT Progo Puncak Group yang berizin dan diawasi OJK serta terdaftar sebagai anggota AFPI.">
+    <meta name="twitter:image" content="https://www.pinjamin.com/logo.png">
+    
+    
+    
+    
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TF9WXCY7PX"></script><link rel="modulepreload" as="script" crossorigin="" href="/assets/defaultLayout-yUQO16gv.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/request-Dd0-i2N5.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/statistic-J-qd2whI.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/barcode2-DRy9q_RT.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/_plugin-vue_export-helper-DlAUqK2U.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/PhoneIcon-iHhwG4LW.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/apps-button-D24u3qmx.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/email-CKPuGOGx.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/linkedin-CDCZUbQa.js"><link rel="stylesheet" crossorigin="" href="/assets/defaultLayout-CEIvQyhM.css"><link rel="modulepreload" as="script" crossorigin="" href="/assets/tentangKami-CPz4ITSs.js"><link rel="stylesheet" crossorigin="" href="/assets/tentangKami-CDA69NGH.css"><script type="application/ld+json" data-seo-managed="true">{"@context":"https://schema.org","@type":"Organization","name":"Pinjamin","legalName":"PT Progo Puncak Group","url":"https://www.pinjamin.com","logo":"https://www.pinjamin.com/logo.png","email":"cs@mail.pinjamin.com","telephone":"+6221-3020-8030","contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"+6221-3020-8030","email":"cs@mail.pinjamin.com","areaServed":"ID","availableLanguage":["id"],"hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"20:00"}}],"sameAs":["https://www.instagram.com/pinjamin__official/","https://www.tiktok.com/@pinjamin_official","https://id.linkedin.com/company/pinjamin","https://www.facebook.com/people/Pinjamin/100095491451994/"],"address":{"@type":"PostalAddress","streetAddress":"Menara Caraka, 1 Jl. Mega Kuningan Barat Blok E.4.7","addressLocality":"Kota Administrasi Jakarta Selatan","addressRegion":"DKI Jakarta","postalCode":"12950","addressCountry":"ID"}}</script><script type="application/ld+json" data-seo-managed="true">{"@context":"https://schema.org","@type":"WebSite","name":"Pinjamin","url":"https://www.pinjamin.com","publisher":{"@type":"Organization","name":"PT Progo Puncak Group"}}</script><script type="application/ld+json" data-seo-managed="true">{"@context":"https://schema.org","@type":"WebPage","name":"Tentang Pinjamin | PT Progo Puncak Group","description":"Kenali Pinjamin, platform LPBBTI dari PT Progo Puncak Group yang berizin dan diawasi OJK serta terdaftar sebagai anggota AFPI.","url":"https://www.pinjamin.com/tentang-kami","isPartOf":{"@type":"WebSite","name":"Pinjamin","url":"https://www.pinjamin.com"},"about":{"@type":"Organization","name":"Pinjamin","legalName":"PT Progo Puncak Group"}}</script><script type="application/ld+json" data-seo-managed="true">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.pinjamin.com/"},{"@type":"ListItem","position":2,"name":"Tentang Pinjamin","item":"https://www.pinjamin.com/tentang-kami"}]}</script></head>
+  <body data-aos-easing="ease-in-out" data-aos-duration="800" data-aos-delay="0">
+    <div id="app" data-v-app=""><div class="h-full flex flex-col bg-gray-50"><main class="flex-1"><nav class="nav-section bg-white px-6 md:px-12 pt-6 pb-4 justify-between flex h-[145px] fixed top-0 left-0 w-full z-50"><div class="lg:w-[20%] flex items-center pb-4"><a href="/" class="router-link-active flex items-center justify-center gap-2"><img class="icon-navigation-bar w-[120px] md:w-[100px] lg:w-[110px] xl:[100px] h-auto" src="/assets/logo-Brc2CNJZ.png" alt="Logo"><img class="w-[120px] md:w-[100px] lg:w-[100px] xl:[110] h-auto pt-2" src="/assets/icon-ojk-navbar-DyImHD67.png" alt=""></a></div><button class="cursor-pointer border-2 rounded-lg h-fit px-1 py-1 border-[#030303] lg:hidden text-white focus:outline-none flex items-center justify-center"><svg class="svg-inline--fa fa-bars text-[#000000]" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="width: 40px; height: 24px;"><path class="" fill="currentColor" d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"></path></svg></button><div class="hidden lg:flex justify-center w-[60%] text-black text-lg font-bold items-end gap-10 min-w-fit"><a href="/" class="cursor-pointer text-center pb-2">Beranda</a><a href="/pinjaman" class="cursor-pointer text-center pb-2">Pinjaman</a><a aria-current="page" href="/tentang-kami" class="text-white bg-[#E01F22] py-2 px-3 rounded-full cursor-pointer text-center pb-2">Tentang Kami</a><a href="/promosi" class="cursor-pointer text-center pb-2">Promosi</a><a href="/artikel" class="cursor-pointer text-center pb-2">Artikel</a></div><div class="hidden lg:flex justify-end items-start w-[25%] gap-3"><button class="relative cursor-pointer rounded-full text-white bg-[#E01F22] py-2 px-1 text-sm transition-all w-[130px] duration-500">Diragukan : 0.02% <span class="flex flex-col text-left absolute left-1/2 transform -translate-x-1/2 top-full mt-2 bg-black text-white text-xs rounded-sm px-3 py-2 whitespace-nowrap" style="display: none;"><span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-full border-x-6 border-x-transparent border-b-6 border-b-black"></span><span class="text-sm text-[#CACACA]">Lancar = 90.14%</span><span class="text-sm text-[#CACACA]">Dalam Perhatian Khusus = 9.63%</span><span class="text-sm text-[#CACACA]">Kurang Lancar = 0.19%</span><span class="text-sm text-[#CACACA]">Diragukan = 0.02%</span><span class="text-sm text-[#CACACA]">Macet = 0.02%</span></span></button><a href="https://superlender.pinjamin.com/login" class="text-black hover:text-black hover:bg-white font-semibold text-sm rounded-lg border-2 border-white px-2 py-2 transition duration-500 ease-in-out"> Go To Lender &gt; </a></div><div class="lg:hidden absolute top-full left-0 w-full bg-black/50 text-white flex flex-col items-center overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-100 py-0"><button class="relative cursor-pointer rounded-full text-white bg-[#E01F22] py-2 px-1 text-sm transition-all w-[130px] duration-500 text-sm py-2">Diragukan : 0.02% <span class="flex flex-col text-left absolute left-1/2 transform -translate-x-1/2 top-full mt-2 bg-black text-white text-xs rounded-sm px-3 py-2 whitespace-nowrap" style="display: none;"><span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-full border-x-6 border-x-transparent border-b-6 border-b-black"></span><span class="text-sm text-[#CACACA]">Lancar = 90.14%</span><span class="text-sm text-[#CACACA]">Dalam Perhatian Khusus = 9.63%</span><span class="text-sm text-[#CACACA]">Kurang Lancar = 0.19%</span><span class="text-sm text-[#CACACA]">Diragukan = 0.02%</span><span class="text-sm text-[#CACACA]">Macet = 0.02%</span></span></button><a href="/" class="hover:text-gray-300 text-lg cursor-pointer transition-all duration-500 text-sm py-2">Beranda</a><a href="/pinjaman" class="hover:text-gray-300 text-lg cursor-pointer transition-all duration-500 text-sm py-2">Pinjaman</a><a aria-current="page" href="/tentang-kami" class="text-white hover:text-gray-300 text-lg cursor-pointer transition-all duration-500 text-sm py-2">Tentang Kami</a><a href="/promosi" class="hover:text-gray-300 text-lg cursor-pointer transition-all duration-500 text-sm py-2">Promosi</a><a href="/artikel" class="hover:text-gray-300 text-lg cursor-pointer transition-all duration-500 text-sm py-2">Artikel</a><a href="https://superlender.pinjamin.com/login" class="my-4 px-2 hover:text-black text-lg text-white hover:bg-white rounded-lg border-2 border-white transition-all duration-500 ease-in-out text-sm py-2">Lender</a></div></nav><div class="scale-110 transition-transform duration-500 ease-in px-6"></div><main><div class="px-5 py-10 md:px-15 lg:px-35 mt-36 md:py-15 lg:mt-36 flex flex-col gap-20 bg-white"><div id="tentang-pinjamin"><div class="flex flex-row items-center gap-3"><img class="w-15" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEsAAABMCAYAAAAlS0pSAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAANUSURBVHgB7dzPThNBHMDx3wyWQiPG2JMCspVKe9Co4URiYk2MicaDb+LBF5C7B30C9QFITEg8eLGePKEYjAGssECFg5IQMZb+2fk5Q0Bq7ezur1VY6O9zacpMCf0ys6WhGQDGGGOs0wlo02wm0yc2Md7bJbohQuJxr7fiyWQNVUI/zQ2Aqpty3Q1oAznWp3Q63l3BC/qhZ7oAT3n654IIUVIkBKqr+ondQoBEw/C0QHiuZPezlDvrAlHoWCZSTw3GlMIRiCopkoh4HwCTQVMFiqdKxsYp0ULF+t6fTW7EvJuoVB9ElF4xFSXhYZhQdVwU3dfDBpNBE77qa1LUQxko4BoxlOEIrLxbdM5fDjM5MFaprO5EPZSBAm9Aa04K9F4tOlknaKJvrOK57MhhCLVjAFqng1WfBE3yjYVe5SJ0DMwtOsN3/WZYY5lrlUJBvQYcavpF4p7fuDVWuSpOQ8cxq8uxXuzt29CrddSq2iNz1hHbQFXBCehAEsQl+5htQECk3uvtF0RwbGOBf2exPRyLgGMRcCwCjkXAsQg4FgHHIuBYBByrgRDg2sY4VgMF8No2xrH+EsvbRo4B+02/iR5PLdn/08Mra890annhgd8EjgXbK+qxs7RwJWjeUdqGLmWyftmbRsD3+pL+KLUU7jMQRyaWXhkp+M94GxJwLAKORcCxCDgWAcci4FgEHIuAYxFwLAKORcCxCDgWAcci4FgEHIuAYxFwLAKORcCxCDgWAcci4FgEHIuAYxFwLAKORcCxCNr+YIhA4ZY8+TazOv+t2J9NKlkbRYEOtEA/7odUsfzZlblVcxJJb6lmzpAYhYhoK1ZN4Zvh4ueZ3fsDX2bX9c3LFSedox6WYUJt9cQms3Nzm+b+zu3U8mBmTUmVE6iOwwGzbkOFULGNmSfW5cUmhosLM83GB91CXkoxDyE1hqpnVtlWj5zUa3gNDphPLLXa7Otm232MyYmdVWQVNphfqF1mbGi5oIPBVLNxRfjFtMP3eJXiUHrMQ9w+rsAcX1JFnLKtJhu/LRkmVCO9Lc/8uS3FWqm3K0/5Hq0KPIvGXGgTP6HvQ9xbv10olKEFzYK1EqqeiSaVKAet8H+p7fOzwqpfpfu5Gg61F+l0pM7bYoyxo+oXa+ZLKlqx3kkAAAAASUVORK5CYII=" alt=""><h1 class="text-xl md:text-3xl text-[#E01F22] font-semibold">Tentang Pinjamin</h1></div><p class="text-lg/8 mt-5">Pinjamin merupakan platform Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) yang berkomitmen menyediakan akses pendanaan yang cepat, aman, dan bertanggung jawab bagi masyarakat Indonesia. Berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) serta terdaftar sebagai anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), Pinjamin menjalankan operasional sesuai dengan prinsip tata kelola yang baik dan kepatuhan terhadap regulasi. Dengan pemanfaatan teknologi, Pinjamin mendukung perluasan inklusi keuangan nasional sekaligus menjadi mitra strategis dalam mendorong pertumbuhan ekonomi digital di Indonesia.</p></div><div id="visi-misi"><div class="flex flex-row items-center gap-3"><img class="w-15" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEsAAABMCAYAAAAlS0pSAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAUeSURBVHgB7ZzPbxtFFMffm13HdVFEpJQDbUnGtZv4QEVQT+FCeoADatWKE7f6P4D+BRRxRoETR5r/oCgVN9Sc6CkiolSq06RZt1FzoEgpiWLs7M7jTVKqxtld76ztzY/OR4q8mXm7++a7897O7KwNYLFYLBbLmw5CD1iRcgggJwFoaG+N6xW9hx5kxK4f7sT+Gn+h6Hnr0CWpxVqR5SkBdJ2IrvG/Q1F2hOJS0Vuagz6zIkvXkOinGF88JJxTAmfS+mMslhYJSU3z5kSyPXBO1pcvQZ/xZOkuEE0lNSfEb4re8i0wwE1qqLu4UGKaSFXh6CN1L6yPlD5WIriRNERFEiMWig8ufieEKpixrq8gZACBuKHPZ7QPUlW3a0VWZBL7jmH4Uqi7vCnDj4BzBPQzb3j81+ZsbxJrUqITvJpAwKsxYcphqT7s5GtHsbxRzgUQcpIdkQR34UcLcETQF54dv8mJ/vr+2s65FeMPXqq+vMPsgcORRXr8PRxRVuQ5Fgy+bi/v1C6MPqAc0vEMbeF31IX6HxbsKxZsuq2Yc6wqRoVjTIJ39PhJvl6CiLeOg1Aa3Q6+8D+0FXPOE9WofSLF4vD7sq1oXUEukztbdqib0HYH5Xx2Nco6VKzdRLh30Mm96naWU5cs0OHGvWtmbylN7d5V9xPRs1zZXqIAZ+BYIm7vL3OmQi0hFBU6GYVjSVi7SIZZRuWsfd0wy8FllkS0yyQMLWFYsQywYhlgxTLAimWAFcsAK5YBViwDrFgGWLEMsGIZYMUywIplgBXLACuWAVYsA6xYBiR+MeRRuZwvKHfUD7ZPEeIApKAQ0HPnpFt/p1bbgC7R/gw26XzDwVOQAl69arkOPW8IUYdtlWifRGIhwmyhRV8EsJ3H3RNBGpoIY9DwP3oqy4sn8s58GtH+Gh8fbG0Fk36LJB8PhErniybwEfJCbfAKzyw36Uon+9gwZF+2XIXfgsI7AUAeeoRSNNZobl+unR4z6hX/nKkMN5rqso/hCwppIIWDun26nbq9cbaxYjkKvwsQVqEPaCcLA/4nuqcksdd267ngU1Iqkb0pup0I+GOcTaRYBHivX0K9OgcLttUIppLY/tsMLvZLqFf+ECzyx69R9ZFiCcJZyAR698l746fjLHS46tCFLLwhuBNVFyqWw/7xbn9DRijhy7j6t3LqPGSEANzabX9YXQg+un0Nv3Z2kmwMAUGq4UFa/IBC2x/es4Ig9q7QawRCqnFbv3BQhLbfjuANsGIZYMUywIplQOKJdD9BpA/qsvR5VL0gmucpYAsOmEMhFjNERNWoSp5N6DHfIhwwNgwNsGIZcCjCkB+9veAPDw45hyPBEy6MPlkuRtXXR8pX9IQbDhgbhgZYsQywYhlgxTLAimVA+PMsN9f1up4JnaYySkCm/gyIXOhT4lCxNnO0BhlCbuDF1bu+yuwRt+ZFnpKLVdlZ/MRMBCOkzdbAwLM4m7NvF2qY2UQa1yoRi78xX8505iEDeEBaq3RYmcYHD1rb/OQBMqBRcOai6iLFGnlae+Yrugd9RAhc5JF7IhFKq4/va3voL/NxF67jTxUsnz13wRU4CT2GEP6U9eXfwJDV0fJkQHQBeogOcd1z9QWJtYMEPOSl8zyvCDsBSep6JQbXdIjrngsp0YuyhMHFbueLWqSWgEX/hHu/kuAlFeMf7lk9UxlWgoxfEhEKm38U/M3Plpaa0CN+KZfz7zedYUjB1knYqPTg1SeLxWKxWN4s/gMM7fFzj6u6NgAAAABJRU5ErkJggg==" alt=""><h1 class="text-xl md:text-3xl text-[#E01F22] font-semibold">Visi dan Misi</h1></div><div id="visi" class="mt-5"><h2 class="text-xl text-[#E01F22] font-semibold">Visi</h2><ul class="list-disc ml-5 text-lg/8 mt-3 flex flex-col gap-3"><li>Menjadi platform P2P Lending terpercaya dan terunggul dalam menciptakan dampak positif yang berkelanjutan bagi individu di seluruh Indonesia, serta mendorong pertumbuhan ekonomi yang paling inklusif dan tangguh.</li></ul></div><div id="misi" class="mt-5"><h2 class="text-xl text-[#E01F22] font-semibold">Misi</h2><ul class="list-disc ml-5 text-lg/8 mt-3 flex flex-col gap-3"><li> Memastikan akses keuangan yang inklusif dengan menyediakan solusi pendanaan yang mudah, cepat, dan aman bagi individu di seluruh Indonesia. </li><li>Membangun ekosistem keuangan yang terpercaya dengan menerapkan standar kepatuhan dan tata kelola terbaik sesuai regulasi OJK.</li><li>Mengoptimalkan teknologi dan inovasi untuk meningkatkan pengalaman pengguna serta efisiensi dalam layanan P2P Lending.</li><li>Menciptakan dampak berkelanjutan dengan mendukung literasi keuangan dan memberdayakan masyarakat menuju kesejahteraan finansial yang lebih baik.</li><li>Menjaga pertumbuhan bisnis yang stabil dan berkelanjutan dengan strategi mitigasi risiko yang kuat serta kolaborasi dengan pemangku kepentingan industri.</li></ul></div></div><div id="people"><div id="tab" class="flex mb-15 justify-between w-full overflow-x-auto no-scrollbar"><button class="py-2 px-10 flex flex-row gap-1 font-semibold focus:outline-none rounded-full cursor-pointer text-[#5F6368] hover:text-[#E01F22]"><img class="w-5" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGfSURBVHgB5ZQ9TsNAEIXHgJImkSyFJjRZmtRIXMAVFQVHyBG4QXIEbsAJUIocwKmgTUuaOEIiDRaRcIOb5Y08SNZm12ubjnzS09j793bWsyb6bwS+AVrrC4QelENpEARf1IKgwqCPEEFDo2sNvcDwm/5qJCa3UN8xbwejhYztIgygHG0fjvF05mi/rjBhhjAYY2HO7oYka7RtEZ5tx3viWEiRn0uJSaltRMVxk9cIu+ogdMhPT2JqtHO25+QzQtpcXTn5yWtswm0kpORnLXFs6cvqGi2pescZMn+V6hwZfVtb9VmNpGqebDsDO2ghzwrqGn1L65rkQf4MA3nlP8O70c9G/E2yqkvsukdluAJPoRB6M0yuqChn7kvwvoLZiuqCCREUQ5/6kA30CCkohGaW/onPgCfOdX2mMk9ZNjWtMop1c+5Lp2ASuY6rDZxJKGuYWU1+1y+Xd0TtYBMlz2YhJAej4X6n22PLaEY2dFEIG92cB5k/FaNY276NYaYams1L2YTUFEyaeAxj7bsrBoHHkG++ouKDM3toidu/p6PnBzJcdPVK6aYdAAAAAElFTkSuQmCC" alt=""> Shareholders</button><button class="py-2 px-10 flex flex-row gap-1 font-semibold focus:outline-none rounded-full cursor-pointer bg-[#E01F22] text-white"><img class="w-5" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGfSURBVHgB5ZQ9TsNAEIXHgJImkSyFJjRZmtRIXMAVFQVHyBG4QXIEbsAJUIocwKmgTUuaOEIiDRaRcIOb5Y08SNZm12ubjnzS09j793bWsyb6bwS+AVrrC4QelENpEARf1IKgwqCPEEFDo2sNvcDwm/5qJCa3UN8xbwejhYztIgygHG0fjvF05mi/rjBhhjAYY2HO7oYka7RtEZ5tx3viWEiRn0uJSaltRMVxk9cIu+ogdMhPT2JqtHO25+QzQtpcXTn5yWtswm0kpORnLXFs6cvqGi2pescZMn+V6hwZfVtb9VmNpGqebDsDO2ghzwrqGn1L65rkQf4MA3nlP8O70c9G/E2yqkvsukdluAJPoRB6M0yuqChn7kvwvoLZiuqCCREUQ5/6kA30CCkohGaW/onPgCfOdX2mMk9ZNjWtMop1c+5Lp2ASuY6rDZxJKGuYWU1+1y+Xd0TtYBMlz2YhJAej4X6n22PLaEY2dFEIG92cB5k/FaNY276NYaYams1L2YTUFEyaeAxj7bsrBoHHkG++ouKDM3toidu/p6PnBzJcdPVK6aYdAAAAAElFTkSuQmCC" alt=""> Komisaris</button><button class="py-2 px-10 flex flex-row gap-1 font-semibold focus:outline-none rounded-full cursor-pointer text-[#5F6368] hover:text-[#E01F22]"><img class="w-5" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGfSURBVHgB5ZQ9TsNAEIXHgJImkSyFJjRZmtRIXMAVFQVHyBG4QXIEbsAJUIocwKmgTUuaOEIiDRaRcIOb5Y08SNZm12ubjnzS09j793bWsyb6bwS+AVrrC4QelENpEARf1IKgwqCPEEFDo2sNvcDwm/5qJCa3UN8xbwejhYztIgygHG0fjvF05mi/rjBhhjAYY2HO7oYka7RtEZ5tx3viWEiRn0uJSaltRMVxk9cIu+ogdMhPT2JqtHO25+QzQtpcXTn5yWtswm0kpORnLXFs6cvqGi2pescZMn+V6hwZfVtb9VmNpGqebDsDO2ghzwrqGn1L65rkQf4MA3nlP8O70c9G/E2yqkvsukdluAJPoRB6M0yuqChn7kvwvoLZiuqCCREUQ5/6kA30CCkohGaW/onPgCfOdX2mMk9ZNjWtMop1c+5Lp2ASuY6rDZxJKGuYWU1+1y+Xd0TtYBMlz2YhJAej4X6n22PLaEY2dFEIG92cB5k/FaNY276NYaYams1L2YTUFEyaeAxj7bsrBoHHkG++ouKDM3toidu/p6PnBzJcdPVK6aYdAAAAAElFTkSuQmCC" alt=""> Direktur</button></div><!----><div><div id="activity-komisaris" class="w-full flex flex-col"><h1 class="text-xl text-[#E01F22] font-semibold">Radityo Utomo Suhud</h1><p class="text-lg/10 mt-3">Radityo Utomo Suhud menjabat sebagai Komisaris, dengan membawa pengalaman profesional selama 15 tahun di berbagai sektor industri. Sebelum bergabung dengan PT Progo Puncak Group, Radityo telah mengembangkan keahlian dalam bidang konsultasi manajemen, urusan publik, dan hubungan pemerintahan. Beberapa posisi penting yang pernah dijabatnya meliputi Director Public Affairs di BCW Global, Managing Director di AA Advisory, Regional Public Policy Manager for South East Asia and South Asia di Kuaishou Technology, serta Vice President Business Government Relations di Manulife. Radityo meraih gelar Master of Arts dalam bidang International Politics dari University of Manchester dan gelar Bachelor of Arts dalam bidang Psikologi dari University of Queensland, setelah sebelumnya menyelesaikan studi di bidang Psikologi di Universitas Indonesia. Dengan keahlian dan pengalaman yang dimilikinya, Radityo dipercaya untuk mengarahkan Perusahaan untuk berkontribusi secara signifikan terhadap perekonomian Indonesia dan menjadi solusi keuangan yang inovatif dan inklusif.</p></div></div><!----></div><div id="laporan-keuangan"><div class="flex flex-row items-center gap-3 mb-7"><img class="w-15" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEsAAABMCAYAAAAlS0pSAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAURSURBVHgB7ZxBbxtFFIDfGzuO5KgiYA4goWYdQtobQZzSUyPfUCpxaa9Nj/QEyg9oK7hG4gTHpEfCBVSE1INFuDQnRDlUNFZSr1EFJ9NIjSIl9c7rm3Xsuttde8byrB1nvku8s89jz5eZN7NjewEcDofj9IDRgqrnTQOIFQH4MZxRJMDvRX9vI1r+hqza+dl1QliBMw9uebW9pddKOg9Ur0ISz8ARQijfLvr+futYdJ48ObEPDoXfKUohohGEeEMFwtlmnz18FS3EpOiqd9FrPc5AsEgy8GBMQQF+ALnt1nHRf+zHxoEGVW/uspA0D2OKFFgp+rtbveIEOLRxsgxwsgxwsgxwsgxwsgxwsgxwsgxwsgxwsgxwsgxwsgzIwojAF7N5vlg/hD5Qz0UpS4C4SAAVgXgPJNVhwAxVViiI6Crvoi0gUZ73kOpIcI9PbWtXIrBARDcR4QOuR22jLEqiAn+GsAYDZniyuJEsaJWACq8KqaD2/5EwzwflXlVkWFCDRYnX6lD7TlgACwxFFveCeSL5BT/MxwfQskSx3W1YSpCXOPBqXB1qKGpt1BkyjARfkqB6VIIoCBub5163nHge6QoiXo+rQwI+5YBNsECqPYuH3DUeIyXN6BILeUgElVZJmMiJ6+C8FP8cLGcINkPdFkilZ6lGcm9YTRaFZc4zD6KlAdCV9kEzka+yiFhRamLAUJQ97Pesk0TOj2KTLveeTR47ZR6aeYGw0Dm0OO+off8SJ/KduER+EnMoQdxFoIdgGauyuiVy1UjuTd+TbA4znuoPJcEviOEw6wik5QBgGWJzHNY5P62xxIGvqeKwKUsl8mvxp5qNpEgjOSeUOUddgnDN1CRpIlCJPEP4HaQk6uT9DR41WxEmiEKoEOE3SY3k1fcP0JMwkX+dpiiFrQS/EF/MiVyGwyZx/aRmv7hk364hhUSeRGpLh1Yi14nly5Uf+d/4Lktpf7CbZiJPwoqsrMT1hoCbEM5eWOfuu9FK5DqoZM9i18IJAmmee1o9kPhXtx6ZBlZkBQhPVV6aIHjnBeL/1GcjwwUpYUUtMYWlhaYJ1oah6gUs7XAUGjko3OafAU6WAU6WAU6WAU6WAU6WAU6WAVqyeC/8OYwxuu3TkpUTQapX92mTExNa7dOS9d7U1L98UXsMY8pBtvGfTpyWLHz06DjIoA9jiPpa90e7u0c6sdoJ3puafEAoDmCM4B2Ng6PJzB+68dqyVO/KNjL3x0WYEpVt5O5f3NnRnryMP7h9fOHCucmj4NPT+osLlXtVSvk7C9ufaQ6/9nOhT36dm5v8pJF9/1i+KPC4PweDQNLnGQFvvSrAff5k52cYAGp5oGa9PzmZm0pqvxsYIfyZ2Sr/8TqLvNqTIowIbgVvgJNlgJNlgJNlgJNlgJNlwMjIqnqex3+mI8XTnb/VHjZDX2cpSUKKW91uvIGEG1JM3En6oXdaDE2WjqQow5aWuqx+JEUZlrTUZBlJQtwCoss9w1KWZj3BK0nqZkBIotpLFCJuEOaKnr+3RCiLvI1yt1s8n19BOq7Wzn+4nsZEYLVn1bzZW0Rwu1eckiQhvoc0Z0m8zb3oes96+LVm/nlyByxhTZa6ywiS/K1bTDdJb9anJ403J5d07v7RDxaHIXlJZ1rDbcbfu6Gbb4q+7xf96krv4UnTYAmLsoKfIHK3pH4kRekhzQeYsPY1Sqs5qzl0xJfNo9y3NmatNF7D4XA4TiMvAUYNDuDVZvS4AAAAAElFTkSuQmCC" alt=""><h1 class="text-xl md:text-3xl text-[#E01F22] font-semibold">Tentang Pinjamin</h1></div><div id="laporan-keuangan" class="flex flex-col lg:flex-row w-full gap-10 lg:gap-0 justify-between"><div class="flex flex-row items-center gap-5 cursor-pointer"><img class="w-18" src="/assets/2025-icon-BX6y9uTn.svg" alt=""><p class="text-lg font-semibold">Laporan Keuangan yang telah diaudit <br> PT. Progo Puncak Group</p></div><div class="flex flex-row items-center gap-5 cursor-pointer"><img class="w-18" src="/assets/2024-icon-DgsCRVDg.png" alt=""><p class="text-lg font-semibold">Laporan Keuangan yang telah diaudit <br> PT. Progo Puncak Group</p></div></div></div><div id="pelaporan" class="flex flex-col"><div class="flex flex-row items-center gap-3 mb-5"><img class="w-15" src="data:image/png;base64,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" alt=""><h1 class="text-xl md:text-3xl text-[#E01F22] font-semibold">Pelaporan Dugaan Pelanggaran</h1></div><p class="text-lg/10">Pinjamin berkomitmen untuk membangun lingkungan bisnis yang sehat dan berintegritas, serta bertujuan menjadi penyedia layanan Pendanaan Bersama Berbasis Teknologi Informasi (peer to peer lending) yang terpercaya dan memberikan layanan berkualitas.</p><a href="/tentang-kami/whistleblowing" class="self-center" target="_blank" rel="noopener"><button style="animation:pulsate 2s infinite ease-in-out;" class="bg-[#E01F22] text-white cursor-pointer text-xl px-3 py-1 w-60 font-light rounded-full self-center mt-10"> Pengaduan </button></a></div></div></main><div id="footer-section" class="w-full flex flex-col items-center bg-gradient-to-b from-[#E01F22] to-[#000000] px-3 md:px-15 py-10 lg:px-30 lg:py-20"><div id="footer-whitebox" class="bg-white rounded-4xl w-full py-10 px-15"><img class="w-[150px] h-auto mb-8" src="/assets/logo-Brc2CNJZ.png" alt="Logo"><div class="flex flex-col xl:flex-row"><div class="left flex flex-col justify-between w-full xl:w-[60%]"><div class="flex flex-col md:flex-row gap-10"><iframe class="rounded-3xl mb-8 w-[200px] h-[200px]" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6754.923227654848!2d106.82114397798706!3d-6.225915690334215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb608c480927%3A0x5e730fd16adfd537!2sPinjamin%20(PT%20Progo%20Puncak%20Group)!5e0!3m2!1sen!2sid!4v1742440422337!5m2!1sen!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border: 0px;"></iframe><div class="flex flex-col"><h1 class="text-[#E01F22] font-bold mb-5 text-lg lg:text-2xl">PT Progo Puncak Group</h1><div class="flex gap-5 flex-row w-[90%]"><img class="w-[30px] object-contain" src="data:image/png;base64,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" alt=""><p class="text-sm font-light">Menara Caraka, 1 Jl. Mega Kuningan Barat Blok E.4.7, Kota Administrasi Jakarta Selatan, DKI Jakarta 12950</p></div></div></div><div class="flex flex-col xl:flex-row gap-5 py-5"><button class="undefined text-center w-[210px] px-4 py-3 border-2 border-gray-300 bg-black text-white rounded-2xl cursor-pointer"><div class="gplay-button flex flex-row justify-around items-center"><img class="w-[45px] object-contain" src="/assets/qr-r2TWS6VZ.png" alt=""><div class="flex flex-col"><p class="text-sm text-left">Dapatkan di</p><p class="text-lg font-medium">Google Play</p></div></div></button><button class="undefined text-center w-[210px] px-4 py-3 border-2 border-gray-300 bg-black text-white rounded-2xl cursor-pointer"><div class="gplay-button flex flex-row justify-around items-center"><img class="w-[45px] object-contain" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD0AAABCCAYAAADkFt79AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAANJSURBVHgB5ZuNddowEMf/zusAdANlgmYEZ4KmE5RukE6QMEHoBJAJSCcwmQA2QBuEDa53SKKK8YdsoMWX33v3SEAW/vv0eToyDAAiGvHLHdsXNsP2nGXZCzTCYnO2gg4ZQxsNYgN30AQLeqJ2cmhA+i3bKkEwQQNdBDM6BjAWMqN0xhg6IqKD4A00IEI6iM4xdDp6+REaoPTBaw4NkBuxP45ggdyqq417aIKa+3PBZnAmPuEy2LKt2V7ZpryD2uKMZPhPeE/KlnHLIm3iNVJ+lFq+jt6iyc2ZN3B7XHkd+Y/ESxbOa2u+wSV64B9K2EPncPvoMuvou16OfRh1NyKDj+yC3iidDbllZp5Qv2F7oOZtZRMyBY5xCriimyNuJGZD/gGQa6qh7vsT1R9/zxh9Iffkh8qMKmaBrEGseGIB15+GjGW7jft7pWj/dApUDx5DxCISflX+NPKwgR4M3Eywo2px8gA3BWnBsv2Ip853zZvciDeDHmQevy2v8MqiJTJhoINKwcK+T3svG+jAsn2rW8PvPc2iV9DTl6+blqQ7T/spSovgedsaPDRvTcckk7YCQfRX6GCestMKorU07d8phTK/AnuDDj6nRF3E0wY62KaGmUT0CDpIjqtd4QOiSXRyixXRZw23/kNGlBgr1yRayFMKXfnJXIvw7ymFQp/WIjpPaeJB9Cv08NRWIIheQw931HKwEEQvoYtFUzOPgwiy/tayOhMsSvHuQLw4eYYuDFvBzjzYQcaiNWbVGjY51HuI3yxHQ7U18RjLNuHmPi+vvX9BL4ZNDvSmZU9rCijUcf3O034Trm1Ai1nKaF61tXyEXnYOPRDt5zWNfdvKICZ/1J1PS9+Wcy1NI/l17fm04Pt2a9B8QMxbMxEC7HHJRsgxbCxS0i8CftEuB3tDbua35Vy2xsCgfzo/MVwmfZP3xOOPNDwWdXqS0yTJ5V0nxaAuAIuabaXQRbT0axnYLv2wz6JBsNApIdYLl4HN4DKRqVYEN4a/OmcBn9DjtvS/wXFYuDyT88X7qPvgVvhr9smwFXX2TY4t6Iy/BKi6yaLhZiRFeko9fk9FLg1arl21iM3RkZNk9tPfRB2xrbflqZLOff3BENXf65DiD016X26e0vTeAAAAAElFTkSuQmCC" alt=""><div class="flex flex-col"><p class="text-sm text-left">Download di</p><p class="text-lg font-medium">App Store</p></div></div></button></div></div><div class="right flex flex-col gap-3 justify-between"><h1 class="text-[#E01F22] font-semibold mb-2 text-lg">Customer Service</h1><div class="flex flex-row gap-5 items-center"><img class="w-[30px] object-contain" src="data:image/png;base64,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" alt=""><p class="text-sm font-light">+6221-3020-8030</p></div><div class="flex flex-row gap-5 items-center"><img class="w-[30px] object-contain" src="data:image/png;base64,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" alt=""><p class="text-sm font-light">cs@mail.pinjamin.com</p></div><div class="flex flex-row gap-5 items-center"><img class="w-[30px] object-contain" src="data:image/png;base64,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" alt=""><p class="text-sm font-light">Senin - Minggu 08.00-20.00 WIB</p></div><h1 class="text-[#E01F22] font-semibold mt-3 text-lg">Media Sosial Resmi Kami</h1><div class="flex flex-row justify-start gap-2 md:gap-10"><img class="w-[30px] object-contain cursor-pointer" id="btn-tiktok" src="data:image/png;base64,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" alt=""><img class="w-[30px] object-contain cursor-pointer" id="btn-instagram" src="data:image/png;base64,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" alt=""><img class="w-[30px] object-contain cursor-pointer" id="btn-linkedin" src="data:image/png;base64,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" alt=""></div></div></div></div><div class="flex flex-row flex-wrap gap-2 text-center md:gap-4 lg:gap-6 justify-center w-full mt-5"><a class="text-[#E01F22] w-40 md:w-50 flex items-center justify-center bg-white px-1 md:px-5 md:py-2 hover:text-white hover:bg-[#E01F22] rounded-4xl text-xs md:text-sm" href="/disclaimer" target="_blank">Disclaimer</a><a class="text-[#E01F22] w-40 md:w-50 flex items-center justify-center bg-white px-1 md:px-5 md:py-2 hover:text-white hover:bg-[#E01F22] rounded-4xl text-xs md:text-sm" href="/kebijakan-privasi" target="_blank">Kebijakan Privasi</a><a class="text-[#E01F22] w-40 md:w-50 flex items-center justify-center bg-white px-1 md:px-5 md:py-2 hover:text-white hover:bg-[#E01F22] rounded-4xl text-xs md:text-sm" href="/syarat-dan-ketentuan" target="_blank">Syarat dan Ketentuan</a><a class="text-[#E01F22] w-40 md:w-50 flex items-center justify-center bg-white px-1 md:px-5 md:py-2 hover:text-white hover:bg-[#E01F22] rounded-4xl text-xs md:text-sm" href="/frequently-asked-question" target="_blank">FAQ</a><a class="text-[#E01F22] w-40 md:w-50 flex items-center justify-center bg-white px-1 md:px-5 md:py-2 hover:text-white hover:bg-[#E01F22] rounded-4xl text-xs md:text-sm" href="/account-deletion" target="_blank">Hapus akun</a></div><div class="flex flex-col text-white"><h1 class="text-xl text-center lg:text-2xl font-medium mb-8 mt-15">PERHATIAN</h1><div class="flex flex-col lg:flex-row justify-between text-sm pl-5 tracking-wider leading-8"><ol class="list-decimal w-full lg:w-[45%] gap-3 flex flex-col" start="1"><li>LPBBTI adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana dalam melakukan Pendanaan konvensional atau berdasarkan Prinsip Syariah secara langsung melalui Sistem Elektronik dengan menggunakan internet;</li><li>Kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan peraturan perundang-undangan yang terkait dengan LPBBTI;</li><li>Penyelenggara adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI baik secara konvensional atau berdasarkan Prinsip Syariah;</li><li>Penyelenggara berizin dan diawasi oleh Otoritas Jasa Keuangan;</li><li>Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;</li><li>Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna;</li><li>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas Pendanaan disesuaikan dengan kemampuan Pengguna dalam melakukan transaksi;</li></ol><ol class="list-decimal w-full lg:w-[45%] gap-3 flex flex-col" start="8"><li>Seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana. Penyelenggara bertanggung jawab dalam hal terjadi kelalaian atau kesalahan yang disebabkan oleh Penyelenggara dan menimbulkan kerugian bagi Pemberi Dana;</li><li>Pengguna menjamin keaslian seluruh dokumen yang disampaikan. Atas setiap pemalsuan dokumen atau tindak pidana lain yang dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang;</li><li>Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan;</li><li>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana; dan</li><li>Hal lain yang perlu diperhatikan terkait karakteristik produk yang dimiliki oleh Penyelenggara.</li></ol></div><p class="mt-15 self-center text-center text-sm font-semibold">Hak Cipta © 2025 PT Progo Puncak Group. Semua Hak Dilindungi Undang-Undang.</p></div></div></main></div></div>
+  
+
+</body></html>

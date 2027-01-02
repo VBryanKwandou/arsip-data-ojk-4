@@ -1,0 +1,1117 @@
+<!DOCTYPE html> 
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="singapore loans, singapore loan, loan in singapore, personal finance, mutual fund, singapore funds, singapore investment, singapore investments, investment in singapore">
+    <meta name="apple-itunes-app" content="app-id=1061018232">
+    <meta name="google-play-app" content="app-id=com.app.seedin">
+
+    <link rel="manifest" href="/.well-known/manifest.json">
+
+    <link rel="icon" type="image/png" href="/images/seedin_favicon.png?t=1.61" />
+    
+    
+    	    	
+	<script src="/asset/js/jquery.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery.password.validator.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/popup-hook.js?t5.09" type="text/javascript"></script>
+    
+         	
+       	 <meta name="description" content="&quot;SeedIn is Singapore&amp;apos;s largest Take Your Business Further where local SMEs seeking short-term financing connect with lenders.&quot;">
+     	 <link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap-extension.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap-toggle.min.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap-datepicker/css/bootstrap-datepicker.min.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap-slider/dist/css/bootstrap-slider.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/remodal/jquery.remodal.css?t5.09" media="screen" />
+<title>Kredible - About Kredible</title>
+        
+    <script>
+		var app = {"urlbase":"\/","urlsite":"\/","is_guest":true,"currency_code":"Rp","currency_short_code":"Rp","currency":"Rp","currency_sign":"Rp","system_date_format_form":"dd\/mm\/yyyy","withdrawable":5000,"paypal_fee_rate":null,"paypal_charge":null,"paypal_rebate":null,"product_b":2,"icet":true,"is_admin":false,"csrf_token":"34c3150043f6bd0f1bc671e80fc756b23d459678","csrf_token_name":"YII_CSRF_TOKEN"};
+
+                    var openLoginModal = false;            
+        
+	</script>
+
+            <!-- Facebook Pixel Code -->
+        <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window,document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+         fbq('init', '816613208450831'); 
+        fbq('track', 'PageView');
+        </script>
+        <noscript>
+         <img height="1" width="1" 
+        src="https://www.facebook.com/tr?id=816613208450831&ev=PageView
+        &noscript=1"/>
+        </noscript>
+        <!-- End Facebook Pixel Code -->
+    
+    
+        	<meta property="og:title" content="Kredible - About Kredible" />
+    
+        	<meta property="og:description" content=""SeedIn is Singapore&apos;s largest Take Your Business Further where local SMEs seeking short-term financing connect with lenders."" />
+    
+    
+    <meta property="og:image" content="https://www.kredible.co.id/file/banner?img=seedin.jpg" />
+    
+
+<style type="text/css">
+html,body,div,span,img,table,tbody,tfoot,thead,tr,th,td,header{border:0;font-size:100%;font:inherit;vertical-align:baseline;margin:0;padding:0 }
+body{line-height:1}ol,ul{list-style:none}table{border-collapse:collapse;border-spacing:0}
+body{background:#fff; width:100%; margin:0; font-family:'Open Sans', Arial, Helvetica, sans-serif; font-size:13px; line-height:19px; -webkit-font-smoothing:antialiased; font-smoothing:antialiased; -webkit-transition: opacity 1s ease; -webkit-text-size-adjust: 100%; }
+p{margin:0 0 15px; -webkit-margin-before:0; -webkit-margin-after:15px; }
+table{border-spacing:0px; border-collapse:collapse; }
+a{text-decoration:none; color:#6aa2db;}
+a, a:active, img:active{outline:0;}
+img{border:0; outline:0;}
+ul{margin:0; padding:0;}
+b, strong{font-weight:bold;}
+i, em{font-style:italic;}
+u{text-decoration:underline;}
+.wrapper{height:100%; margin:0 auto; width:100%; max-width:990px; box-sizing:border-box; }
+.logo{position:relative; z-index:10;}
+.logo img{float:left;}
+.main{margin:10px 0 25px; overflow:hidden;}
+/*#topmenu{z-index:5000; width:100%; position: fixed; top: 0; left: 0; }*/
+.topbar{background:#003370; color:#fff; height:39px; }
+.topbar a{color:#b2d8fe;}
+.topbar > .wrapper > a{padding:10px 0;}
+.topnav{float:right;height: 29px}
+.topnav li{float:left; position:relative; }
+.topnav li > a{color:#fff; display:block; margin:0 15px; position:relative; padding:10px 0;}
+.topnav li > a:hover{color:#b2d8fe;}
+.topnav li:last-child > a{margin-right:0;}
+#pop_login, #pop_faq, #pop_help, #pop_about_us{display:none; visibility:hidden;}
+.got_qn{float:left; display:block;}
+.mainnav ul{float:right; overflow:hidden; margin:25px 0 0;}
+.mainnav li{margin:0 0 0 25px;}
+.mainnav li a{display:block;}
+
+.navbar{background:rgba(251,251,251,0.8); padding: 20px 0; overflow:hidden; border-radius:0px !important; }
+.navbar a{color:#6d6d6d; font-size:13px; text-transform:uppercase;}
+.navbar .fa{font-size:14px; color:#999; margin-right:3px;}
+.mob_menu_toggle{font-size:20px; color:#6d6d6d; position:absolute; right:10px; top:10px; display:none; }
+.mob_menu_toggle .fa{font-size:20px;}
+#confirm-overlay{width:100% !important; }
+@media only screen and (max-width : 1024px) { 
+	.topbar .wrapper,
+    .main .wrapper{padding:0 10px;}
+    .logo{margin-left:10px;}
+}
+@media only screen and (max-width : 640px) {
+	.topbar{height:29px;}
+    .topbar > .wrapper > a, .topnav li > a{padding:5px 0;}
+    .logo{margin-bottom:10px;}
+}
+@media only screen and (max-width : 480px) { 
+    .logo{margin-bottom:5px;}
+    .logo img{height:35px;float:none;}
+    .navbar .logo{width: 100%;margin: 0 auto 6px;text-align: center;}
+    .got_qn{display:none;}
+    .topbar{text-align:center;}
+    .topnav{display:block; float:none; width:100%;}
+    .topnav li{float:none; display:inline-block;}
+    .topnav li > a{margin:0 10px;}
+}
+
+
+#smart-banner-space {
+    width: 100%;
+    height: 82px;
+    background-color: gray;
+    overflow: hidden;
+    display: none;
+}
+
+</style>
+
+            <!-- Global site tag (gtag.js) - Google Ads: 803801123 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-803801123"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'AW-803801123');
+        </script>
+    </head>
+
+<body class="">
+ 
+
+<div class="container" style="width: 100% !important; padding: 0;">
+
+
+    <div id="topmenu" class="topmenu-fixed">
+    	<!-- div style="background-color:#000; color:#fff; font-size:11pt; text-align:center; padding:10px;"> <b><span style="color:#CF9A2C; font-size:20px;">Announcement :</span> <br></b>SeedIn (Singapore)’s online platform will be undergoing a maintenance on Thursday (2 July 2015) from 08 00 – 09 00 Hours (+GMT). <br>During the maintenance, all transactional functions will be disabled. We seek for your kind understanding! </div -->
+        <div class="topbar">
+            <div class="wrapper">
+               <div class="pull-left" style="margin: 10px 10px 0 0;">
+                    Language : <span class="language" data-value='english'>English</span> | 
+                    <span class="language" data-value='bahasa'>Indonesia</span>
+                </div>
+                <!--<div class="geosite dropdown" style="float: left">
+                    <a href="javascript:void(0)"  id="countries" data-toggle="dropdown" >
+                        <i class="flag-icon flag-icon-id"></i> ID <span class="caret"></span>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="countries" style="min-width: inherit;">
+                        <li><a href="https://sg.seedin.tech"><i class="flag-icon flag-icon-sg"></i> EN</a></li>
+                        <li><a href="https://kh.seedin.tech"><i class="flag-icon flag-icon-kh"></i> KH</a></li>
+                        <li><a href="https://tw.seedin.tech"><i class="flag-icon flag-icon-tw"></i> 繁體</a></li>
+                        <li><a href="https://ph.seedin.tech"><i class="flag-icon flag-icon-ph"></i> EN</a></li>
+                    </ul>
+                </div>-->
+
+                <ul class="topnav">
+                    <!--<li class="mobile_hide"><a href="/about-us"  ><i class="fa fa-users"></i> About Us</a></li>
+                    <li class="mobile_hide"><a href="/faq"  ><i class="fa fa-question-circle"></i> FAQ</a></li>-->
+                    <!--<li><a href="#">LEND</a></li>
+                    <li><a href="#">BORROW</a></li>-->
+                    <li><a href="javascript:void(0);" onclick="return toggleHelp()">Help <i class="fa fa-caret-down"></i></a>
+                        <div id="pop_help">
+                            <a href="/faq">FAQ</a>
+                            <hr>
+                            <a href="kredble-care">Kredible Care</a>
+                        </div>
+                    </li>
+                    <!--<li><a href="javascript:void(0);" onclick="return toggleAboutUs()">ABOUT US <i class="fa fa-caret-down"></i></a>-->
+                        <!--<div id="pop_about_us">
+                            <a href="#">About Kredible</a>
+                            <hr>
+                            <a href="#">BLOG</a>
+                        </div>-->
+                    <!--</li>-->
+                    <li><a href="about-us">About Us</a></li>
+                    
+                        
+                        <li><a href="javascript:void(0);"  onclick="return modLogin(null,'')"><i class="fa fa-user"></i> Sign In</a>
+            			    <form id="login-form" action="/" method="post">
+<div style="display:none"><input type="hidden" value="34c3150043f6bd0f1bc671e80fc756b23d459678" name="YII_CSRF_TOKEN" /></div>
+                            <div class="form_login" id="pop_login">
+                                <!--<a href="" class="btn_loginfb"><i class="fa fa-facebook-official"></i> Login with Facebook</a>
+                                <hr>-->
+                                <div class="form_group">
+                                    <input type="hidden" name="LoginForm[a]" id="LoginForm_a" value="">
+                                    <input type="hidden" name="mailtrackid" id="mailtrackid" value=""  >
+                                    <input type="hidden" name="site_referrer" value="" />
+                                    <input type="hidden" name="utm_source" value="" />
+                                    <input type="hidden" name="utm_campaign" value="" />
+                                    <input type="hidden" name="utm_term" value="" />
+                                    <input type="hidden" name="utm_content" value="" />
+                                    <input type="hidden" name="utm_medium" value="" />
+
+                                    <input type="text" placeholder="Email"  name="LoginForm[username]" id="LoginForm_username" autocorrect="off">
+
+                                    <input type="password" placeholder="Password" name="LoginForm[password]" id="LoginForm_password"  autocorrect="off" autocomplete='off' >
+
+                                                                            <select name="LoginForm[login_as]">
+                                            <option value="1" selected="selected">Login as Lender</option>
+                                            <option value="2">Login as Borrower</option>
+                                        </select>
+                                    
+                                    <em><a href="/request-password">Forgot your password?</a></em>
+                                    <div class="btn_cont">
+                                        <a  class="btn btn_blue small" id="btn_login_submit"  >
+                                            <img src="/images/loader.svg" class="inline-ajax-loader" height="15">
+                                            <span>Sign In</span>
+                                        </a>
+                                        <div class="hideSubmitButton"> <input type="submit" name="yt1" value="Submit" /> </div>
+                                    </div>
+
+                                                                    </div><!-- .form_group -->
+                            </div><!-- form_login -->
+            			</form>        			</li>
+			
+                        <li>
+                            <a href="/register"  class="bootstro" data-bootstro-content="<table><tr><td><img src='/images/tour_icon01.png'></td><td><h3>REGISTER AS A MEMBER</h3>Register as a SeedIn member to begin. It’ll only take 12 seconds and it’s free!</td></tr></table>" data-bootstro-width="500px" data-bootstro-placement="bottom" data-bootstro-step="0"><i class="fa fa-user-plus"></i> Sign Up</a>
+                        </li>
+
+                    
+                </ul>
+                
+            </div>
+        </div>
+		
+		<div class="clearboth"></div>
+		
+        <div class="navbar">
+            <div class="wrapper">
+                <a href="/" class="logo left"><img src="/images/logo_seedin.svg?t=1.61" height="80"></a>
+                <div class="mainnav_cont">
+                    <a href="javascript:void(0);" class="mob_menu_toggle"><i class="fa fa-bars"></i></a>
+                    <div class="mainnav">
+
+                        <a href="/" class="logo right">
+                            <img src="/images/logo_afpi.png" style="width: 120px;">
+                        </a>
+                        <a href="/" class="logo right">
+                            <img src="/images/logo_ojk.png" style="height: 52px;">
+                        </a>
+                        <ul style="padding-right: 10px;">
+                                                        
+                                <!--<li id="main_nav_why_invest">
+                                    <a href="/be-an-investor">
+                                        <i class="fa fa-line-chart"></i> Why Invest
+                                    </a>
+                                </li>
+                                <li id="main_nav_why_borrow">
+                                    <a href="/business-loan">
+                                        <i class="fa fa-money"></i> Why Borrow
+                                    </a>
+                                </li>-->
+
+                             
+                            <!--<li id="main_stat"><a href="https://www.kredible.co.id/statistics"  ><i class="fa fa-bar-chart"></i> Statistics</a></li>-->
+                            <!--<li id="main_nav_blog"><a><i class="fa fa-bookmark"></i> TKB 90: 13.22%</a></li>-->
+                            <li id="main_nav_blog"><a><i class="fa fa-bookmark"></i> TKB 90: 93.68%</a></li>
+                            <!--<li id="main_nav_blog"><a href="https://www.kredible.co.id/insights" class="bootstro" data-bootstro-content="<table><tr><td><img src='/images/tour_icon04.png'></td><td><h3>VISIT OUR BLOG</h3>Gain insights, tips and stories of raising capital in Singapore by subscribing to our blog.</td></tr></table>" data-bootstro-width="500px" data-bootstro-placement="bottom" data-bootstro-step="3"  ><i class="fa fa-bookmark"></i> INSIDER INSIGHTS</a></li>
+                            <li><a href="https://events.seedin.tech/weconnect" title="WeConnect" target="_blank"><i class="fa fa-users"></i> WeConnect</a></li>-->
+
+                        </ul>
+                    </div><!-- .mainnav -->
+                </div><!-- .mainnav_cont -->
+            </div>
+        </div><!-- .navbar -->
+	    </div><!-- #topmenu -->
+    <div class="pg-sub main" style="overflow: visible;">
+   		<div class="about-story">
+        <img src="/images/kredble/aboutus/aboutus_banner.png" width="100%">
+        <div class="wrapper">
+                <h2>About Kredible</h2>
+                <br>
+                <p>
+                        Kredible is one of Asia’s leading peer-to-peer crowdfunding
+                        platform that has been registered and supervised by the Financial
+                        Services Authority (OJK) since April 2019.
+                </p>
+                <p>
+                        Kredible strives to promote financial inclusion for the underbanked
+                        as well as providing a platform for Lenders looking to contribute to the growth of small
+                        and medium sized businesses in Indonesia.
+                </p>
+                <p>
+                        Our goal is to enable Lenders and businesses
+                        connect so that businesses can gain access to alternative sources
+                        of financing while Lenders are able to tap into alternative types
+                        of asset classes.
+                </p>
+        </div>
+</div>
+
+<div class="clearboth"></div><br><br>
+
+<div class="team_section">
+        <div class="wrapper">
+                <div class="mission-cont">
+                        <table class="mission-table">
+                                <tr style="font-size: small; width: 100%">
+                                        <td style="width: 50%; vertical-align: top" class="mission-one">
+                                                <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                                                        <img src="/images/kredble/aboutus/our_mission1.png" width="110px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8">
+                                                        <h3>Our mission</h3>
+                                                        Creating long-term mutually benefiticial
+                                                        relationship between Borrowers,
+                                                        Lenders and financial institutions.
+                                                </div>
+                                        </td>
+                                        <td style="width: 50%; vertical-align: top" class="mission-two">
+                                                <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                                                        <img src="/images/kredble/aboutus/our_mission2.png" width="95px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8">
+                                                        <h3>Our vision</h3>
+                                                        To become one of the best financial
+                                                        service providers in Indonesia.
+                                                </div>
+                                        </td>
+                                </tr>
+                                <tr style="font-size: small; width: 100%">
+                                        <td style="width: 50%; vertical-align: top" class="mission-three">
+                                                <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                                                        <img src="/images/kredble/aboutus/our_mission3.png" width="90px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8">
+                                                        <h3>Our values</h3>
+                                                        We care for our customers,
+                                                        teammates, community and our
+                                                        environment.
+                                                </div>
+                                        </td>
+                                        <td style="width: 50%; vertical-align: top" class="mission-four">
+                                                <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                                                        <img src="/images/kredble/aboutus/our_mission4.png" width="100px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8">
+                                                        <h3>Our culture</h3>
+                                                        Always maintaining an innovative,
+                                                        curious and positive mindset.
+                                                </div>
+                                        </td>
+                                </tr>
+                        </table>
+                </div>
+                <br><br>
+                <div class="profile-cont">
+                        <table class="profile-table">
+                                <tr style="font-size: small">
+                                        <td>
+                                                <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2">
+                                                        <img src="/images/kredble/aboutus/img_bpk_vincent.png" width="242px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-10 col-lg-10 profile-left">
+                                                        <b>Vincent Tandanu<br>Co-Founder & CEO</b><br><br>
+                                                        Vincent Tandanu, an Indonesian (born in Jakarta), is the CEO and Co-Founder of KREDIBLE, He is
+                                                        responsible for developing the overall strategy and direction od Kredible initiatives, including product
+                                                        development and strategic partnerships.<br><br>
+                                                        Before founding Kredible, Vincent was the head of Business Development in PT. Buana Finance TBK.
+                                                        Vincent also co-founded GIOI restaurant and Porter.id, a logistic technology company, in Indonesia.<br><br>
+                                                        Vincent received his bachelor of business administration from the University of San Fransisco
+                                                        California in 2010.
+                                                </div>
+                                        </td>
+                                </tr>
+                                <tr style="font-size: small">
+                                        <td>
+                                                <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2">
+                                                        <img src="/images/kredble/aboutus/img_bpk_karman.png" width="242px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-10 col-lg-10 profile-left">
+                                                        <b>Karman Tandanu<br>President Commissioner</b><br><br>
+                                                        Mr. Karman Tandanu is currenty the President Commissioner of Kredible. An Indonesian Citizen
+                                                        (68 years old), Mr. Karman Tandanu started his career at PT. Bank Buana Indonesia TBK in 1975.<br><br>
+                                                        In his illustrious career in multifinance, Mr. Tandanu has served as a Director in PT. Bank Buana
+                                                        Indonesia TBK from 1975 to 2005 and thereafter he helmed the role of President Commissioner at
+                                                        PT. Buana Finance Indonesia TBK from 2005-2016.<br><br><br><br>
+                                                </div>
+                                        </td>
+                                </tr>
+                                <tr style="font-size: small">
+                                        <td>
+                                                <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2">
+                                                        <img src="/images/kredble/aboutus/img_ibu_dewi.png" width="242px">
+                                                </div>
+                                                <div class="col-xs-12 col-sm-12 col-md-10 col-lg-10 profile-left">
+                                                        <b>Dewi Sentosa<br>Commissioner</b><br><br>
+                                                        Dewi Sentosa is currently the Commissioner at Kredible.<br><br>
+                                                        She joined Kredible in 2018 from PT. Allmakes, a subsidiary of PT. Astra International,
+                                                        where she was the Head of Finance and Accounting.<br><br>
+                                                        An Indonesian citizen born in Palembang. Dewi received her bachelor of Economics
+                                                        from the University of Parahyangan, Bandung - West Java.<br><br><br><br>
+                                                </div>
+                                        </td>
+                                </tr>
+                        </table>
+                </div>
+        </div>
+</div>
+
+
+<div class="wrapper">
+    <div class="enquiry-form-cont">
+        <div style="text-align: center; font-size: 16px; font-weight: bold;">
+            <h3>Have a question or feedback for us?</h3>
+            <br>
+            <p>Your question or feedback is important to us</p>
+            <p>and we would love to hear from you!</p>
+            <br>
+        </div>
+        <img src="/images/kredble/contactus/bg_enquiry_form.png" width="992" style="position: absolute">
+        <form id="contactus-form" action="/about-us" method="post">
+<div style="display:none"><input type="hidden" value="34c3150043f6bd0f1bc671e80fc756b23d459678" name="YII_CSRF_TOKEN" /></div>
+        <div class="enquiry-form">
+            <!--<h3><i class="fa fa-envelope"></i><br>Enquiry Form</h3>-->
+            <div class="clearboth"></div>
+            <div class="form_group" style="width: 80%; padding-left: 20%;">
+                <!--<label>Name <span class="mandatory">*</span></label>-->
+                <input placeholder="Name" name="ContactusForm[name]" id="ContactusForm_name" type="text" />
+                <!--<label>Email <span class="mandatory">*</span></label>-->
+                <input placeholder="Email Address" name="ContactusForm[email]" id="ContactusForm_email" type="text" />
+                <!--<label>Mobile Number <span class="mandatory">*</span></label>-->
+                <input placeholder="Phone Number" name="ContactusForm[contact]" id="ContactusForm_contact" type="text" />
+                <!--<label>Enquiry <span class="mandatory">*</span></label>-->
+                <textarea rows="6" placeholder="Your question or feedback" name="ContactusForm[enquiry]" id="ContactusForm_enquiry"></textarea>
+                <p style="color: #fff">Thank you for completing the form. We will respond to you as soon as posible.</p>
+
+                <p class="enquiry-checkbox">You have read, understood and agree to be found by Kredible&apos;s Data Protection Policy as may be amended from time to time and agree that we may collect. use and disclose your personal data as provided in this form for the purposes set out in Kredible&apos; Data Protection Policy. Where you are providing us with personal data or another individual, you warrant that you are authorized to consent to Kredible&apos;s Data Protection Policy and provide us with such personal data on his/her behalf.</p>
+
+                <div class="btn_cont">
+                    <a  class="btn_tosca btn small" id="btn_submit_enquire">
+                        <img src="/images/loader.svg" class="inline-ajax-loader" height="15">
+                        <span>Submit</span>
+                        <div class="hideSubmitButton"> <input type="submit" name="yt0" value="Submit" /> </div>
+
+                    </a>
+                </div>
+            </div>
+        </div><!-- .enqform_cont -->
+        </form>    </div><!-- .enq_cont -->
+
+    <div class="clearboth"></div>
+    <br><br>
+    <div class="enq_cont" style="position: relative">
+        <div class="locate_cont">
+            <!--<h3><i class="fa fa-map-marker"></i><br>Location</h3>-->
+            <!--<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8045864782293!2d103.83759750085564!3d1.2916125121136621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da199e8efa3bfd%3A0xa52d9b11c34235a5!2sSultan-Link!5e0!3m2!1sen!2ssg!4v1554173802881!5m2!1sen!2ssg" width="100%" height="200" frameborder="0" style="border:0"></iframe>-->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d833.8223025173064!2d106.82950575013977!3d-6.217536434331837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xd3757d9844afcf6e!2sPlaza%2089!5e0!3m2!1sen!2sid!4v1607091224346!5m2!1sen!2sid" width="400" height="250" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div><!-- .locate_cont -->
+
+        <div class="enqform_cont">
+            <h2>PT. Sinergi Mitra Finansial</h2>
+            <p>Address: Plaza 89 Lt. 12 #19-20 Jl. H.R Rasuna Said Kav. X.7 No.6<br>Karet Kuningan, Setia Budi Jakarta Selatan 12940</p>
+            <!--<p>
+                Telp: (021) 5033 1688<br>
+                Email: <a href="help@kredible.co.id">help@kredible.co.id</a><br>
+            </p>-->
+            <p>Operating Hours: Monday - Friday 08:30 - 17:30,<br>except during Indonesian Holidays.</p>
+        </div><!-- .enqform_cont -->
+    </div>
+</div><!-- .wrapper -->
+        
+<script type="text/javascript">
+/*<![CDATA[*/
+
+$(function(){
+    $('.container').addClass('pg-enquiry');
+})
+
+/*]]>*/
+</script>
+
+
+<script type="text/javascript">
+/*<![CDATA[*/
+
+$(function(){
+
+    function submitContact(){
+
+        $('input,textarea','#contactus-form').removeClass('error_field');
+        $('.inline-error','#contactus-form').remove()
+        
+        serverProcess({
+            id:'contactus-form',
+            action: 'Site/contactus',
+            data: $('#contactus-form').serialize(),
+            callback:function(json){
+                if( json.success ){
+
+                    // trackEventIntercom('enquiry',{
+                    //     name:$('#ContactusForm_name').val(),
+                    //     email:$('#ContactusForm_email').val(),
+                    //     contact_no:$('#ContactusForm_contact').val(),
+                    //     enquiry:$('#ContactusForm_enquiry').val()
+                    // });
+
+                    $('input,textarea','#contactus-form').val('');
+                    $('input,textarea','#contactus-form').removeClass('error_field');
+                    $('.inline-error','#contactus-form').remove();
+
+                    alert('Thank you for your enquiry. Our admin will respond to your enquiry shortly.');
+                    // modAlert('Thank you for your enquiry.<br>Our admin will respond to your enquiry shortly.');
+                }else{
+                    highlightErrors2({errors:json,showInline:'after',scope:'#contactus-form'});
+                }
+            }
+        })
+        return false;
+    }
+
+    $('#contactus-form').submit(submitContact)
+    $('#btn_submit_enquire').click(submitContact)
+})
+
+/*]]>*/
+</script>
+<!--<div class="team_section">
+    <div class="wrapper">
+
+		<div class="clearboth"></div><br />
+        
+        <h4 class="textcenter"><span>Board of Advisors</span></h4>
+    
+        <div class="row">
+            <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 textcenter">
+                <strong style="color: #345A85">Mr Jeremiah Lee</strong><br/>
+                Co-founder &amp; Advisor
+            </div>
+
+            <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 textcenter">
+                <strong style="color: #345A85">Mr Amos Poh</strong><br/>
+                Co-founder &amp; Advisor
+            </div>
+
+            <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 textcenter">
+                <strong style="color: #345A85">Mr Ong Puay Han</strong><br/>
+                Advisor
+            </div>
+
+            <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 textcenter">
+                <strong style="color: #345A85">Dr. S. P. T. Krishnan</strong><br/>
+                Scientist - Data Analytics,<br> Computer Security and Cloud<br>
+                Computing Google Developer Expert
+            </div>
+        </div>
+        
+        <div class="clearboth"></div>
+    </div>
+</div>--><!-- .abt_cont -->
+<!--<div class="abt_section" id="newunion_story">
+    <div class="wrapper">
+        <h1 id="story">About Kredible</h1>
+        <p><b class="text_gold">SeedIn is founded by entrepreneurs, for entrepreneurs.</b> We are the only platform that works and thinks like an SME – resilient, steadfast, filled with tenacity.</p>
+
+        <p><b class="text_gold">We are more than tech. We are more than finance. We are simply more.</b> Most platforms are known only for their financial experience, with ex-bankers, fund managers and consultants.</p>
+
+        <p>We are armed with the best of both specialties – Finance and Technology. We are the only hybrid in the financing space and this makes us the key industry disruptors. Being cutting-edge gives us a winning edge.</p>
+
+        <p><b class="text_gold">Credibility and values shape our results. TRUST is a must.</b> Reputation is our foundation. We have dedicated a big part of our work to earn and establish trust with clients and investors.</p>
+
+        <p>This is how we delivered our promise and achieved the lowest default rates compared to our competitors, at a remarkably 0% over the last 2 years.</p>
+
+        <p><b class="text_gold">Like a private bank, but friendlier. And within everyone’s reach.</b> Every client, big or small, deserves reliable service with a personal touch. We go through great lengths to make sure that premium financial services are fully accessible to SMEs and start-ups.</p>
+
+        <p><b class="text_gold">And we have statistics to prove it.</b> More than a proof of concept, we yield results: has facilitated over <b class="text_gold">Rp69,043,284</b> worth of loans since its launch in February 2014 and has collectively facilitated <b class="text_gold">Rp188,862,216</b> for SMEs across Asia.</p>
+
+        <div class="clearboth"></div><br>
+
+        <h1 id="story">Our Values</h1>
+        <p><b class="text_gold">– principles that guide our philosophy. Ethos that make our mission, meaningful.</b></p>
+
+        <p><b class="text_gold">Trustworthy //</b> Honesty is paramount in everything we do. We are proud of the work we do here. This is why we approach it with unconditional transparency across the board.</p>
+
+        <p><b class="text_gold">Committed //</b> Dedication goes hand in hand with our success. Our winning formula is constantly going beyond the extra mile to serve your best interests in business and finance.</p>
+
+        <p><b class="text_gold">Reliable //</b> We are motivated by results. This means striving for utmost consistency when delivering cutting-edge solutions to every client.</p>
+
+        <p><b class="text_gold">Future Focused //</b> Our technological prowess is what gives us a leading edge. We are energised by possibilities of the future, and we are doing all we can to spearhead innovation within the industry.</p>
+
+        <p><b class="text_gold">Satisfaction Driven //</b> We seek ways and means to enhance your experience on our platform. This means our solutions are customised to serve you well and effectively all the time.</p>
+
+        <p><b class="text_gold">Socially Conscious //</b> The accumulation of wealth empowers us with means pursue purposeful endeavors – giving back to society as much as possible. We have the corporate social responsibility to do things that matter, to make the world a better place.</p>
+
+        <div class="clearboth"></div><br>
+
+        <div class="about_nu_serves">
+            <h2>SeedIn serves two main groups of customers:</h2>
+        
+            <strong class="text_blue">Businesses</strong>
+            
+            <p>
+                SeedIn is committed to support local businesses, helping them achieve their potential, through alternative financing solutions. By reducing cash-flow gaps, the capital growth of local businesses can be enhanced. They can expect lower cost of credit than other traditional alternative financing companies and shorter fund-processing period.</p>
+
+            <p class="find_out_cont"><a href="/business-loan">Find out more <i class="fa fa-angle-right"></i></a></p><br>
+            
+            <strong class="text_gold">Investors</strong>
+            
+            <p>SeedIn provides attractive risk-adjusted annualised returns from 7%, which come in the form of Monthly Repayments. Investors can invest with a peace of mind with SeedIn as we provide a platform for investment reviewing and monitoring of potential crowdlending projects.</p>
+
+            <p class="find_out_cont"><a href="/be-an-investor">Find out more <i class="fa fa-angle-right"></i></a></p>
+        </div>--><!-- about_nu_serves -->
+        
+        <!--<div class="textcenter">
+            <a href="/be-an-investor" class="btn submit-button button_submit dynamic-button">FIND OUT MORE</a>
+        </div>
+    </div>
+</div>
+<style>
+.main{margin-bottom:0 !important;}
+</style>-->        
+    </div><!-- .main -->
+	<div class="clearboth"></div>
+</div>
+
+<div class="page_bott">
+    <div class="wrapper">
+        <!-- .qn_box -->
+        <!--
+        <div class="qn_box">
+            <i class="fa fa-question-circle"></i>
+            <div class="qn_content">
+                <h2>Got a question for us?</h2>
+                <table>
+                    <tr>
+                        <td><span>Call us at</span><i class="fa fa-phone"></i></td>
+                        <td>(021) 5033 1688 </td>
+                    </tr>
+                    <tr>
+                        <td><span>Email us</span><i class="fa fa-envelope"></i></td>
+                        <td><a href="mailto:help@kredible.co.id">help@kredible.co.id</a></td>
+                    </tr>
+                </table>
+
+            </div>
+			<div class="clearboth"></div>
+			<a href="/faq" class="btn_gold_foot btn" style="font-size:13px; margin-top:10px;">FAQ</a>
+			<a href="/contact-us" class="btn_gold_foot btn" style="font-size:13px; margin-top:10px;">Enquiry Form</a>
+        </div>
+
+        <div class="clearboth"></div>-->
+        
+        <!--            <div class="col_3-3">
+                <h3 class="textcenter funded_head">Funded to Businesses (Current Stats)</h3>
+				<ul class="bott_creditline">
+					<li>
+						<strong>Rp69,043,284</strong>
+					</li>
+				</ul>    
+            </div>--><!-- .col_3-3 -->
+
+            <!--<div class="clearboth"></div>
+      	-->
+
+        <div class="foot_logos">
+			<!--<hr style="background:#365677; height:2px; margin-bottom:2px;">
+			<hr style="background:#365677; margin-top:0;">
+			<h6 style="margin-top:20px; margin-bottom:0;">As seen on:</h6>
+			<img style="margin-bottom:0;" src="/images/foot_logo_yahoo.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_thebusinesstimes.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_straitstimes.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_thesundaytimes.png">
+            <div class="empty"></div>
+            <img src="/images/foot_logo_zaobao.png" height="60">
+            <img src="/images/foot_logo_capital958.png" height="70">
+            <img src="/images/foot_logo_938live.png" height="70">
+			<img src="/images/foot_logo_e27.png">
+			<img src="/images/foot_logo_talkingpoint.png">
+            <img src="/images/foot_logo_theedge.png" height="70">
+            <img src="/images/foot_logo_dealstreetasia.png">
+			<img src="/images/foot_logo_crowdfunders.png">
+			<img src="/images/foot_logo_crowdfundinsider.png" height="70">
+			<img src="/images/foot_logo_khmertimes.png" height="70">
+			<img src="/images/foot_logo_theasianbanker.png" height="70">
+			<img src="/images/foot_logo_notey.png" height="70">
+			<img src="/images/foot_logo_mynewsdesk.png" height="70">
+            <img src="/images/foot_logo_dna.png" height="70">
+
+			<hr style="background:#365677; margin-bottom:0;">
+			<hr style="background:#365677; height:2px; margin-top:2px;">-->
+			
+			        </div><!-- .foot_logos -->
+        
+        <div class="clearboth"></div>
+        
+    </div><!-- .wrapper -->
+
+    <!--<div class="footer">
+        <div class="wrapper">
+            <div class="left">
+                &copy; Copyright 2021 PT Sinergi Mitra Finansial. All Rights Reserved.
+            </div>
+
+            <div class="right">
+                <a href="/privacy-policy">Privacy Policy</a> |
+                <a href="/terms-of-use">Terms of Use</a> |
+                <a href="/faq">FAQ</a> |
+                Find Us: <a href="#" target="_blank"><i class="fa fa-facebook-square"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-instagram"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-twitter-square"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-linkedin-square"></i></a>
+            </div>
+
+            <div class="clearboth"></div>
+
+            <div class="licenceno">
+                Regulated by Otoritas Jasa Keuangan (OJK)
+            </div>
+        </div>
+    </div>--><!-- .footer -->
+
+    <div class="footer-homepage">
+        <div class="wrapper">
+            <div class="left">
+                <a href="/" class="logo left"><img src="/images/logo_seedin.svg?t=1.61" height="80"></a>
+                <br><br><br>
+                &copy; Copyright 2021 PT Sinergi Mitra Finansial. All Rights Reserved.
+            </div>
+
+            <div class="right">
+                Follow us on social media                <br>
+                <a href="#" target="_blank"><img src="/images/kredble/icon-facebook.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-instagram.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-twitter.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-linkedin.png" height="30"></a>
+            </div>
+
+            <hr class="hr-img-footer">
+        </div>
+    </div>
+
+</div><!-- .page_bott -->
+
+<div class="fixedbg"></div>
+
+<a href="#0" class="backtop">Top</a>
+
+<div id="msgBox" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Message</h4>
+            </div>
+            <div class="modal-body">
+
+            </div>
+            <div class="modal-footer">
+                <span class="addition-text-left " style="float: left" ></span>
+                <button type="button" class="btn btn-primary ok" data-dismiss="modal">OK</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="msgBoxConfirm" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Message</h4>
+            </div>
+            <div class="modal-body">
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-success yes">Yes</button>
+                <button type="button" class="btn btn-gray no">No</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="msgBoxProcessing" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog" style="width: 400px">
+        <div class="modal-content">
+            <div class="modal-body">
+                Processing! <i class="fa fa-spinner fa-spin"></i>
+            </div>
+        </div>
+
+    </div>
+</div>
+ 
+
+<div id="module_otp_dialog" class="modal fade" role="dialog" style="display: none;z-index: 99999;">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button class="close" data-dismiss="modal" type="button">×</button>
+                <h6 class="modal-title">One Time Password</h6>
+            </div>
+            
+            <div class="modal-body">
+                <div class="form_group message">
+
+                    <div>
+                        Please enter the One-Time-Password that will be sent to <span class="otpMobile"></span> shortly
+                    </div>
+                    <br />
+                    <div class="module_otp_server_response" style="text-align: left;"> </div>
+                    <label>Enter OTP</label>
+                    <input  class="module_otp_code" type="password"  />
+                   <br />
+                   <i>Click <a href="javascript:void(0)" class="moddule_otp_resend" >here</a> to resend OTP.</i>
+                </div><!-- .form_group -->
+            </div>
+
+            <div class="modal-footer">
+                <div class="buttons">       
+                    <a  class="btn btn_blue moddule_otp_proceed"><i class="fa fa-spinner spin inline-ajax-loader"></i> Proceed</a>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+<div  id="otpModal" class="modal fade" role="dialog" style="display: none;z-index:9999999;" >
+    <div class="modal-dialog" style="width: 400px">
+      <div class="modal-content">
+        <div class="modal-header">
+            <h3>Enter OTP</h3>
+        </div>
+        <div class="modal-body">
+            <div>You will receive a One Time Password on your mobile shortly</div> <br>
+            <div id="otp_server_response" style="margin-bottom: 5px"></div>
+            <div class="text-center">
+                <input name="otp_code" id="otp_code" type="password" class="form-control text-center"   />
+            </div>
+            <br>
+        </div>
+        <div class=" modal-footer"> 
+            <button id="otp_resend" class="btn btn-warning small "> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-resend" class="inline-ajax-loader " height="15">
+                <span >Resend Code</span>
+            </button>
+
+            <button id="otp_proceed" class="btn btn-primary small"> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-proceed" class="inline-ajax-loader" height="15">
+                Proceed            </button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div  id="passwordModal" class="modal fade" role="dialog" style="display: none;z-index:9999999;" >
+    <div class="modal-dialog" style="width: 400px">
+      <div class="modal-content">
+        <div class="modal-header">
+            <h3>Enter Password</h3>
+        </div>
+        <div class="modal-body">
+            <div id="password_server_response" style="margin-bottom: 5px"></div>
+            <div class="text-center">
+                <input name="password" id="password" type="password" class="form-control text-center"   />
+            </div>
+            <br>
+        </div>
+        <div class=" modal-footer"> 
+            <button id="password_proceed" class="btn btn-primary small"> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-proceed" class="inline-ajax-loader" height="15">
+                Proceed            </button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div id="prepareDocusign" class=" modal fade" role="dialog" style="display: none; z-index: 99999 !important">  
+    <div class="modal-dialog">
+        <div class="modal-content" style="padding:45px">
+                       
+            <div class="modal-body form-inline text-center">
+
+                <h2>Preparing Contract.</h2>
+                <img src="/images/loader.svg">
+                
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+
+
+<div id="_modals_"></div>
+
+
+
+	
+
+<link rel="stylesheet" href="/asset/css/flag-icon.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/style.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/custom.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/font-awesome.min.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/responsive.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/system.css?t5.09"  type="text/css" media="screen" />
+
+<link rel="stylesheet" href="/asset/fonts/custom_fonts.min.css?t5.09"  type="text/css" media="screen" />
+
+<script src="/asset/js/main.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery-migrate-1.2.1.js?t5.09" type="text/javascript"></script>
+
+<script>    	
+ 
+    $(window).load(function (){ 
+
+        $(window).scroll(function (event) {
+            var scroll = $(window).scrollTop();
+
+            $('.calc_form input').click(function(){
+                $(window).scrollTop( scroll );               
+            });
+
+        });
+
+        if( $('.tips').length > 0 && $.tooltipster ){
+			$('.tips').tooltipster({
+				offsetY: 2,
+				contentAsHTML: true,
+			}); 
+        }
+
+    });
+</script>
+
+<link rel="stylesheet" href="/asset/plugin/lightbox/nivo-lightbox.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/lightbox/default.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/slider/default.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/slider/nivo-slider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/bxslider2/jquery.bxslider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/popup/confirm.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/bootstro/bootstro.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/colorbox2/css/colorbox.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/colorbox2/css/popup.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/flexslider/css/flexslider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/tooltipster/tooltipster.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/EasyAutocomplete-1.3.5/easy-autocomplete.min.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/EasyAutocomplete-1.3.5/easy-autocomplete.themes.min.css?t5.09"  type="text/css" media="screen" />
+<script src="/asset/plugin/routie/routie.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/lightbox/nivo-lightbox.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/slider/jquery.nivo.slider.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bxslider2/jquery.bxslider.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/popup/jquery.simplemodal.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstro.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstrap-tooltip.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstrap-popover.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/navscroll/jquery.hashchange.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/navscroll/jquery.malihu.PageScroll2id.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/expand/expand.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/colorbox2/jquery.colorbox.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/colorbox2/jquery.popup.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/jquery.scrollTo-1.4.12/jquery.scrollTo.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/backtop/backtop.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/flexslider/jquery.flexslider.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/scrollup/scroll-up-bar.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/tooltipster/jquery.tooltipster.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/EasyAutocomplete-1.3.5/jquery.easy-autocomplete.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery-scrolltofixed.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/lib.js?t5.09" type="text/javascript"></script>
+ 
+<script> 
+
+var fbLoginCallback = function(json) {
+	if (json.success=='1'){
+        window.location.href = app.urlsite + 'account';
+	} else {
+		modAlert(json.error);
+	}
+};
+
+var fb_login = function(){
+	var newwindow=window.open(app.urlsite + 'site/fblogin','Facebook Login','height=500,width=700');
+	
+	if (window.focus) {
+		newwindow.focus();
+	}
+
+	return false;		   
+}			
+
+$(".btn_loginfb").click(function(e){
+	e.preventDefault();
+	fb_login();
+});
+
+$(function(){
+
+    // IF redirect cookie detected 
+    if( $.cookie('_redirect') != undefined  ){
+        var _r = $.cookie('_redirect');
+        $.removeCookie('_redirect',{path:'/'});
+        window.location.href = _r;
+    }
+
+    // Show login if hash detected
+    // this is use if in case the user session expired then it redirects to login page 
+    if( openLoginModal == true && app.is_guest ){
+        modLogin(null,'')
+    }
+
+});
+
+</script>
+
+
+<div id='prompt_notice' class="prompt" style="display:none"> 
+    <div class='header'></div>
+    <div class='message textleft'>
+        <h2>We have officially shifted our corporate banking services to Bank CIMB Niaga.</h2>
+        Please direct all new top up and funding to the bank details as shown below with effect from <u>16th February 2016</u>.<br><br>
+        
+        <table width="100%">
+                    <tr>
+                <td width="160">Clients_Account_Bank:</td>
+                <td><b>Bank CIMB Niaga</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Address:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Account Name:</td>
+                <td><b>PT. SINERGI MITRA FINANSIAL – CLIENT'S ESCROW</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Account No:</td>
+                <td><b>800161852300</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Swift Code:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Branch Code:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Bank Code:</td>
+                <td><b></b></td>
+            </tr>
+                </table>
+    </div>
+</div>
+
+
+    <div class="remodal" data-remodal-id="pop_tour_end" id="pop_tour_end" data-remodal-options="hashTracking: false, closeOnOutsideClick: false, closeOnEscape:false">
+        <h5>Thanks for coming!</h5>
+        <p style="padding:0 15%;">Now, please click here to begin your Kredible member registration.</p>
+        <div class="clearboth"></div>
+        
+        <img src="/images/tour_arrow.png">
+    
+        <div class="btn_cont">
+            <a href="/register" class="btn btn_tourgold" style="text-transform:uppercase;">Register as a Kredible member now</a>
+        </div>
+        <div class="clearboth"></div><br>
+        
+        <img src="/images/tour_guy02.svg" class="tour_guy02">
+    </div>
+
+
+    
+    <script>
+    
+        $(document).ready(function() {
+            $('#signOut').bind('click', function(e) {
+                e.preventDefault();
+
+                setTimeout(function () {
+					window.location.href = app.urlsite + '?logout';
+
+				},500);
+                
+                return false;
+            });
+        });
+    </script>
+    
+    <script>
+		
+	</script>
+
+			<script src='https://www.google.com/recaptcha/api.js'></script>
+	
+            <script type="text/javascript">
+                (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+                m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+                })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+                ga('create',  "UA-56890345-1"  , 'auto');
+                                ga('send', 'pageview');
+        </script>
+    
+<script type="text/javascript" src="/asset/plugin/bootstrap/js/bootstrap.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap/js/bootstrap-toggle.min.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap-datepicker/js/bootstrap-datepicker.min.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap-slider/dist/bootstrap-slider.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/remodal/jquery.remodal.js?t5.09"></script>
+<script type="text/javascript" src="/asset/js/jquery.cookie.js?t5.09"></script>
+</body>
+</html>

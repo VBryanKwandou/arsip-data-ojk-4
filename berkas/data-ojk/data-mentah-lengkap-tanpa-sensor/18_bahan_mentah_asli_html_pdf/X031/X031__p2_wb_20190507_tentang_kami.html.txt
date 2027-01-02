@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        	<title>Tentang Kami</title>
+	<meta name="description" content="Situs penggalangan dana khusus pembiayaan pendidikan student loan. Sumbangan Pendidikan dan Zakat Pendidikan yang berkepanjangan. Bantuan Pendidikan yang juga memberikan pembiayaan pendidikan tanpa jaminan melalui investasi di pendidikan mahasiswa. " />
+	<meta name="keywords" content="sumbangan pendidikan, investasi syariah, zakat pendidikan, zakat online, bantuan dana pendidikan, pinjaman pendidikan, peluang investasi, tabungan pendidikan,kredit mahasiswa, pembiayaan pendidikan tanpa jaminan" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+<meta name="csrf-token" content="n0R4Ewb7Qb9wYJPVDAaC89MX3KxVnpFG4Aofe4KB">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!-- <title>DANAdidik - Pinjaman Pendidikan Pertama di Indonesia</title> -->
+
+<!-- Favicon -->
+<link rel="shortcut icon" href="assets/favicon.ico">        <!-- plugins css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- page plugins css -->
+
+<!-- core css -->
+<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/global.css">
+<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/main.css">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T8M7KS9');</script>
+<!-- End Google Tag Manager -->        	<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/campaign.min.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/plugin/slick.js/slick/slick.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/forms.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/backend/pages/css/profile.min.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/detail.min.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/icons.css">
+	<link rel="stylesheet" href="https://danadidik.id/assets/frontend/css/btn.css">
+
+	<style media="screen">
+		.progress-bar-info {
+			background-color: #139fec;
+		}
+
+		.progress-bar-striped {
+			background-image: linear-gradient(45deg,rgba(255,255,255,.10) 25%,transparent 25%,transparent 50%,rgba(255,255,255,.10) 50%,rgba(255,255,255,.10) 75%,transparent 75%,transparent)
+		}
+	</style>
+            </head>
+    <body>
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8M7KS9"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-64144571-11"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'UA-64144571-11');
+        </script>
+
+        <!-- Animate (c) https://codepen.io/lukasoe/pen/MJVxpN  -->
+		<div id="pre-loading">
+			<svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+				<defs>
+					<filter id="goo">
+						<feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+						<feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 35 -10" result="goo" />
+						<feBlend in="SourceGraphic" in2="goo" operator="atop" />
+					</filter>
+				</defs>
+			</svg>
+
+			<h1 class="logo"><b>DANA<b>didik</h1>
+			<div class="loader">
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+				<div class="circle"></div>
+			</div>
+		</div>        <nav class="navbar navbar-fixed-top active" role="navigation">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navigation-menu">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+
+					<a class="navbar-brand logo-white" href="https://danadidik.id">
+						<b>DANA</b>didik
+					</a>
+                    
+				</div>
+
+        <div class="collapse navbar-collapse" id="navigation-menu">
+            <ul class="nav navbar-nav navbar-left">
+                <li>
+                    <a href="https://danadidik.id/kampanye">Danai</a>
+                </li>
+
+                <li>
+                    <a href="daftar">Ajukan Dana</a>
+                </li>
+
+                <li>
+                    <a href="http://help.danadidik.id/">Pertanyaan</a>
+                </li>
+
+                <li>
+                    <a href="temankuliah">Teman Kuliah</a>
+                </li>
+            </ul>
+
+            <ul class="nav navbar-nav navbar-right nav-non-login-right">
+                                    <li>
+                        <a href="https://danadidik.id/daftar">Daftar</a>
+                    </li>
+
+                    <li>
+                        <a href="https://danadidik.id/login">Login</a>
+                    </li>
+                        <!-- Tidak jadi pakai cart
+						<li class="cart visible-lg-block visible-md-block">
+							<a href="https://danadidik.id/konfirmasi-investasi" >
+								<img src="https://danadidik.id/assets/storages/images/component/cart.png">
+								<span class="label label-danger" id="cart_result">1</span>
+							</a>
+						</li>
+						-->
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="false">
+                                                    ID
+                            <img src="https://danadidik.id/assets/storages/images/component/id-ID.jpg" width="30" class="flag">
+                        
+                        <i
+                                class="fa fa-arrow-circle-o-down"></i></a>
+                    <ul class="dropdown-menu" style="min-width: 32px">
+
+                                                    <li>
+                                <a href="https://danadidik.id/setlocale/en" style="padding: 5px">
+                                    <img src="https://danadidik.id/assets/storages/images/component/EN.jpg" width="32"
+                                         class="flag">
+                                </a>
+                            </li>
+                        
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+            <header>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+					<div class="text-point" align="right">
+						<h1>Tentang Kami</h1>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- Page Content -->
+	<section class="white breadcrumb about bg1" id="who-we-are">
+		<article class="container">
+			<div class="row">
+				<div class="col-lg-6">
+					<ul>
+						<li><a href="sponsor">Home</a></li>
+						<li>/</li>
+						<li>Tentang Kami</li>
+					</ul>
+				</div>
+			</div>
+		</article>
+		<article class="container about-section">
+			<div class="row">
+				<div class="col-md-6">
+					<img class="img-responsive" src="assets/frontend/images/about/about_us_1.png" />
+				</div>
+				<div class="col-md-5">
+					<p class="mrgtop50 mrgbot5"><b>DANAdidik adalah</b></p>
+					<p class="mrgtop0 impact">Wadah kolaborasi bagi #AnakDidik yang membutuhkan pembiayaan pendidikan tinggi dari #ImpactInvestor yang ingin memberikan dampak sosial secara profesional dan humanis.</p>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-offset-3 col-lg-7">
+					<div class="bs-callout bs-callout-info">
+						<p>Sebagai investasi sosial, <span class="txt-blue">#impactinvestor</span> berhak atas pengembalian imbal-hasil (return) yang diperoleh melalui persentase dari penghasilan #AnakDidik ketika bekerja.</p>
+						<p class="mrgbot0">Demi mencapai misi pendidikan untuk semua, DANAdidik memiliki Yayasan yang mengelola <span class="txt-blue">Dana Abadi Pendidikan.</span> Dana sumbangan akan diputar terus untuk mendanai lebih banyak #AnakDidik di masa depan.</p>
+					</div>
+				</div>
+			</div>
+			<hr class="line-about">
+		</article>
+		<div class="row about_dana">
+			<div class="col-md-5">
+				<img class="img-responsive" src="assets/frontend/images/about/about_us_2.png" />
+			</div>
+			<div class="col-md-5">
+				<p class="mrgtop50 mrgbot5">
+					<ol class="about">
+						<li>
+							<span class="txt-blue"><b>Pendidikan adalah hak semua orang.</b></span><br>
+							Untuk itu inklusivitas dalam pendidikan adalah hal yang tidak bisa ditawar.
+						</li>
+						<li>
+							<span class="txt-blue"><b>Pendidikan untuk akses kehidupan yang lebih baik.</b></span><br>
+							Pendidikan adalah senjata melawan kemiskinan, terbukti meningkatkan kesejahteraan.
+						</li>
+						<li>
+							<span class="txt-blue"><b>Setiap individu memiliki tanggung jawab sosial (Personal Social Responsibility)</b></span><br>
+							Semua orang dapat berpartisipasi dalam perubahan sosial di masyarakat.
+						</li>
+						<li>
+							<span class="txt-blue"><b>Inklusi pendidikan tidak dapat diselesaikan hanya dengan sumbangan.</b></span><br>
+							Metode bantuan sosial harus menyesuaikan kebutuhan dan permasalahan sosial yang ada.
+						</li>
+					</ol>
+				</p>
+			</div>
+		</div>
+	</section>
+	<section class="bg2">
+		<article>
+			<div class="row">
+				<div class="col-md-12" style="text-align: right;">
+					<iframe class="teaser" width="600" height="350" src="https://www.youtube.com/embed/glsDKxZHq8o?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+					<img class="screen" src="https://danadidik.id/assets/frontend/images/about/video.png" />
+				</div>
+			</div>
+		</article>
+	</section>
+	<hr>
+	<section class="white bg3" id="who-we-are">
+		<article class="container about-section">
+			<div class="row">
+				<div class="col-md-10 col-md-offset-1">
+					<div class="mitra">
+						<div id="our-mitra"><h4>Bersama Bantuan Mitra Kami</h4></div>
+						<div class="partners">
+							<img class="img-responsive mitra1" src="https://danadidik.id/assets/frontend/images/about/mitra_1.png" />
+						</div>
+						<div class="partners">
+							<img class="img-responsive mitra2" src="https://danadidik.id/assets/frontend/images/about/mitra_2.png" />
+						</div>
+					</div>
+				</div>
+			</div>
+		</article>
+	</section>
+	<section class="box-showcase team" id="our-team">
+		<article class="container">
+			<h3 class="team-title">Tim DANAdidik</h3>
+			<div class="row-fluid text-center">
+				<div class="col-lg-2 col-md-2 col-sm-2 squares col-lg-offset-1 col-sm-offset-1">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/dipo.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Dipo Satria R - Chief Executive Officer</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/diporamli" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/diporamli/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/januar.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Januar Sudharsono - Chief Teknologi Officer</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/januarss" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/januarss/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/eka.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Eka Ginting - Advisor</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="#" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/eka-ginting-b948083/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/sandra.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Sandra Devi - Vice President Student</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/dsandradevi" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/sandra-devi-792a85100/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/faisal.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Faisal Ramadhan - Graphic Designer</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/faisaalramadhan" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/faisal-ramadhan-b5a826152/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="clearfix hidden-xs"></div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares col-lg-offset-1 col-sm-offset-1">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/ina.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Ina Muthia Kanza - Software Engineer</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/inamuthiakanza" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://linkedin.com/in/inamuthiakanza/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/nadya.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Nadya Rima Damayanti - Marketing Communication</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/naadrim" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/nadya-rima-damayanti/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/nurlaila.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Nurlaila Sari - Digital Marketing</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="https://twitter.com/simillail" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/simillail/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/intan.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">Intan Pratiwi - Customer Service</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="http://www.twitter.com/pratiwiaaan" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="http://www.linkedin.com/in/intanpratiwibuchr" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-2 col-sm-2 squares">
+					<div class="team-item">
+						<figure class="team-image">
+							<figcaption></figcaption>
+							<img src="assets/frontend/images/about/david.png" alt="img" />
+							<div class="team-content">
+								<h5><a href="#">David Ferdinand - General Manager</a></h5>
+							</div>
+							<div class="team-social">
+								<ul>
+									<li class="tw">
+										<a href="#" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-twitter fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+									<li class="ln">
+										<a href="https://www.linkedin.com/in/david-ferdinan-situmorang-63682573/" class="transition-all">
+											<span class="fa-stack">
+												<i class="fa fa-circle-thin fa-stack-2x"></i>
+												<i class="fa fa-linkedin fa-stack-1x"></i>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</figure>
+					</div>
+				</div>
+			</div>
+		</article>
+	</section>
+	
+  
+
+        <footer>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+						<p><span style="letter-spacing: 0.2px;">DISCLAIMER RISIKO:</span><br></p><p>1.<span style="white-space:pre">	</span>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p><p>2.<span style="white-space:pre">	</span>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p><p>3.<span style="white-space:pre">	</span>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p><p>4.<span style="white-space:pre">	</span>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</p><p>5.<span style="white-space:pre">	</span>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</p><p>6.<span style="white-space:pre">	</span>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p><p>7.<span style="white-space:pre">	</span>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</p><p>8.<span style="white-space:pre">	</span>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</p><p>9.<span style="white-space:pre">	</span>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p><p>PT Pasar Dana Teknologi merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing  sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p><p>Isi dan materi yang tersedia pada situs DANAdidik dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p><p>Pendanaan dan pinjaman yang ditempatkan di rekening <span style="letter-spacing: 0.2px;">DANAdidik </span>adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p><p><br></p><p><span style="letter-spacing: 0.2px;">DANAdidik.id adalah situs penggalangan dana (crowdfunding) untuk pinjaman pendidikan tinggi, yang dijalankan oleh PT Pasar Dana Teknologi, dengan bekerja sama dengan Yayasan Dana Abadi Pelajar. Dana Abadi Pendidikan (atau disebut juga dana bergilir) dapat terus menerus membantu mahasiswa-mahasiswi Indonesia.</span><br></p><p>
+</p>
+					</div>
+
+					<div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<h5 class="title"><b>Take Action</b></h5>
+							<ul>
+								<li>
+									<a href="https://danadidik.id/kampanye">Donasi</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/kampanye">Donasi semua #AnakDidik</a>
+								</li>
+								<li>
+									<a href="daftar">For Corporation/CSR</a>
+								</li>
+								<li>
+									<a href="daftar">Ajukan Dana Pendidikan</a>
+								</li>
+								<li>
+									<a href="temankuliah">Teman Kuliah</a>
+								</li>
+							</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<h5 class="title"><b>Info Lainnya</b></h5>
+							<ul>
+								<li>
+									<a href="https://danadidik.id/tentang-kami">Tentang Kami</a>
+								</li>
+								<li>
+									<a href="http://help.danadidik.com/">Pertanyaan Umum - FAQ</a>
+								</li>
+								<!-- <li>
+								    <a href="http://danadidik.com/zakat">Zakat & Wakaf</a>
+								</li> -->
+								<li>
+									<a href="http://danadidikabadi.org/">Yayasan Dana Abadi Pelajar</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/syarat-ketentuan">Syarat Ketentuan</a>
+								</li>
+								<li>
+									<a href="https://danadidik.id/kebijakan-privasi">Kebijakan Privasi</a>
+								</li>
+							</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<ul class="address">
+							<h5 class="title"><b>Contact Us</b></h5>
+									<li>info@danadidik.id</li>
+									<li>0811-177-430 / 021-7179-4288</li>
+								</ul>
+						</div>
+						<div class="col-md-6 col-lg-6 col-xs-12 padding-none">
+							<div>
+								<ul class="address">
+									<li><h5 class="title"></h5></li>
+									<li></li>
+								</ul>
+							</div>
+							<div>
+								<ul class="address">
+									<li><h5 class="title">PT Pasar Dana Teknologi</h5></li>
+									<li>Jl. Bangka XIA No. 30 Pela Mampang. Mampang Prapatan Jakarta Selatan 12720, Indonesia</li>
+								</ul>
+							</div>
+						</div>
+				 	</div>
+
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+						<div class="text-block">
+							<h5 data-block="left">&copy; 2018 DANAdidik All rights reserved</h5>
+							<h5 data-block="right">
+								PT. Pasar Dana Teknologi telah terdaftar dan diawasi oleh
+								<img src="https://danadidik.id/assets/storages/images/branding/branding-ojk.png">
+							</h5>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>    	
+    	<!-- plugins js -->
+<script type="text/javascript" src="https://danadidik.id/assets/frontend/js/jquery.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<!-- endbuild -->
+
+<!-- build:js assets/js/app.min.js -->
+<!-- core js -->
+<script src="https://danadidik.id/js/app.js"></script>
+
+<!-- Facebook Pixel Code -->
+	<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window,document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '289394625078073'); 
+	fbq('track', 'PageView');
+	</script>
+	<noscript>
+	<img height="1" width="1" 
+	src="https://www.facebook.com/tr?id=289394625078073&ev=PageView
+	&noscript=1"/>
+	</noscript>
+<!-- End Facebook Pixel Code -->
+
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/5b472a534af8e57442dc91a6/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->    	    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+		
+	<script>
+		$(document).ready(function($) {
+			$("#pre-loading").show();
+		});
+		$(window).load(function() {
+			$('#pre-loading').fadeOut();
+		});
+	</script>
+
+            </body>
+</html>

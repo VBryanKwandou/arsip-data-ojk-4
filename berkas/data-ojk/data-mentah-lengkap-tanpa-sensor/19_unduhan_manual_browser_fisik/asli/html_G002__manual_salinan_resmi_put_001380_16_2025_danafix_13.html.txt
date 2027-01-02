@@ -1,0 +1,288 @@
+<!-- saved from url=(0049)https://setpp.kemenkeu.go.id/risalah/IndexPutusan -->
+<html class="js flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths k-webkit k-webkit159" style=""><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <link rel="shortcut icon" type="image/png" href="/img/kemenkeu.png">
+    <title>Sekretariat Pengadilan Pajak Kementerian Keuangan</title>
+
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="/Content/bootstrap.min.css">
+    <link rel="stylesheet" href="/Content/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="/Content/main.css">
+    <link rel="stylesheet" href="/Content/style.css">
+    <link rel="stylesheet" href="/Content/jcarousel.responsive.css">
+    <link href="/Content/kendo/css?v=3BqnZgg3U7uEEJyDgUrcucRLTCxKhMSLlYnxgKVlFRw1" rel="stylesheet">
+
+
+    <script src="/js/vendor/modernizr-2.6.2-respond-1.1.0.min.js"></script>
+    <script src="/js/vendor/jquery-1.11.2.js"></script>
+    <script src="/js/vendor/jquery.jcarousel.min.js"></script>
+    <script src="/js/vendor/jcarousel.responsive.js"></script>
+    <script src="/js/main.js"></script>
+
+    <script type="text/javascript" src="/Scripts/kendo/2014.2.716/kendo.all.min.js"></script>
+
+    <link href="/Content/font-awesome/css?v=aCuwlbEs07cFAFJMvdDs6uXdDoIpKHUj3jXRJbrMQeE1" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <!-- Area Header -->
+    <!-- Header tidak dapat diubah, sudah standar sesuai KMK -->
+    <div class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12 col-lg-10">
+                    <a href="http://www.kemenkeu.go.id/" target="_blank"><img class="size-full logo" width="600" height="90" title="Logo" alt="Logo" src="/img/logo.png"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-bottom"></div>
+
+    <!-- Area Untuk Menu Bar -->
+    <!-- Dapat disesuaikan dengan kebutuhan -->
+
+    <div class="container">
+
+        <nav class="navbar navbar-default" role="navigation">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="navbar-collapse in" id="bs-example-navbar-collapse-1" style="height: auto;">
+                    <ul class="nav navbar-nav">
+                        <li><a href="http://www.kemenkeu.go.id"><img src="/img/logo-kemenkeu.png"></a></li>
+                        <li><a href="/">Beranda</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Profil</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/visimisi/Details/1">Visi dan Misi</a></li>
+                                <li><a href="/sasaranstrategis">Sasaran dan Strategis</a></li>
+                                <li><a href="/strukturorganisasi">Struktur Organisasi</a></li>
+                                <li><a href="/profilpimpinan">Profil Pimpinan</a></li>
+                                <li><a href="/daftarhakim/Details/1">Daftar Hakim</a></li>
+                                <li><a href="/Galeri">Galeri</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Publikasi</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/berita">Berita Terbaru</a></li>
+                                <li><a href="/pengumuman">Pengumuman</a></li>
+                                <li><a href="/peraturan">Peraturan</a></li>
+                                <li><a href="/risalah">Daftar Risalah Putusan</a></li>
+                                <li><a href="/tcmedia">TC Media</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Layanan</a>
+                            <ul class="dropdown-menu multi-level" role="menu" aria-labelledby="dropdownMenu">
+                                <li class="dropdown-submenu">
+                                    <a tabindex="-2" href="#">Info Persidangan</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a tabindex="-2" href="/D_RUS?jns=0">RUS Pemeriksaan</a></li>
+                                        <li><a href="/D_RUS?jns=1">RUS Pengucapan</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/kuasahukum/Details/1">Kuasa Hukum</a></li>
+                                <li><a href="/suratketerangansengketa/Details/1">Surat Keterangan Sengketa</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/statistik">Statistik</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Hubungi Kami</a>
+                            <ul class="dropdown-menu">
+                                <li><a target="_blank" href="https://www.kemenkeu.go.id/hubungi-kami">Kontak</a></li>
+                                <li><a href="/kontak/lokasi">Lokasi Pengadilan Pajak</a></li>
+                                <li><a href="/faq">Satu Klik Informasi</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+
+                    
+                    <div id="sb-search" class="sb-search">
+                        <form action="/Home/Search" class="navbar-right" role="search">
+                            <input class="sb-search-input" placeholder="Cari Berita, Peraturan atau Pengumuman..." type="text" value="" name="search" id="search">
+                            <input class="sb-search-submit" type="submit" value="">
+                            <span class="sb-icon-search" title="Pencarian Berita, Peraturan atau Pengumuman..."></span>
+                        </form>
+                    </div>
+
+
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+        <!-- Index.cshtml atau tampilan lainnya -->
+        ...
+
+        <!-- Tombol WhatsApp float -->
+        
+        <!-- Tombol WhatsApp float -->
+        <div id="whatsapp-float" onclick="window.open('https://wa.me/+6281211007510?text=', '_blank');">
+
+            <img src="/Content/logo.png" alt="WhatsApp Logo" id="whatsapp-logo">
+        </div>
+        ...
+
+    </div>
+
+    <div class="container body-content">
+        <script src="/bundles/kendo?v=7_lNhCmuYHQSUDThtuKf91aMQ4NNTxTknHXuZAwspl01"></script>
+
+        
+
+<ol class="breadcrumb">
+        <li style="font-family:Georgia; color:#2d71d3 !important">
+            <a href="/">Beranda</a>
+        </li>
+        <li class="active">
+            Daftar Putusan Pengadilan Pajak
+        </li>
+</ol>
+
+
+<div class="dashboardWrap" style="padding:5px 30px">
+    <div class="dashboardWrap">
+        <div class="dashboard">
+            <h2 style="font-family:Georgia; color:#2d71d3">Daftar Putusan Pengadilan Pajak</h2>
+
+            <div class="k-widget k-grid" id="grid" data-role="grid"><table role="grid"><colgroup><col><col></colgroup><thead class="k-grid-header" role="rowgroup"><tr role="row"><th class="k-header k-filterable k-with-icon" data-field="noput" data-title="No Putusan" scope="col" data-role="columnsorter"><a class="k-grid-filter" tabindex="-1"><span class="k-icon k-filter"></span></a><a class="k-link" href="/risalah/Putusan_Read?grid-sort=noput-asc">No Putusan</a></th><th class="k-header k-filterable k-with-icon" data-field="absris" data-title="Abstraksi" scope="col" data-role="columnsorter"><a class="k-grid-filter" tabindex="-1"><span class="k-icon k-filter"></span></a><a class="k-link" href="/risalah/Putusan_Read?grid-sort=absris-asc">Abstraksi</a></th></tr></thead><tbody role="rowgroup"><tr data-uid="c8517c84-2b1d-4fcd-a9c1-fcf113ca08d6" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151578">PUTP-009703.47.2025.PP.M XIXA Tahun 2026w</a></td><td role="gridcell">Non Tarif dan Non Nilai Pabean (termasuk SPKTNP)</td></tr><tr class="k-alt" data-uid="9f4a5ea4-d9cd-4a63-86f9-f87873dc4aa9" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151577">PUTP-005343.16.2025.PP.M XXA Tahun 2026w</a></td><td role="gridcell">Pajak Pertambahan Nilai (PPN)</td></tr><tr data-uid="62019da9-6874-4a7f-825c-8e1a49f916e8" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151576">PUTP-000327.16.2025.PP.M XVA Tahun 2026w</a></td><td role="gridcell">Pajak Pertambahan Nilai (PPN)</td></tr><tr class="k-alt" data-uid="8e8acf0b-964e-4241-9af6-8f26c31fd8d6" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151575">PUTP-000324.16.2025.PP.M XVA Tahun 2026w</a></td><td role="gridcell">Pajak Pertambahan Nilai (PPN)</td></tr><tr data-uid="0d7da263-2ff2-46c1-b2bb-d19e25952945" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151574">PUT-011557.15.2023.PP.M XB Tahun 2026w</a></td><td role="gridcell">Pajak Penghasilan Pasal 25/29 Badan</td></tr><tr class="k-alt" data-uid="c2ea7e37-7c75-4eda-b4ce-3cdeb62ef516" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151573">PUT-011554.99.2024.PP.M XIIB Tahun 2026w</a></td><td role="gridcell">Gugatan Pajak</td></tr><tr data-uid="85e6a6bb-d043-4723-bb9d-81c92e45f93e" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151572">PUT-011544.41.2023.PP.M XVA Tahun 2024w</a></td><td role="gridcell">Pajak Mineral Bukan Logam dan Batuan</td></tr><tr class="k-alt" data-uid="a39377d1-81fe-4c60-bc65-782432763bae" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151571">PUT-011534.27.2024.PP.M XA Tahun 2025w</a></td><td role="gridcell">Pajak Penghasilan Pasal 15 Final</td></tr><tr data-uid="6cfa92b1-5c9a-4a0d-979d-889b53db6646" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151570">PUT-011531.16.2025.PP.M IB Tahun 2026w</a></td><td role="gridcell">Pajak Pertambahan Nilai (PPN)</td></tr><tr class="k-alt" data-uid="232b6532-e133-4f14-88b0-23c42bd479cc" role="row"><td role="gridcell"><a href="/risalah/ambilFileDariDisk/151569">PUT-011530.16.2025.PP.M IB Tahun 2026w</a></td><td role="gridcell">Pajak Pertambahan Nilai (PPN)</td></tr></tbody></table><div class="k-pager-wrap k-grid-pager k-widget" data-role="pager"><a class="k-link k-pager-nav k-state-disabled k-pager-first" data-page="1" href="#" title="Go to the first page" tabindex="-1"><span class="k-icon k-i-seek-w">seek-w</span></a><a class="k-link k-pager-nav k-state-disabled" data-page="1" href="#" title="Go to the previous page" tabindex="-1"><span class="k-icon k-i-arrow-w">arrow-w</span></a><ul class="k-pager-numbers k-reset"><li><span class="k-state-selected">1</span></li><li><a tabindex="-1" href="#" class="k-link" data-page="2">2</a></li><li><a tabindex="-1" href="#" class="k-link" data-page="3">3</a></li><li><a tabindex="-1" href="#" class="k-link" data-page="4">4</a></li><li><a tabindex="-1" href="#" class="k-link" data-page="5">5</a></li><li><a tabindex="-1" href="#" class="k-link" data-page="6" title="More pages">...</a></li></ul><a class="k-link k-pager-nav" data-page="2" href="#" title="Go to the next page" tabindex="-1"><span class="k-icon k-i-arrow-e">arrow-e</span></a><a class="k-link k-pager-nav k-pager-last" data-page="10590" href="#" title="Go to the last page" tabindex="-1"><span class="k-icon k-i-seek-e">seek-e</span></a><span class="k-pager-sizes k-label"><span class="k-widget k-dropdown k-header" unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="" aria-disabled="false" aria-readonly="false" aria-busy="false" style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">10</span><span unselectable="on" class="k-select"><span unselectable="on" class="k-icon k-i-arrow-s">select</span></span></span><select data-role="dropdownlist" style="display: none;"><option value="5">5</option><option value="10" selected="selected">10</option><option value="20">20</option></select></span>items per page</span><a class="k-pager-refresh k-link" href="/risalah/Putusan_Read" title="Refresh"><span class="k-icon k-i-refresh">Refresh</span></a><span class="k-pager-info k-label">1 - 10 of 105891 items</span></div></div><script>
+	jQuery(function(){jQuery("#grid").kendoGrid({"columns":[{"title":"No Putusan","template":"\u003ca href=\u0027/risalah/ambilFileDariDisk/#=id#\u0027\u003e#=noput#\u003c/a\u003e","field":"noput","filterable":{},"encoded":true},{"title":"Abstraksi","field":"absris","filterable":{},"encoded":true}],"pageable":{"refresh":true,"pageSizes":[5,10,20],"buttonCount":5},"sortable":true,"filterable":{"extra":false,"operators":{"string":{"contains":"Contains"}}},"scrollable":false,"dataSource":{"transport":{"prefix":"","read":{"url":"/risalah/Putusan_Read"}},"pageSize":10,"page":1,"total":0,"serverPaging":true,"serverSorting":true,"serverFiltering":true,"serverGrouping":true,"serverAggregates":true,"type":"aspnetmvc-ajax","sort":[{"field":"id","dir":"desc"}],"filter":[],"schema":{"data":"Data","total":"Total","errors":"Errors","model":{"fields":{"id":{"type":"number"},"noput":{"type":"string"},"absris":{"type":"string"},"tahun":{"type":"string"},"author":{"type":"string"},"dateris":{"type":"date","defaultValue":null},"datepublish":{"type":"date","defaultValue":null},"flris":{"type":"string"},"tampil":{"type":"boolean","defaultValue":null},"isPutusan":{"type":"boolean","defaultValue":null}}}}}});});
+</script>
+            
+        </div>
+    </div>
+</div>
+        <footer></footer>
+    </div>
+    
+    <script src="/bundles/bootstrap?v=2Fz3B0iizV2NnnamQFrx-NbYJNTFeBJ2GM05SilbtQU1"></script>
+
+    
+
+    <!-- Area Direktori, Tauntan, dan Footer -->
+    <!-- Tidak dapat diubah, sudah standar sesuai KMK -->
+    <!-- Area Direktori Kemenkeu -->
+
+    <div class="directory-keu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 align="center" style="padding-bottom:10px; font-family:Georgia"><b>Eselon I Kementerian Keuangan</b></h3>
+                    <div class="wrapper">
+                        <div class="jcarousel-wrapper">
+                            <div class="jcarousel" data-jcarousel="true">
+                                <ul style="left: 0px; top: 0px;">
+                                    <li style="width: 143.333px;"><a href="http://www.setjen.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/setjen.png" alt="Image 1"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.pajak.go.id/" title="" target="_blank"><img src="/img/directory/djp.png" alt="Image 5"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.beacukai.go.id/" title="" target="_blank"><img src="/img/directory/djbc.png" alt="Image 6"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.itjen.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/itjen.png" alt="Image 4"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.bppk.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/bppk.png" alt="Image 2"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.fiskal.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/bkf.png" alt="Image 3"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.anggaran.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/dja.png" alt="Image 6"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.djpu.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djpu.png" alt="Image 6"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.djpk.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djpk.png" alt="Image 6"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.djkn.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djkn.png" alt="Image 6"></a></li>
+                                    <li style="width: 143.333px;"><a href="http://www.perbendaharaan.go.id/" title="" target="_blank"><img src="/img/directory/djpb.png" alt="Image 6"></a></li>
+                                </ul>
+                            </div>
+                            <!-- <p class="jcarousel-pagination"></p> -->
+                        </div>
+                        <a href="#" class="jcarousel-control-prev" data-jcarouselcontrol="true">‹</a>
+                        <a href="#" class="jcarousel-control-next" data-jcarouselcontrol="true">›</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript">
+        $('.jcarousel').jcarousel({
+            speed: 500
+        });
+    </script>
+
+    <!-- Area Tautan Eksternal -->
+
+    <div class="tautan-eksternal" align="center">
+        <div class="container container-fluid">
+            <div class="row" style="padding-top:2 0px">
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.kemenkeu.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/kemenkeu_banner.png"></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.mahkamahagung.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/MA.png"></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.wise.kemenkeu.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/WS.png"></a>
+                </div>
+            </div>
+            <div class="row" style="padding-top:2 0px">
+
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://siwas.mahkamahagung.go.id//" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/SIWASMA.png"></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://ditjenmiltun.mahkamahagung.go.id/index.php/en//" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/MILTUN.png"></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://www.komisiyudisial.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/KY.png"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Area Footer -->
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2"></div>
+                <div class="col-md-10">
+                    <div class="col-md-1"><div class="logo-footer"></div></div>
+                    <div class="col-md-9">
+                        <div class="row">
+                            <div class="col-md-9">
+                                <div class="copyright">
+                                    <ul>
+                                        <li style="border:none;">Hak Cipta Sekretariat Pengadilan Pajak - Powered By Pusintek © 2026</li>
+                                        <li style="border:none;"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="address">Sekretariat Pengadilan Pajak - Jalan Hayam Wuruk No. 7 Jakarta 10120 - Call Center 134 | Whatsapp 081211007510</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2"></div>
+            </div>
+        </div>
+    </div>
+    
+
+
+
+    <script src="/js/classie.js"></script>
+    <script src="/js/uisearch.js"></script>
+    <script>
+        new UISearch(document.getElementById('sb-search'));
+    </script>
+
+
+<div class="k-list-container k-popup k-group k-reset" data-role="popup" style="position: absolute; height: auto; display: none;"><ul unselectable="on" class="k-list k-reset" tabindex="-1" role="listbox" aria-hidden="true" aria-live="off" style="overflow: auto; height: auto;"><li tabindex="-1" role="option" unselectable="on" class="k-item">5</li><li tabindex="-1" role="option" unselectable="on" class="k-item k-state-selected k-state-focused">10</li><li tabindex="-1" role="option" unselectable="on" class="k-item">20</li></ul></div></body></html>

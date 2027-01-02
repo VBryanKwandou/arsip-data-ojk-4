@@ -1,0 +1,690 @@
+<!DOCTYPE html> 
+
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>3 Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal – Dari Cara Beriklan</title>
+
+  <meta name="HandheldFriendly" content="True">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link rel="shortcut icon" href="/id/favicon.png">
+  <link href="//fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
+  <link rel="stylesheet" href="/id/assets/vendor/font-awesome/css/all.min.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/vendor/hs-megamenu/src/hs.megamenu.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/vendor/custombox/dist/custombox.min.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/vendor/animate.css/animate.min.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/vendor/slick-carousel/slick/slick.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/css/theme.css?v=ab2c502a1b">
+  <link rel="stylesheet" href="/id/assets/css/bootstrap-pincode-input.css?v=ab2c502a1b">
+  <script>
+    var mondoOptions = {
+	'retina_logo': '',
+	'disqus_shortname': '',
+	'facebook_page': 'https://facebook.com/finanku.id',
+	'copyright_text': '<a href="//finanku.com">Finanku @2019</a>',
+	'instagram': {
+		'access_token': '',
+		'user_id': 0
+	},
+	'slider_items': [
+		
+	],
+	'top_stories': [
+		
+	],
+	'social_links': {
+		'twitter': 'https://twitter.com/',
+		'facebook': 'https://www.facebook.com/',
+		'youtube': '',
+		'pinterest': '',
+		'dribbble': '',
+		'instagram': '',
+		'linkedin': '',
+		'tumblr': '',
+		'google-plus': '',
+		'behance': '',
+		'flickr': '',
+		'github-alt': '',
+		'slideshare': '',
+		'codepen': '',
+		'reddit': '',
+		'soundcloud': '',
+		'steam': '',
+		'twitch': '',
+		'vine': 'https://vine.co/',
+		'vk': 'http://vk.com/',
+	},
+}
+  </script> <meta name="description" content="Hai Sobat Pipin, masih bingung mengenali Perbedaan Fintech Terdaftar OJK vs Fintech Ilegal ?. Saat ini segala informasi dengan mudah masuk dan kita dapatkan melalui media daring baik melalui sosial media ataupun" />
+    <link rel="shortcut icon" href="/id/favicon.png" type="image/png" />
+    <link rel="canonical" href="http://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/" />
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+    <link rel="amphtml" href="http://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/amp/" />
+    
+    <meta property="og:site_name" content="Finanku" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="3 Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal – Dari Cara Beriklan" />
+    <meta property="og:description" content="Hai Sobat Pipin, masih bingung mengenali Perbedaan Fintech Terdaftar OJK vs Fintech Ilegal ?. Saat ini segala informasi dengan mudah masuk dan kita dapatkan melalui media daring baik melalui sosial media ataupun" />
+    <meta property="og:url" content="http://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/" />
+    <meta property="og:image" content="http://finanku.com/id/content/images/2021/06/post.jpg" />
+    <meta property="article:published_time" content="2021-06-09T07:00:40.000Z" />
+    <meta property="article:modified_time" content="2021-06-09T07:00:40.000Z" />
+    <meta property="article:tag" content="blog" />
+    <meta property="article:tag" content="finanku" />
+    
+    <meta property="article:publisher" content="https://www.facebook.com/ghost" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3 Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal – Dari Cara Beriklan" />
+    <meta name="twitter:description" content="Hai Sobat Pipin, masih bingung mengenali Perbedaan Fintech Terdaftar OJK vs Fintech Ilegal ?. Saat ini segala informasi dengan mudah masuk dan kita dapatkan melalui media daring baik melalui sosial media ataupun" />
+    <meta name="twitter:url" content="http://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/" />
+    <meta name="twitter:image" content="http://finanku.com/id/content/images/2021/06/post.jpg" />
+    <meta name="twitter:label1" content="Written by" />
+    <meta name="twitter:data1" content="niki" />
+    <meta name="twitter:label2" content="Filed under" />
+    <meta name="twitter:data2" content="blog, finanku" />
+    <meta name="twitter:site" content="@tryghost" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="400" />
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Finanku",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "http://finanku.com/id/favicon.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "niki",
+        "url": "http://finanku.com/id/404/",
+        "sameAs": []
+    },
+    "headline": "3 Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal – Dari Cara Beriklan",
+    "url": "http://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/",
+    "datePublished": "2021-06-09T07:00:40.000Z",
+    "dateModified": "2021-06-09T07:00:40.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "http://finanku.com/id/content/images/2021/06/post.jpg",
+        "width": 800,
+        "height": 400
+    },
+    "keywords": "blog, finanku",
+    "description": "Hai Sobat Pipin, masih bingung mengenali Perbedaan Fintech Terdaftar OJK vs Fintech Ilegal ?. Saat ini segala informasi dengan mudah masuk dan kita dapatkan melalui media daring baik melalui sosial media ataupun",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "http://finanku.com/id/"
+    }
+}
+    </script>
+
+    <meta name="generator" content="Ghost 2.28" />
+    <link rel="alternate" type="application/rss+xml" title="Finanku" href="http://finanku.com/id/rss/" />
+    <!-- Google Analytics -->
+<script>
+window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+ga('create', 'UA-134682087-1', 'auto');
+ga('send', 'pageview');
+</script>
+<script async src='https://www.google-analytics.com/analytics.js'></script>
+<!-- End Google Analytics -->
+
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '653529968502492');
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none" 
+       src="https://www.facebook.com/tr?id=653529968502492&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+</head>
+
+<body class="post-template tag-blog tag-finanku">
+
+  <div id="wrapper">
+      
+  <header id="header" class="u-header u-header--modern u-header--bordered u-header--bg-transparent u-header--white-nav-links u-header--sticky-top-lg">
+    <div class="u-header__section">
+      <div id="logoAndNav" class="container-fluid navbar_img">
+        <!-- Nav -->
+        <nav class="js-mega-menu navbar navbar-expand-lg u-header__navbar">
+          <!-- Logo -->
+          <div class="u-header__navbar-brand-wrapper">
+            <a class="navbar-brand u-header__navbar-brand" href="http://finanku.com/id/" aria-label="Space">
+              <img width="80px" class="u-header__navbar-brand-default" src="/id/assets/svg/finanku.png?v=ab2c502a1b" alt="Logo Finanku">
+              <img width="80px" class="u-header__navbar-brand-on-scroll" src="/id/assets/svg/finanku.png?v=ab2c502a1b" alt="Logo Finanku">
+              <img width="80px" class="u-header__navbar-brand-mobile" src="/id/assets/svg/finanku.png?v=ab2c502a1b" alt="Logo Finanku">
+            </a>
+			
+          </div>
+		  
+          <!-- End Logo -->
+
+          <!-- Responsive Toggle Button -->
+          <button type="button" class="navbar-toggler btn u-hamburger u-header__hamburger"
+                  aria-label="Toggle navigation"
+                  aria-expanded="false"
+                  aria-controls="navBar"
+                  data-toggle="collapse"
+                  data-target="#navBar">
+            <span class="d-none d-sm-inline-block">Menu</span>
+            <span id="hamburgerTrigger" class="u-hamburger__box ml-3">
+              <span class="u-hamburger__inner"></span>
+            </span>
+          </button>
+          <!-- End Responsive Toggle Button -->
+
+          <!-- Navigation -->
+          <div id="navBar" class="collapse navbar-collapse u-header__navbar-collapse py-0">
+            <ul class="navbar-nav u-header__navbar-nav">
+              <!-- Home -->
+              <li class="nav-item hs-has-sub-menu u-header__nav-item">
+                <a id="homeMegaMenu" class="nav-link u-header__nav-link" href="http://finanku.com/id/blog">
+                  Beranda
+                </a>
+              </li>
+              <!-- End Home -->
+			  <!-- Works -->
+              <li class="nav-item hs-has-sub-menu u-header__nav-item"
+                  data-event="hover"
+                  data-animation-in="fadeInUp"
+                  data-animation-out="fadeOut">
+                <a id="homeMegaMenu" class="nav-link u-header__nav-link" href="javascript:;">
+                  Bantuan
+                  <span class="fa fa-angle-down u-header__nav-link-icon"></span>
+                </a>
+
+                <!-- Works - Submenu -->
+                <ul id="worksSubMenu" class="list-inline hs-sub-menu u-header__sub-menu mb-0" style="min-width: 220px;"
+                    aria-labelledby="worksMegaMenu">
+                  <!-- Classic -->
+                  <li class="dropdown-item hs-has-sub-menu">
+                    <a class="nav-link u-header__sub-menu-nav-link" href="http://finanku.com/id/our-team">Tentang Kami</a>
+                    <a class="nav-link u-header__sub-menu-nav-link" href="https://finanku.com/contact-us">Hubungi Kami</a>
+                    <a class="nav-link u-header__sub-menu-nav-link" href="http://finanku.com/id/privacy">Kebijakan Privasi</a>
+                    <a class="nav-link u-header__sub-menu-nav-link" href="http://finanku.com/id/terms">terms</a>
+                    <a class="nav-link u-header__sub-menu-nav-link" href="http://finanku.com/id/faq">FAQ</a>
+                  </li>
+                  <!-- Classic -->
+
+                </ul>
+                <!-- End Works - Submenu -->
+              </li>
+             
+              <!-- End Works -->
+			        <li class="nav-item hs-has-sub-menu u-header__nav-item">
+                <a id="homeMegaMenu" class="nav-link u-header__nav-link" href="http://finanku.com/id/blog">
+                  Blog
+                </a>
+              </li>
+
+             
+
+              <!-- Button -->
+              <li class="nav-item u-header__nav-item-btn">
+                <a class="btn btn-sm btn-success" href="" role="button"
+                   data-overlay-color="#151b26">
+                  <span class="fa fa-user-circle mr-1"></span>
+                  Masuk
+                </a>
+              </li>
+              <!-- End Button -->
+            </ul>
+          </div>
+          <!-- End Navigation -->
+
+          <ul class="navbar-nav flex-row u-header__secondary-nav">
+            <!-- Shopping Cart -->
+            
+            <!-- End Shopping Cart -->
+
+            <!-- Account Signin -->
+            
+            <!-- End Account Signin -->
+          </ul>
+		  
+        </nav>
+        <!-- End Nav -->
+      </div>
+    </div>
+  </header>
+  <!-- ========== END HEADER ========== -->
+    
+     
+
+<div id="content" class="container">
+ 	<div class="row">
+ 		
+ 			<div id="primary" class="content-area">
+ 				 <main id="content" role="main">
+          <!-- Article Content -->
+          <div class="container space-1 space-1--lg">
+						<header class="w-md-75 w-lg-60 mx-md-auto">
+             <h3 class="mb-5">3 Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal – Dari Cara Beriklan</h3>
+            </header>
+
+          <!-- Image -->
+          <div class="w-lg-75 text-center mx-lg-auto mb-5">
+                <a href="/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/" rel="bookmark">
+                  <div class="entry-media">
+                    <img class="img-fluid mb-2" src="/id/content/images/2021/06/post.jpg" alt="Image Description">
+                  </div>
+                </a>
+          </div>
+          <!-- End Image -->
+
+          <!-- Description -->
+          <div class="w-md-75 w-lg-60 mx-md-auto mb-9">
+            <p>Hai Sobat Pipin, masih bingung mengenali Perbedaan Fintech Terdaftar OJK vs Fintech Ilegal ?. Saat ini segala informasi dengan mudah masuk dan kita dapatkan melalui media daring baik melalui sosial media ataupun mesin pencari atau yang lebih kita kenal dengan browser. Memiliki trafik pemirsa yang sangat luar biasa di sosial media tentu menjadi pelluang yang sangat besar untuk memasarkan produk pinjaman bagi Fintech terutama Fintech P2P (Peer to Peer Lending) seperti FinanKu dan beberapa platform lainnya sebagai Fintech Terdaftar OJK (Otoritas Jasa Keuangan) alias legal dan resmi untuk dapat berkontribusi memberikan fasilitas pinjaman di seluruh wilayah Indonesia.</p><p>Beragamnya platform Fintech yang beriklan menawarkan produk pinjaman tentu terkadang dapat membuat calon peminjam terkecoh dalam membedakan apakah Fintech tersebut Terdaftar OJK atau ilegal, padahal secara prosedur bagi Fintech Terdaftar OJK wajib mengikuti pedoman beriklan yang telah diterbitkan oleh OJK diantaranya :</p><p><strong>1.     Informasi Akurat</strong></p><p>Iklan dilarang menggunakan kata superlative seperti “paling”, “nomor satu”, “satu-satunya”, ”top”, kata berawalan “ter”, atau kata yang dapat dipersamakan dengan itu. Dalam hal menggunakan kata superlatif harus mencantumkan bukti atau sumber yang dapat dipertanggungjawabkan. Hal ini bertujuan untuk menjaga kepercayaan konsumen dan / atau masyarakat terhadap industri jasa keuangan, hal ini tentu dapat menjadi hal utama dalam membedakan iklan produk layanan pinjaman dari Fintech Terdaftar OJK dengan Fintech Ilegal / Pinjol abal-abal.</p><p><strong>2.     Jujur &amp; Jelas</strong></p><p>Manfaat, biaya, risiko, serta syarat dan ketentuan berlaku harus disampaikan dalam iklan. Konsumen harus dapat mengakses informasi terkait manfaat, biaya, risiko, serta syarat dan ketentuan produk dan/atau layanan yang diiklankan sebelum memutuskan untuk menggunakan produk dan/atau layanan. Informasi ini dapat disampaikan dalam bentuk tautan, QR Code, atau kontak khusus yang langsung menuju informasi tersebut, Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal dari sisi inilah yang juga perlu diperhatikan agar dapat membantu membuat keputusan yang bijak untuk mengajukan pinjaman ke Fintech yang Terdaftar OJK (Otoritas Jasa Keuangan).</p><p><strong>3.     Informasi Tidak Menyesatkan</strong></p><p>Iklan yang ditayangkan oleh Fintech Terdaftar OJK dilarang menggunakan kata-kata yang berlebihan, seperti aman, tidak mengandung risiko, maupun kata-kata berlebihan sejenis lainnya yang dapat menyesatkan konsumen. Hal ini tidak sesuai dengan karakteristik produk dan/atau jasa keuangan yang pasti memiliki suatu risiko tertentu. Larangan penggunaan kata ini juga selaras dengan Pasal 9 Undang Undang Nomor 8 tahun 1999 tentang Perlindungan Konsumen.</p><p>Berdasarkan 3 indikator diatas, diharapkan konsumen / calon peminjam dapat mengenali Perbedaan Fintech Terdaftar OJK Dengan Fintech Ilegal dari cara beriklan atau tampilan iklan yang ditayangkan di Sosial Media ataupun media lainnya.</p>
+          </div>
+
+          <!-- Divider -->
+            <div class="w-60 mx-auto">
+              <hr class="mt-5 mb-8">
+            </div>
+          <!-- End Divider -->
+
+          <!-- Social Networks -->
+          <div>
+            <ul class="list-inline w-md-75 w-lg-60 text-center mx-md-auto mb-0">
+              <li class="list-inline-item">
+                <a class="u-icon u-icon--secondary u-icon--sm" href="//facebook.com/finanku.id">
+                  <span class="fab fa-facebook-f u-icon__inner"></span>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a class="u-icon u-icon--secondary u-icon--sm" href="//instagram.com/finanku.id">
+                  <span class="fab fa-instagram u-icon__inner"></span>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a class="u-icon u-icon--secondary u-icon--sm" href="//twitter.com/finanku">
+                  <span class="fab fa-twitter u-icon__inner"></span>
+                </a>
+              </li>
+            </ul>
+            <!-- End Social Networks -->
+          </div>
+					
+
+
+
+
+ 				</main> 
+        <div id="related-posts" class="row">
+
+          
+        </div>
+ 			</div>
+ 		
+ 	</div>
+</div>
+  <div id="mondo-media-feed" class="instagram container invisible">
+	<div id="media-feed-thumbnails"></div>
+</div>
+ <!-- ========== FOOTER ========== -->
+<footer class="bg-dark">
+	<div class="container space-1">
+		<div class="row">
+			<div class="col-md-1 col-12">
+        <a href="http://finanku.com/id/faq">
+          <h3 class="h6 text-white mb-3">
+            <b>FAQ</b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-1 col-12">
+        <a href="http://finanku.com/id/">
+          <h3 class="h6 text-white mb-3">
+            <b>Blog</a></b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-2 col-12">
+        <a href="http://finanku.com/id/our-team">
+          <h3 class="h6 text-white mb-3">
+            <b>Tentang Kami</b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-2 col-12">
+        <a href="http://finanku.com/id/privacy">
+          <h3 class="h6 text-white mb-3">
+            <b>Kebijakan Privasi</b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-2 col-12">
+        <a href="http://finanku.com/id/terms">
+          <h3 class="h6 text-white mb-3">
+            <b>Syarat dan Ketentuan</b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-2 col-12">
+        <a href="https://finanku.com/contact-us">
+          <h3 class="h6 text-white mb-3">
+            <b>Hubungi Kami</b>
+          </h3>
+        </a>
+			</div>
+			<div class="col-md-2 col-12">
+				<div class="text-white">
+					<a href="//facebook.com/finanku.id">
+						<i class="fab fa-facebook fa-2x"></i>
+					</a>
+					<a href="//twitter.com/finanku">
+						<i class="fab fa-twitter fa-2x"></i>
+					</a>
+					<a href="//instagram.com/finanku.id">
+						<i class="fab fa-instagram fa-2x"></i>
+					</a>
+				</div>
+			</div>
+		</div>
+		<!-- End List -->
+
+		<hr> <div class="row">
+  <div class="col-md-6 col-12">
+    <ul class="ul-logo">
+      <li class="ojk-title">
+        <span class="small text-white">
+          Terdaftar dan diawasi oleh:
+        </span>
+      </li>
+    </ul>
+    <li class="ojk-title2">
+    </li>
+    <img class="ojk-header" src="/id/assets/svg/ojk.png?v=ab2c502a1b" alt="Logo ojk">
+  </div>
+  <div class="col-md-6 col-12">
+    <ul class="ul-logo">
+      <li class="afpi-title">
+        <span class="small text-white">
+          Anggota dari:
+        </span>
+      </li>
+    </ul>
+    <li class="ojk-title2"></li>
+    <img class="logo-footer-afpi" src="/id/assets/svg/afpi.png?v=ab2c502a1b" alt="Logo afpi">
+  </div>
+</div>
+<br>
+<div class="row">
+  <div class="col-md-4 col-12">
+    <div class="small text-white">Disclaimer Resiko</div>
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-6 col-xs-12">
+    <ol class="card-body">
+      <li class="small text-white">
+        <span>
+          Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Peminjam,
+          sehingga segala resiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Resiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung
+          jawab atas resiko gagal bayar ini.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Peminjam) mengakses, memperoleh,
+          menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda,
+          perangkat elektronik (termasuk hand phone atau telepon genggam), perangkat keras (hardware) maupun lunak (software),
+          dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan
+          tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan
+          yang dimaksud.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan
+          ini.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Peminjam harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Peminjam.
+        </span>
+      </li>
+    </ol>
+  </div>
+
+  <div class="col-md-6 col-xs-12">
+    <ol class="card-body" start="8">
+      <li class="small text-white">
+        <span>
+          Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan
+          oleh Pengguna, baik Pemberi Pinjaman maupun Peminjam (baik karena kesengajaan atau kelalaian Pengguna) terhadap
+          ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman
+          dan/atau Peminjam.
+        </span>
+      </li>
+      <li class="small text-white">
+        <span>
+          Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan
+          Penyelenggara, Pemberi Pinjaman, dan/atau Peminjam wajib dilakukan melalui escrow account dan virtual account sebagaimana
+          yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam
+          Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti
+          telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita
+          oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak
+          Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+        </span>
+      </li>
+    </ol>
+  </div>
+</div>
+
+
+
+
+<br/>
+
+		<hr>
+
+		<div class="row">
+			<div class="col-md-2 col-12">
+				<!-- Language -->
+				<div class="btn-group d-block position-relative mb-4 mb-lg-auto">
+					<a id="footerLanguageInvoker" class="btn-text-secondary d-flex align-items-center u-unfold--language-btn rounded py-2 px-3"
+					 href="javascript:;" role="button" aria-controls="footerLanguage" aria-haspopup="true" aria-expanded="false" data-unfold-event="click"
+					 data-unfold-target="#footerLanguage" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300"
+					 data-unfold-hide-on-scroll="false" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+						<span class="text-white font-size-14">English</span>
+						<span style="color:#ffff;" class="fa fa-angle-down u-unfold__icon-pointer u-unfold--language-icon-pointer ml-4"></span>
+					</a>
+
+					<!-- Content -->
+					<div id="footerLanguage" class="u-unfold u-unfold--language bottom-0 left-0" aria-labelledby="footerLanguageInvoker">
+						<div class="py-6 px-5">
+							<h4 class="h6 mb-4">Pilih Bahasa</h4>
+
+							<div class="row">
+								<div class="col-6">
+									<!-- List of Languages -->
+									<div class="list-group list-group-borderless list-group-flush">
+										<a class="active d-flex align-items-center list-group-item list-group-item-action" href="//finanku.com/en/blog">
+											<img class="max-width-3 mr-2" src="/id/assets/vendor/flag-icon-css/flags/4x3/us.svg?v=ab2c502a1b" alt="United States Flag"> English
+										</a>
+									</div>
+									<!-- End List of Languages -->
+								</div>
+
+								<div class="col-6">
+									<!-- List of Languages -->
+									<div class="list-group list-group-borderless list-group-flush">
+										<a class="d-flex align-items-center list-group-item list-group-item-action" href="//finanku.com/id/blog"/>
+											<img class="max-width-3 mr-2" src="/id/assets/vendor/flag-icon-css/flags/4x3/id.svg?v=ab2c502a1b" alt="Indonesia Flag"> Indonesia
+										</a>
+									</div>
+									<!-- End List of Languages -->
+								</div>
+							</div>
+						</div>
+
+						<!-- End Signup -->
+					</div>
+					<!-- End Content -->
+				</div>
+				<!-- End Language -->
+			</div>
+			<div class="col-md-8 col-12">
+				<center>
+					<span class="small text-white">&copy; PT. Smart Karya Digital 2019.</span>
+				</center>
+			</div>
+		</div>
+	</div>
+
+</footer>
+<!-- ========== END FOOTER ========== -->
+
+  </div>
+
+  
+
+  <!-- Go to Top -->
+  <a class="js-go-to u-go-to" href="javascript:;" data-position='{"bottom": 15, "right": 15 }' data-type="fixed" data-offset-top="400"
+    data-compensation="#header" data-show-effect="slideInUp" data-hide-effect="slideOutDown">
+    <span class="fa fa-arrow-up u-go-to__inner"></span>
+  </a>
+  <!-- End Go to Top -->
+
+
+
+  <!-- JS Global Compulsory -->
+  <script src="/id/assets/vendor/jquery/dist/jquery.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/jquery-migrate/dist/jquery-migrate.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/popper.js/dist/umd/popper.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/bootstrap/bootstrap.min.js?v=ab2c502a1b"></script>
+
+  <!-- JS Implementing Plugins -->
+  <script src="/id/assets/vendor/hs-megamenu/src/hs.megamenu.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/jquery-validation/dist/jquery.validate.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.concat.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/custombox/dist/custombox.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/custombox/dist/custombox.legacy.min.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/vendor/instafeed.js/instafeed.min.js?v=ab2c502a1b"></script>
+
+  <!-- JS Space -->
+  <script src="/id/assets/space/hs.core.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.header.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.unfold.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.validation.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/helpers/hs.focus-state.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.malihu-scrollbar.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.modal-window.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.show-animation.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.slick-carousel.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.instagram.js?v=ab2c502a1b"></script>
+  <script src="/id/assets/space/components/hs.go-to.js?v=ab2c502a1b"></script>
+
+  <!-- JS Plugins Init. -->
+  <script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 991,
+        hideTimeOut: 0
+      });
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          if (!$('body').hasClass('IE11')) {
+            $(this).find('input[type="search"]').focus();
+          }
+        }
+      });
+
+      // initialization of form validation
+      $.HSCore.components.HSValidation.init('.js-validate', {
+        rules: {
+          confirmPassword: {
+            equalTo: '#password'
+          }
+        }
+      });
+
+      // initialization of forms
+      $.HSCore.helpers.HSFocusState.init();
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of autonomous popups
+      $.HSCore.components.HSModalWindow.init('[data-modal-target]', '.js-signup-modal', {
+        autonomous: true
+      });
+
+      // initialization of show animations
+      $.HSCore.components.HSShowAnimation.init('.js-animation-link');
+
+      // initialization of instagram api
+      $.HSCore.components.HSInstagram.init('#instaFeed', {
+        resolution: 'standard_resolution',
+        after: function () {
+          // initialization of masonry.js
+          var $grid = $('.js-instagram').masonry({
+            percentPosition: true
+          });
+
+          // initialization of images loaded
+          $grid.imagesLoaded().progress(function () {
+            $grid.masonry();
+          });
+        }
+      });
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+  </script>
+
+
+</body>
+
+</html>

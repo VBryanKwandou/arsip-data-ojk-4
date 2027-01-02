@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="author" content="PitchMotions" />
+
+	<!-- Stylesheets
+============================================= -->
+<link href="https://fonts.googleapis.com/css?family=Lato:300,400,400italic,600,700|Raleway:300,400,500,600,700|Crete+Round:400italic" rel="stylesheet" type="text/css" />
+<!-- font custome -->
+<link href="https://fonts.googleapis.com/css?family=Sunflower:300" rel="stylesheet" />
+<!--tooltip-->
+<link rel="stylesheet" href="css/tooltip/sweet-tooltip.css">
+
+<style>
+@font-face {
+    font-family: 'Campton';
+    src: url('./css/fonts/campton-bold.otf'); /* IE9 Compat Modes */
+    font-weight: bold;
+}
+</style>
+<!-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous"> -->
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+<link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
+<link rel="stylesheet" href="css/style.css" type="text/css" />
+<!-- <link rel="stylesheet" href="css/bootstrap-rtl.css" type="text/css" /> -->
+<!-- <link rel="stylesheet" href="css/bootstrap-grid.min.css" type="text/css" /> -->
+<!-- <link rel="stylesheet" href="css/bootstrap-reboot.min.css" type="text/css" /> -->
+<link rel="stylesheet" href="css/dark.css" type="text/css" />
+<link rel="stylesheet" href="css/font-icons.css" type="text/css" />
+<link rel="stylesheet" href="css/animate.min.css" type="text/css" />
+<link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
+
+<link rel="stylesheet" href="css/responsive.css" type="text/css" />
+<link rel="stylesheet" href="css/fonts.css" type="text/css" />
+
+<!-- Material Design Bootstrap -->
+<link href="css/mdb.min.css" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="images/icon.png">
+
+<!-- Smart Wizard  -->
+<!-- Include SmartWizard CSS -->
+<link href="./css/smart_wizard.min.css" rel="stylesheet" type="text/css" />
+
+<!-- Optional SmartWizard theme -->
+<link href="./css/smart_wizard_theme_circles.min.css" rel="stylesheet" type="text/css" />
+<link href="./css/smart_wizard_theme_arrows.min.css" rel="stylesheet" type="text/css" />
+<link href="./css/smart_wizard_theme_dots.min.css" rel="stylesheet" type="text/css" />	<style>
+	@media(max-width: 600px) {
+		.mfp-close {
+			color: white;			
+			visibility: show;
+		}
+		.mfp-inline-holder .mfp-content, .mfp-ajax-holder .mfp-content {
+			width: 100%;
+			cursor: auto;
+		}
+
+		.lend-process-item {
+			width: 100%;
+			float: none;
+			clear: both;
+		}
+		.lend-process-item img {
+			max-width: 100px;
+			float: left;
+			margin-bottom: 0px;
+		}
+		.lend-process-item h5, .lend-process-item p{
+			padding-right: 0px;
+			padding-left: 15px;
+		}
+		.lend-process-content {
+			width: 60%;
+			float: left;
+		}
+	}
+	@media(min-width: 600px) {
+		.mfp-close {
+			color: white;
+			position: fixed;
+			top: 25vh;
+			right: 30vw;
+			visibility: hidden;
+		}
+		.mfp-inline-holder .mfp-content, .mfp-ajax-holder .mfp-content {
+			width: 35%;
+			cursor: auto;
+		}
+	}
+	.lend-process-item{
+		width: 20%;
+		float: left;
+	}
+	
+	</style>
+	<!-- Document Title
+	============================================= -->
+	<title>Syarfi | Investor</title>
+
+</head>
+
+<body class="stretched sticky-responsive-menu">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper" class="clearfix">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header">
+
+    <div id="header-wrap">
+
+        <div class="container clearfix">
+
+            <div id="primary-menu-trigger">
+                <i class="icon-reorder"></i>
+            </div>
+
+            <!-- Logo
+            ============================================= -->
+            <div id="logo">
+                <a href="indeks" class="standard-logo" data-dark-logo="images/syarfi_ojk.png">
+                    <img src="images/syarfi_ojk.png" alt="Syarfi Logo">
+                </a>
+                
+                <!--<a href="indeks" class="standard-logo" data-dark-logo="_4dm1n/assets/images/syarfi_logo.png">-->
+                <!--    <img src="_4dm1n/assets/images/syarfi_logo.png" alt="Syarfi Logo">-->
+                <!--</a>-->
+                
+                <!--<a href="indeks" class="standard-logo" data-dark-logo="images/syarfi_inklusi.png">-->
+                <!--    <img src="images/syarfi_inklusi.png" alt="Syarfi Logo">-->
+                <!--</a>-->
+                
+                <a href="indeks" class="retina-logo" data-dark-logo="images/syarfi-wide.png">
+                    <img src="images/syarfi-wide.png" alt="Syarfi Logo">
+                </a>
+            </div>
+            
+            <!-- #logo end -->
+
+            <!-- Primary Navigation
+            ============================================= -->
+            <nav id="primary-menu">
+                <ul>
+                    <li>
+                        <a href="indeks">Beranda</a>
+                    </li>
+                    <li>
+                        <a href="investor">Pendanaan</a>
+                    </li>
+                    <li>
+                        <a href="pengguna">Pembiayaan</a>
+                    </li>                                        
+                    <li><a href="#">Tentang Kami</a>
+                        <ul>
+                            <li><a href="tentang">Profil</a></li>
+                            <li><a href="tim">Manajemen</a></li>
+                            <li><a href="karir">Karir</a></li>
+                            <li><a href="blogs">Blog</a></li>
+                        </ul>
+                    </li>                
+                    <li>
+                        <a href="kontak">
+                            <div>FAQ</div>
+                        </a>
+                    </li> 
+                    <li>
+                        <a href="https://www.syarfi.id/p2p/dashboard/auth/login">
+                            <div>Masuk</div>
+                        </a>
+                    </li> 
+                    <!-- <li>
+                        <a href="admin/">
+                            <div>Login</div>
+                        </a>								
+                    </li> -->
+                    <!--<li><a href="#">ID</a>-->
+                    <!--    <ul>-->
+                    <!--        <li><a href="#"><img style="width: 25px" src="images/others/flags/indonesian.png" alt="INDONESIAN"> ID</a></li>-->
+                    <!--        <li><a href="#"><img style="width: 25px" src="images/others/flags/usa.png" alt="USA"> EN</a></li>-->
+                    <!--        <li><a href="#"><img style="width: 25px" src="images/others/flags/saudi.png" alt="SAUDI"> AR</a></li>-->
+                    <!--    </ul>-->
+                    <!--</li>-->
+                </ul>
+            </nav>
+            <!-- #primary-menu end -->
+        </div>
+    </div>
+</header>		<!-- #header end -->
+
+		<section id="slider" class="slider-parallax" style="background: url('images/slider/swiper/s12.jpg') no-repeat; background-size: cover"
+		    data-height-lg="600" data-height-md="500" data-height-sm="400" data-height-xs="300" data-height-xxs="250">
+			<div class="slider-parallax-inner">
+				<div class="container clearfix">
+					<div class="vertical-middle dark center">
+						<div class="heading-block nobottommargin center">
+							<h1>
+								<span class="text-rotater nocolor" data-separator="|" data-rotate="flipInX" data-speed="3500">
+									Keunggulan Syarfi (
+									<span class="t-rotate">Halal|Aman|Cepat|Mudah|Berkah</span> )
+								</span>
+							</h1>
+							<span class="hidden-xs">Your Islamic Crowdfunding</span>
+						</div>
+
+						<a href="#myModal1" data-lightbox="inline" class="button button-border button-light button-rounded button-reveal tright button-large topmargin">
+							<i class="icon-angle-right"></i>
+							<span>Kalkulator</span>
+						</a>
+						<div class="modal-on-load" data-target="#myModal1"></div>
+
+						<!-- Modal -->
+						<div class="modal1 mfp-hide subscribe-widget" id="myModal1">
+							<div class="block dark divcenter" style="background: url('images/modals/modal2.jpg') no-repeat; background-size: cover; max-width: 500px;" data-height-lg="500">
+								<div style="padding: 50px;">
+									<div class="heading-block nobottomborder bottommargin-sm" style="max-width:500px;">
+										<h3>Kalkulator Pendanaan</h3>									
+									</div>
+									<div class="widget-subscribe-form-result"></div>
+									<form class="widget-subscribe-form2" action="" role="form" method="post" style="max-width: 350px;">
+										<input type="number" id="dana1" name="dana1" class="form-control input-lg not-dark required" placeholder="Jumlah Pendanaan (Rupiah)">
+										<input type="number" id="tenor1" name="tenor1" class="form-control input-lg not-dark required" placeholder="Durasi Pendanaan (bulan)">
+										<br/>
+										<span id="result" style="font-size: 2.5rem; "></span>
+										<span id="monthly" style="font-size: 1.5rem; "></span>
+										<br/>
+										<span id="notes" style="font-size: 1.3rem;"></span>
+									</form>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+
+			<div class="content-wrap">
+
+				<div class="container clearfix">
+					<div class="heading-block center page-section">
+						<h2>Mengapa Memilih Syarfi</h2>
+					</div>
+					<div class="col_one_fourth nobottommargin">
+						<div class="feature-box fbox-center fbox-dark fbox-plain">
+							<div class="fbox-icon">
+								<!-- <i class="icon-ok-sign i-alt"></i> -->
+								<img src="images/icon_syarfi/Halal.png" alt="Halal Logo">
+							</div>
+							<h3>Halal</h3>
+							<span class="subtitle">
+							Semua transaksi menjujung tinggi prinsip-prinsip Islam dan diawasi oleh Dewan Penasihat Syariah
+							</span>
+						</div>
+					</div>
+					<div class="col_one_fourth nobottommargin">
+						<div class="feature-box fbox-center fbox-dark fbox-plain">
+							<div class="fbox-icon">
+								<!-- <i class="icon-lock i-alt"></i> -->
+								<img src="images/icon_syarfi/Aman.png" alt="Aman Logo">
+							</div>
+							<h3>Aman</h3>
+							<span class="subtitle">
+								Operasional dilakukan oleh professional yang berpengalaman di bidang keuangan dan merupakan lulusan dari universitas terbaik di Indonesia dan dunia
+							</span>
+						</div>
+					</div>
+					<div class="col_one_fourth nobottommargin">
+						<div class="feature-box fbox-center fbox-dark fbox-plain">
+							<div class="fbox-icon">
+								<!-- <i class="icon-heart i-alt"></i> -->
+								<img src="images/icon_syarfi/Mudah.png" alt="Mudah Logo">
+							</div>
+							<h3>Mudah</h3>
+							<span class="subtitle">
+								Proses administrasi yang sederhana sekaligus memudahkan
+							</span>
+						</div>
+					</div>
+					<div class="col_one_fourth col_last nobottommargin">
+						<div class="feature-box fbox-center fbox-dark fbox-plain">
+							<div class="fbox-icon">
+								<!-- <i class="icon-forward i-alt"></i> -->
+								<img src="images/icon_syarfi/Cepat.png" alt="Cepat Logo">
+							</div>
+							<h3>Cepat</h3>
+							<span class="subtitle">
+								Pemrosesan transaksi dapat dilakukan dimana pun dan kapan pun serta menggunakan sistem digital yang modern
+							</span>
+						</div>
+					</div>
+					<div class="clear"></div>
+					<div class="line"></div>
+
+				</div>
+
+				<div class="container">
+					<div class="fslider flex-thumb-grid grid-4" data-pagi="true" data-arrows="true" data-thumbs="false">
+						<div class="flexslider">
+							<div class="slider-wrap">
+													
+								<div style="height : 500px" class="slide" data-thumb="./images/products/slide/55048-1.jpg"><img src="./images/products/slide/55048-1.jpg" alt="">
+								</div>					
+													
+								<div style="height : 500px" class="slide" data-thumb="./images/products/slide/92679-2.jpg"><img src="./images/products/slide/92679-2.jpg" alt="">
+								</div>					
+													
+								<div style="height : 500px" class="slide" data-thumb="./images/products/slide/94446-apples-business-buy-95425.jpg"><img src="./images/products/slide/94446-apples-business-buy-95425.jpg" alt="">
+								</div>					
+													
+								<div style="height : 500px" class="slide" data-thumb="./images/products/slide/72791-36.jpg"><img src="./images/products/slide/72791-36.jpg" alt="">
+								</div>					
+													</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="heading-block center page-section topmargin">
+					<h3>Mengapa Melakukan Pendanaan Melalui Syarfi?</h3>
+				</div>
+				<div class="container nobottommargin clearfix">
+					<div class="col_one_third">
+						<div class="feature-box fbox-center fbox-effect">
+							<div class="" style="margin-bottom:20px;">
+								<img src="./images/icon_syarfi/Sesuai_dengan_Syariah.png" alt="Sesuai Prinsip Syariah" style="max-width:30%">
+							</div>
+							<h3>Sesuai Dengan Syariah</h3><br>
+							<p>Semua kegiatan pendanaan murni syariah tanpa mengandung unsur maisir, gharar, riba dan bathil.</p>
+						</div>
+					</div>
+
+					<div class="col_one_third">
+						<div class="feature-box fbox-center fbox-dark fbox-effect">
+							<div class="" style="margin-bottom:20px;">
+								<img src="./images/icon_syarfi/Imbal_Hasil_yang_Menarik.png" alt="Imbal Hasil Menarik" style="max-width:30%">
+							</div>
+							<h3>Imbal Hasil yang Menarik</h3><br>
+							<p>Pemilik Dana akan menerima keuntungan langsung dari pengembalian pendanaan.</p>
+						</div>
+					</div>
+
+					<div class="col_one_third col_last">
+						<div class="feature-box fbox-center fbox-light fbox-effect">
+							<!--<div class="" style="margin-bottom:20px;">-->
+							<!--	<img src="./images/icon_syarfi/Meningkatkan_Perekonomian_Ummat.png" alt="Meningkatkan Perekonomian Ummat" style="max-width:30%">-->
+							<!--</div>-->
+							
+							<div class="" style="margin-bottom:20px;">
+								<img src="./images/icon_syarfi/Meningkatkan_Perekonomian_Ummat.png" alt="Meningkatkan Perekonomian Ummat" style="max-width:30%">
+							</div>
+							
+							<h3>Meningkatkan Kesejahteraan Ummat</h3>
+							<p>Tidak hanya menawarkan keuntungan untuk kedua belah pihak yang optimal, tetapi juga berkontribusi dalam memajukan kesejahteraan Indonesia melalui prinsip Syariah</p>
+						</div>
+					</div>
+
+					<div class="clear"></div>
+				</div>
+				<div class="container clearfix">
+					<div class="heading-block center topmargin">
+						<h2>Produk</h2>
+					</div>
+				</div>
+
+				<div class="row clearfix bottommargin-lg common-height">
+
+					<div class="col-md-6 dark center col-padding" style="background-color: rgb(81, 88, 117); height: 326px;">
+						<div class="sweet-tooltip" data-style-tooltip="tooltip-sweet-strong" data-text-tooltip="Belum Tersedia">
+							<i class="i-plain i-xlarge divcenter icon-tag2 animated bounce slow delay-2s" data-toggle="modal" data-target=".modal-barang"></i>							
+							<h2>Pembiayaan Barang</h2>
+						</div>
+					</div>
+
+					<div class="col-md-6 dark center col-padding" style="background-color: rgb(87, 111, 158); height: 326px;">
+						<div class="sweet-tooltip" data-style-tooltip="tooltip-sweet-strong" data-text-tooltip="Belum Tersedia">
+							<i class="i-plain i-xlarge divcenter icon-chat-2 animated bounce slow delay-3s" data-toggle="modal" data-target=".modal-jasa"></i>							
+							<h2>Pembiayaan Jasa</h2>
+						</div>
+					</div>
+
+					<div class="col-md-6 dark center col-padding" style="background-color: rgb(102, 151, 185); height: 326px;">
+						<div class="sweet-tooltip" data-style-tooltip="tooltip-soft-blue" data-text-tooltip="Tersedia">
+							<i class="i-plain i-xlarge divcenter icon-money animated bounce slow delay-4s" data-toggle="modal" data-target=".modal-usaha"></i>							
+							<h2>Pembiayaan Usaha</h2>
+						</div>
+					</div>
+
+					<div class="col-md-6 dark center col-padding" style="background-color: rgb(136, 195, 216); height: 326px;">
+						<div class="sweet-tooltip" data-style-tooltip="tooltip-sweet-strong" data-text-tooltip="Belum Tersedia">
+							<i class="i-plain i-xlarge divcenter icon-group animated bounce slow delay-5s" data-toggle="modal" data-target=".modal-sosial"></i>							
+							<h2>Pembiayaan Sosial</h2>
+						</div>
+					</div>
+				</div>
+				
+				<div class="heading-block center page-section">
+					<h3>Langkah Melakukan Pendanaan di Syarfi</h3>
+				</div>
+				<div class="section parallax dark nomargin noborder" style="padding: 150px 100px; background-image: url('https://freshwallpapers.in/walls/green_blur_background-wide.jpg');" data-stellar-background-ratio="0.4">
+					<div class="line visible-xs"></div>
+
+					<ul class="process-steps process-5 clearfix">
+						<li>
+							<a href="#" class="i-bordered i-circled divcenter">
+								<img src="./images/icon_syarfi/Registrasi.png" alt="Imbal Hasil Menarik" style="max-width:70%;margin:20px 0px 0px 0px;padding:10px;">
+							</a>
+							<h5>Registrasi</h5>
+							<p>Daftar dan verifikasi identitas Anda</p>
+						</li>
+						<li>
+							<a href="#" class="i-bordered i-circled divcenter">
+								<img src="./images/icon_syarfi/Transfer_Dana.png" alt="Imbal Hasil Menarik" style="max-width:70%;margin:20px 0px 0px 0px;padding:10px;">
+							</a>
+							<h5>Transfer</h5>
+							<p>Transfer Pendanaan ke virtual account Anda dan mulailah melakukan Pendanaan</p>
+						</li>
+						<li>
+							<a href="#" class="i-bordered i-circled divcenter">
+								<img src="./images/icon_syarfi/Pilih_Produk_Pendanaan.png" alt="Imbal Hasil Menarik" style="max-width:70%;margin:20px 0px 0px 0px;padding:10px;">
+							</a>
+							<h5>Pilih Produk Pendanaan</h5>
+							<p>Pilih pendanaan yang tepat sesuai preferensi Anda dan tentukan jumlah dana yang ingin diberikan</p>
+						</li>
+						<li>
+							<a href="#" class="i-bordered i-circled divcenter">
+								<img src="./images/icon_syarfi/Pengembalian_Pendanaan.png" alt="Imbal Hasil Menarik" style="max-width:70%;margin:20px 0px 0px 0px;padding:10px;">
+							</a>
+							<h5>Pengembalian Pendanaan</h5>
+							<p>Dana Pemilik Dana akan dikembalikan dengan metodologi khusus sesuai dengan nilai pendanaan yang telah Anda lakukan</p>
+						</li>
+						<li>
+							<a href="#" class="i-bordered i-circled divcenter">
+								<img src="./images/icon_syarfi/Hubungkan.png" alt="Imbal Hasil Menarik" style="max-width:70%;margin:20px 0px 0px 0px;padding:10px;">
+							</a>
+							<h5>Hubungkan</h5>
+							<p>Sebarkan platform Syarfi dengan media sosial Anda untuk mendapatkan nilai lebih bergabung dengan Syarfi</p>
+						</li>
+					</ul>
+				</div>
+				
+				<div class="postcontent bottommargin topmargin clearfix divcenter">
+					<div class="heading-block center page-section">
+						<h3>Cara Kerja Kami</h3>
+					</div>	
+					<iframe src="https://www.youtube.com/embed/X6kOvOiAcFM" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>				
+				</div>
+				<!--<a href="https://syarfi.id/dashboard/auth/login" class="button button-full center tright footer-stick">-->
+				<!--	<div class="container clearfix">-->
+				<!--		Anda Tertarik? <strong>Memulai Pendanaan</strong> disini-->
+				<!--		<i class="icon-caret-right" style="top:4px;"></i>-->
+				<!--	</div>-->
+				<!--</a> ./p2p/signup.php-->
+				
+				<a href="./p2p/signup.php" class="button button-full center tright footer-stick">
+					<div class="container clearfix">
+						Anda Tertarik? <strong>Memulai Pendanaan</strong> disini
+						<i class="icon-caret-right" style="top:4px;"></i>
+					</div>
+				</a>
+
+				<!-- Modal Text -->
+				<div class="modal fade modal-barang" tabindex="-1" role="dialog" aria-hidden="true" style="display: none; margin-top: 15rem;">	
+					<div class="modal-dialog modal-lg" style="border-radius: 20px;">
+						<div class="modal-body">
+							<div class="modal-content">								
+								<div class="modal-body" style="background: #558b2f">
+									<p style="text-align:justify; font-family: Sunflower; padding-top: 100px; font-size : 18px; color: #fff">
+									Pembiayaan Barang adalah jasa layanan Syarfi yang diberikan untuk calon Pengguna Dana yang membutuhkan bantuan pendanaan untuk memiliki suatu atau beberapa barang secara akad Syariah dengan mekanisme pembayaran secara cicilan bulanan.<br><br>
+Contohnya untuk pembelian kendaraan bermotor, rumah tinggal, hewan ternak, dsb.<br><br>
+Pembiayaan Barang menggunakan Perjanjian/Akad Murabahah, yaitu jual beli barang sebesar harga pokok barang ditambah dengan margin keuntungan yang disepakati, sesuai dengan Fatwa DSN-MUI No. 111/DSN-MUI/IX/2017
+
+
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>					
+				</div>
+
+				<div class="modal fade modal-jasa" tabindex="-1" role="dialog" aria-hidden="true" style="display: none; margin-top: 15rem;">	
+					<div class="modal-dialog modal-lg" style="border-radius: 20px;">
+						<div class="modal-body">
+							<div class="modal-content">								
+								<div class="modal-body" style="background: #558b2f">
+									<p style="text-align:justify; font-family: Sunflower; padding-top: 100px; font-size : 18px; color: #fff">
+									Pembiayaan Jasa adalah jasa layanan Syarfi yang diberikan untuk calon Pengguna Dana yang membutuhkan bantuan pendanaan untuk mendapatkan suatu atau beberapa jasa secara akad Syariah dengan mekanisme pembayaran secara cicilan bulanan.<br><br>
+Contohnya untuk pembiayaan pernikahan, ibadah haji, pendidikan, kesehatan, dsb.<br><br>
+Pembiayaan Jasa menggunakan Perjanjian/Akad Ijarah, yaitu transaksi sewa menyewa atas suatu barang dan atau upah mengupah atas suatu jasa dalam waktu tertentu melalui pembayaran sewa atau imbalan jasa, sesuai dengan Fatwa DSN-MUI No. 112/DSN-MUI/IX/2017
+
+
+
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>					
+				</div>
+
+				<div class="modal fade modal-usaha" tabindex="-1" role="dialog" aria-hidden="true" style="display: none; margin-top: 15rem;">	
+					<div class="modal-dialog modal-lg" style="border-radius: 20px;">
+						<div class="modal-body">
+							<div class="modal-content">								
+								<div class="modal-body" style="background: #558b2f">
+									<p style="text-align:justify; font-family: Sunflower; padding-top: 100px; font-size : 18px; color: #fff">
+									Pembiayaan Usaha adalah jasa layanan Syarfi yang diberikan untuk calon Pengguna Dana yang membutuhkan bantuan pendanaan untuk menjalankan suatu atau beberapa bisnis secara akad Syariah dengan mekanisme pengembalian dana dan bagi hasil keuntungan secara cicilan bulanan.<br><br>
+Contohnya untuk invoice financing, PO financing, pembiayaan modal kerja UMKM, dsb.<br><br>
+Pembiayaan Usaha menggunakan Perjanjian/Akad Musyarakah yaitu penanaman dana dari pemilik dana/modal untuk mencampurkan dana/modal mereka pada suatu usaha tertentu, dengan pembagian keuntungan berdasarkan nisbah yang telah disepakati sebelumnya, sedangkan kerugian ditanggung semua pemilik dana/ modal berdasarkan bagian dana/ modal masing-masing, sesuai dengan Fatwa DSN-MUI No. 08/DSN-MUI/IV/2000
+
+
+
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>					
+				</div>		
+
+				<div class="modal fade modal-sosial" tabindex="-1" role="dialog" aria-hidden="true" style="display: none; margin-top: 15rem;">	
+					<div class="modal-dialog modal-lg" style="border-radius: 20px;">
+						<div class="modal-body">
+							<div class="modal-content">								
+								<div class="modal-body" style="background: #558b2f">
+									<p style="text-align:justify; font-family: Sunflower; padding-top: 100px; font-size : 18px; color: #fff">
+									Pembiayaan Sosial adalah jasa layanan Syarfi yang diberikan untuk calon Pengguna Dana yang membutuhkan bantuan pendanaan untuk menjalankan suatu bisnis atau melakukan Pelunasan Hutang Akibat Riba (Pergi Riba) secara akad Syariah dengan mekanisme pengembalian dana secara cicilan bulanan.<br><br>
+Contohnya untuk permodalan startup, pelunasan dan penutupan Credit Card, dsb.<br><br>
+Pembiayaan Sosial menggunakan Perjanjian/Akad Qardh, yaitu pinjam meminjam dana tanpa imbalan dengan kewajiban pihak peminjam mengembalikan pokok pinjaman secara sekaligus atau cicilan dalam jangka waktu tertentu, sesuai dengan Fatwa DSN-MUI No. 19/DSN-MUI/IV/2001
+
+
+
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>					
+				</div>
+				<!-- End Modal Text -->		
+				
+			</div><!--  end of content wrap -->
+
+		</section>
+		<!-- #content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="light">
+
+    <div class="container">
+
+        <!-- Footer Widgets
+        ============================================= -->
+        <div class="footer-widgets-wrap">
+
+            <div class="col_two_third">
+
+                <div class="col_one_third">
+
+                    <div class="widget clearfix">
+
+                        <img src="images/syarfi.png" alt="" class="footer-logo">
+
+                        <p>
+                            Your <strong style="color:#1abc9c">Islamic </strong>Crowdfunding
+                        </p>
+                    </div>
+
+                </div>
+                <div class="col_one_third col_last">
+                                        <div style="background: url('images/world-map.png') no-repeat center center; background-size: 100%;">
+                        <address>
+                            <strong>PT. Syarfi Teknologi Finansial</strong>
+<br> Sinpasa Commercial Block C No.7, Summarecon Bekasi
+<br> Jalan Bulevar Selatan No.5, Marga Mulya, Bekasi Utara,
+<br>Kota Bekasi, West Java
+<br>17143 - Indonesia                        </address>
+                        <abbr title="Customer Service / Whatsapp">
+                            <strong>Whatsapp : </strong>
+                        </abbr> <a href="https://api.whatsapp.com/send?phone=62817108088&text=Assalamualaikum" target="_blank">&nbsp;+62-817-108-088</a>
+                        <br>
+                        <abbr title="Phone Number">
+                            <strong>Phone : </strong>
+                        </abbr> &nbsp;+62-21-2957-2289                        <br>
+                        <abbr title="Fax">
+                            <strong>Fax : </strong>
+                        </abbr> &nbsp;+62-21-2957-2289                        <br>
+                        <abbr title="Email Address">
+                            <strong>Email : </strong>
+                        </abbr> &nbsp;<a href="mailto:salam@syarfi.id">salam@syarfi.id</a>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <div class="col_one_third col_last">
+
+                <!-- <div class="widget subscribe-widget clearfix">
+                    <h5>
+                        <strong>Berlangganan </strong> Newsletter kami untuk mendapatkan informasi terbaru langsung ke email Anda:</h5>
+                    <div class="widget-subscribe-form-result"></div>
+                    <form id="widget-subscribe-form" action="include/subscribe.php" role="form" method="post" class="nobottommargin">
+                        <div class="input-group divcenter">                            
+                            <input type="email" id="widget-subscribe-form-email" name="widget-subscribe-form-email" class="form-control required email"
+                                placeholder="Alamat Email Anda">
+                            <span class="input-group-btn">
+                                <button class="btn btn-success" type="submit">Berlanggan</button>
+                            </span>
+                        </div>
+                    </form>
+                </div> -->
+            </div>
+        </div>
+        <!-- .footer-widgets-wrap end -->
+    </div>
+    <br/><br/>
+    <div class="container">
+        <div class="row clearfix">
+            <div class="col-md-6 col-sm-6">
+            <strong>Perhatian:</strong>
+            <p>1. Layanan P2P Financing Syariah (atau Pembiayaan melalui teknologi informasi atau daring (online)) ini merupakan persetujuan dan kesepakatan antara Pemilik Dana dengan Pengguna Dana, sehingga segala risiko akan ditanggung oleh masing-masing pihak.</p>
+            <p>2. Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pemilik Dana. Tidak ada lembaga atau otoritas negara yang bertanggungjawab atas Risiko Pembiayaan atau gagal bayar ini atau mengkompensasi pihak manapun atas kerugian, kerusakan, biaya atau konsekuensi yang timbul dari sehubungan dengan hal tersebut.</p>
+            <p>3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemilik Dana dan/atau Pengguna Dana) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p>
+            <p>4. Pemilik Dana yang belum memiliki pengetahuan dan pengalaman terhadap layanan Pembiayaan ini, disarankan agar tidak menggunakan layanan Pembiayaan ini.</p>
+            <p>5. Pengguna Dana wajib mempertimbangkan tingkat bagi hasil / margin / ujroh serta biaya - biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.</p>            
+            </div>
+            <div class="col-md-6 col-sm-6">
+            <p>6. Setiap kecurangan yang terjadi akan tercatat secara elektronik di dunia maya dan dapat diketahui oleh masyarakat luas melalui media sosial.</p>
+            <p>7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemilik Dana atau Pengguna Dana.</p>
+            <p>8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemilik Dana maupun Pengguna Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemilik Dana dan/atau Pengguna Dana.</p>
+            <p>9. Setiap transaksi dan kegiatan pemberian modal, pembiayaan, pinjam meminjam atau pelaksanaan kesepakatan mengenai pembiayaan antara atau yang melibatkan Penyelenggara, Pemilik Dana, Mitra Lapangan dan/atau Pengguna Dana wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing- masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+            </div>
+        </div>
+    </div>
+    
+  
+    <!-- Copyrights
+    ============================================= -->
+    <div id="copyrights">
+
+        <div class="container clearfix">
+
+            <div class="col_half">
+                Copyrights &copy; 2019 All Rights Reserved by Syarfi Inc.
+                 
+
+ 
+    <!--Today : <b><font color='#ff0000'> 16 pengunjung </font></b> <br/>-->
+    <!--Online : <b><font color='#00FF00'> 2 pengunjung</font></b><br/>-->
+ 
+                 <br>
+                <div class="copyright-links">
+                    <a href="./p2p/SK.html">Terms of Use</a> /
+                    <a href="./p2p/KP.html">Privacy Policy</a>
+                </div class="copyright-links">
+            
+            <table align="center" border="0" cellpadding="2" cellspacing="0" title="Click to Verify - This site chose GeoTrust SSL for secure e-commerce and confidential communications.">
+                
+            <br/>
+            <tr>
+            <td width="135" align="center" valign="top"><script type="text/javascript" src="https://seal.geotrust.com/getgeotrustsslseal?host_name=www.syarfi.id&amp;size=S&amp;lang=en"></script><br />
+            <a href="http://www.geotrust.com/ssl/" target="_blank"  style="color:#000000; text-decoration:none; font:bold 7px verdana,sans-serif; letter-spacing:.5px; text-align:center; margin:0px; padding:0px;"></a></td>
+            </tr>
+            </table>
+            </div>
+                
+                        <div class="col_half col_last tright">
+                <div class="fright clearfix">
+                    <a href="https://www.facebook.com/Syarfi-472466949792782" class="social-icon si-small si-borderless si-facebook">
+                        <i class="icon-facebook"></i>
+                        <i class="icon-facebook"></i>
+                    </a>
+
+                    <a href="https://twitter.com/Syarfi_ID" class="social-icon si-small si-borderless si-twitter">
+                        <i class="icon-twitter"></i>
+                        <i class="icon-twitter"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/syarfi.id/" class="social-icon si-small si-borderless si-instagram">
+                        <i class="icon-instagram"></i>
+                        <i class="icon-instagram"></i>
+                    </a>
+
+                    <!-- <a href="#" class="social-icon si-small si-borderless si-linkedin">
+                        <i class="icon-linkedin"></i>
+                        <i class="icon-linkedin"></i>
+                    </a> -->
+                </div>
+
+                <div class="clear"></div>
+                <div id="google_translate_element"></div><script type="text/javascript">
+                    function googleTranslateElementInit() {
+                      new google.translate.TranslateElement({pageLanguage: 'id', includedLanguages: 'ar,en,id', layout: google.translate.TranslateElement.FloatPosition.TOP_LEFT, multilanguagePage: false}, 'google_translate_element');
+                    }
+                    </script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+                <i class="icon-envelope2"></i>&nbsp;<a href="mailto:salam@syarfi.id">salam@syarfi.id</a>
+                <span class="middot">&middot;</span>
+                <i class="icon-phone"></i> +62-21-2957-2289            </div>
+
+        </div>
+
+    </div>
+    <!-- #copyrights end -->
+
+</footer>		<!-- #footer end -->
+
+	</div>
+	<!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" class="icon-angle-up"></div>
+
+	<!--<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="b3724511-50b6-4dfa-bc44-b4bb088ed6c4";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>-->
+
+<!-- Start of Async Drift Code
+<script>
+"use strict";
+
+!function() {
+  var t = window.driftt = window.drift = window.driftt || [];
+  if (!t.init) {
+    if (t.invoked) return void (window.console && console.error && console.error("Drift snippet included twice."));
+    t.invoked = !0, t.methods = [ "identify", "config", "track", "reset", "debug", "show", "ping", "page", "hide", "off", "on" ], 
+    t.factory = function(e) {
+      return function() {
+        var n = Array.prototype.slice.call(arguments);
+        return n.unshift(e), t.push(n), t;
+      };
+    }, t.methods.forEach(function(e) {
+      t[e] = t.factory(e);
+    }), t.load = function(t) {
+      var e = 3e5, n = Math.ceil(new Date() / e) * e, o = document.createElement("script");
+      o.type = "text/javascript", o.async = !0, o.crossorigin = "anonymous", o.src = "https://js.driftt.com/include/" + n + "/" + t + ".js";
+      var i = document.getElementsByTagName("script")[0];
+      i.parentNode.insertBefore(o, i);
+    };
+  }
+}();
+drift.SNIPPET_VERSION = '0.3.1';
+drift.load('z5up7ez83sif');
+</script>
+<!-- End of Async Drift Code -->
+	<!-- External JavaScripts
+============================================= -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script> -->
+<!-- <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script> -->
+<script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+
+<!-- <script type="text/javascript" src="./js/jquery.js"></script> -->
+<script type="text/javascript" src="./js/bootstrap.min.js"></script>
+<script type="text/javascript" src="./js/plugins.js"></script>
+
+<!-- Smart Wizard -->
+<script type="text/javascript" src="./js/jquery.smartWizard.min.js"></script>
+
+<!-- Footer Scripts
+============================================= -->
+<script type="text/javascript" src="./js/functions.js"></script>
+
+<!-- From Material Design Bootstrap -->
+<!-- Bootstrap tooltips -->
+<script type="text/javascript" src="./js/popper.min.js"></script>
+<!-- MDB core JavaScript -->
+<script type="text/javascript" src="./js/mdb.min.js"></script>
+
+<script src="./js/animatedModal.min.js"></script>
+<!-- Tooltip-->
+<script type="text/javascript" src="css/tooltip/sweet-tooltip.js"></script>
+	<script>
+		$(function () {
+			$("#side-navigation").tabs({
+				show: {
+					effect: "fade",
+					duration: 400
+				}
+			});
+		});
+	</script>
+
+	<script>
+	$(function() {
+		$(.slide).pagination({
+			items: 5,
+			itemsOnPage: 1, 
+			cssStyle: 'light-theme'
+		});
+	});
+	</script>
+
+	<script>
+		Number.prototype.formatMoney = function(c, d, t){
+			var n = this, 
+			c = isNaN(c = Math.abs(c)) ? 2 : c, 
+			d = d == undefined ? "." : d, 
+			t = t == undefined ? "," : t, 
+			s = n < 0 ? "-" : "", 
+			i = String(parseInt(n = Math.abs(Number(n) || 0).toFixed(c))), 
+			j = (j = i.length) > 3 ? j % 3 : 0;
+			return s + (j ? i.substr(0, j) + t : "") + i.substr(j).replace(/(\d{3})(?=\d)/g, "$1" + t) + (c ? d + Math.abs(n - i).toFixed(c).slice(2) : "");
+		};
+
+		$('#dana1').keyup(function(){
+		var dana = $(this).val();
+		var tenor = $('#tenor1').val();
+		// var res = dana + (tenor * dana * 0.015 ) + (dana * 0.05);
+		var temp = (tenor * dana * 0.015);
+		var res = temp + (dana * 0.99);
+		$('#result').html("Pengembalian Dana*<br/>"+(res).formatMoney(2,'.',',')+"<br/>");
+		$('#monthly').html("<br/>Pengembalian Bulanan*<br/> "+(res/tenor).formatMoney(2,'.',',')+"<br/>");
+		$('#notes').html("*Angka ini bersifat simulasi. Dapat berubah sesuai perjanjian");
+		});
+		$('#tenor1').keyup(function(){
+		var tenor = $(this).val();
+		var dana = $('#dana1').val();
+		// var res = dana * tenor;
+		var temp = (tenor * dana * 0.015);
+		var res = temp + (dana * 0.99);
+		$('#result').html("Pengembalian Dana*<br/>"+(res).formatMoney(2,'.',',')+"<br/>");
+		$('#monthly').html("<br/>Pengembalian Bulanan*<br/> "+(res/tenor).formatMoney(2,'.',',')+"<br/>");
+		$('#notes').html("*Angka ini bersifat simulasi. Dapat berubah sesuai perjanjian");
+		});		
+	</script>
+
+</body>
+
+</html>

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="https://pundiku.net/images/logo/logo-small.png" />
+    <link rel="icon" href="https://pundiku.net/images/logo/logo-small.png" type="image/x-icon">
+    <meta name="csrf-token" content="XVraMdcYNWfkgwdZbY0VmwiURODwjY5q4OgDgzGy"> 
+    
+    
+    
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://pundiku.net/landingpage/css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/pace/1.0.2/themes/blue/pace-theme-minimal.css">
+    
+        <!-- <script src="/asset/js/app.min.js"></script> -->
+    <!-- core css -->
+    <!-- <link href="/asset/css/ei-icon.css" rel="stylesheet"> -->
+    <!-- <link href="/asset/css/themify-icons.css" rel="stylesheet">
+    <link href="/asset/css/font-awesome.min.css" rel="stylesheet">
+    
+    <link href="/asset/css/app.css" rel="stylesheet"> -->
+    <!-- <link rel="shortcut icon" href="https://ipaymu.com/wp-content/themes/ipaymu-themes/assets/img/favicon.ico" /> -->
+    <title>Beranda - Pundiku</title>
+
+    <style>
+       .nav-item{
+          font-size: 16px;
+       }
+       
+       .dropdown {
+          position: relative;
+          display: inline-block;
+
+        }
+        
+      .dropdown-menu {
+          display: none;
+          position: absolute;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          /*padding: 12px 0;*/
+          z-index: 999;
+          margin-top: -10px;
+          text-transform: none;
+          font-size: 14px;
+          padding: 0;
+      }
+
+      .dropdown-menu a{
+        padding: 9px 20px;
+        color: white;
+        display: block;
+        border-bottom: 0.5px solid #474747;
+        visibility: visible;
+      }
+      .dropdown:hover .dropdown-menu {
+          display: block;
+      }
+     
+     .dropdown-menu a:hover, .dropdown-menu a:active, .dropdown-menu a:focus{
+         text-decoration: none;
+         background-color: #e8e6e6;
+         display: block;
+         visibility: visible;
+      }
+
+      img.support:active, img.support:focus, img.support:hover {
+       -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+      
+      .login_menu{
+          background-color: #fcc633;
+          color: #55554d;
+          border:none;
+          border-radius: 2px;
+      }
+      .login_menu:hover{
+          -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+    </style>
+  </head>
+  <body>
+        <section class="section-header">
+      <nav class="navbar navbar-expand-lg navbar-dark fixed">
+        <div class="container">
+          <a class="navbar-brand" href="https://pundiku.net"><img src="https://pundiku.net/images/logo/logo-white.png" class="support" alt="pinjaman online" style="width:8em"></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net"><i class="fa fa-home"></i> Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/peminjam">Peminjam</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/pendana">Pendana</a>
+              </li>
+              <!-- <li class="nav-item">
+                <a class="nav-link" href="#">Proyek</a>
+              </li> -->
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/kontak">Kontak</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link login_menu" href="https://pundiku.net/login"><i class="fa fa-lock"></i> Login</a>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav> 
+      <div class="container homebox">
+        <div class="row">
+          <div class="col-md-7">
+            <div class="mt-0 pt-2">
+              
+              <h1 class="tagline" style="font-family: 'latoheavy', Arial, sans-serif;color:white;text-shadow: 3px 3px 5px rgba(1,2,1,0.58);">Gotong Royong <br>Membangun Ekonomi<br> Kerakyatan Melalui <br>Teknologi</h1>
+            </div>
+          </div>
+
+          <div class="col-md-5">
+            <nav>
+              <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                <a class="nav-item nav-link active" id="nav-home-tab" data-toggle="tab" href="#nav-home" role="tab" aria-controls="nav-home" aria-selected="true">Peminjam</a>
+                <a class="nav-item nav-link" id="nav-profile-tab" data-toggle="tab" href="#nav-profile" role="tab" aria-controls="nav-profile" aria-selected="false">Pendana</a>
+              </div>
+            </nav>
+            <div class="tab-content" id="nav-tabContent">
+              <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab">
+                  <div class="form-group">
+                    <label>Berapa yang kamu butuhkan?</label>
+                    <div class="input-group mb-2">
+                      <div class="input-group-prepend">
+                        <div class="input-group-text" >Rp.</div>
+                      </div>
+                      <input type="text" id="amountBorrow" class="form-control rupiah" placeholder="" >
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label>Jangka waktu</label>
+                    <select class="form-control" id="periodBorrow" >
+                      <option value="3" selected>3 Bulan</option>
+                      <option value="6">6 Bulan</option>
+                      <option value="12">12 Bulan</option>
+                      <option value="18">18 Bulan</option>
+                      <option value="24">24 Bulan</option>
+                    </select>
+                  </div>
+
+                  <hr style="margin-top: 2em;">
+
+                  <div class="form-group">
+                    <button type="submit" id="simulationBorrow" class="btn btn-gold btn-lg btn-block">SIMULASI</button>
+                  </div>
+              </div>
+              <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab">
+                  <div class="form-group">
+                    <label>Jumlah Pendanaan</label>
+                    <div class="input-group mb-2">
+                      <div class="input-group-prepend">
+                        <div class="input-group-text" >Rp.</div>
+                      </div>
+                      <input type="text" id="amountInvest" class="form-control rupiah" placeholder="" >
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label>Resiko</label>
+                    <select class="form-control" id="riskInvest" >
+                      <option value="A" selected>Rendah</option>
+                      <option value="B">Sedang</option>
+                      <option value="C">Tinggi</option>
+                    </select>
+                  </div>
+
+                  <hr style="margin-top: 2em;">
+
+                  <div class="form-group">
+                    <button type="submit" id="simulationInvest" class="btn btn-gold btn-lg btn-block">SIMULASI</button>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="padding-top: 40px;padding-bottom: 40px;border-bottom: 1px solid #f2f2f2;">
+      <div class="container">
+        <p style="text-align: justify;">
+          PT Pundiku Mitra Sejahtera (PUNDIKU) merupakan sebuah perusahaan Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi yang telah terdaftar di Otoritas Jasa Keuangan dengan Surat Tanda Bukti Terdaftar Nomor : S-603/NB.213/2019 tertanggal 30 Oktober 2019 oleh karena itu pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK sesuai dengan Peraturan Otoritas Jasa Keuangan (POJK) Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Bebasis Teknologi Informasi.
+        </p>
+      </div>
+    </section>
+    <section style="padding-top: 40px;padding-bottom: 40px;border-bottom: 1px solid #f2f2f2;">
+      <div class="container">
+        <h4>Perhatian</h4>
+        <p style="text-align: justify;">
+          <ol class="why-investor" style="font-size: 13px;">
+            <li style="text-align: justify;">Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+            <li style="text-align: justify;">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+            <li style="text-align: justify;">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, Batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, Batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+            <li style="text-align: justify;">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+            <li style="text-align: justify;">Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+            <li style="text-align: justify;">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+            <li style="text-align: justify;">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+            <li style="text-align: justify;">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+            <li style="text-align: justify;">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+          </ol>
+        </p>
+      </div>
+    </section>
+    <section class="pt-3 pb-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 offset-lg-3 col-sm-12 col-12">
+            <p class="text-center m-0 p-0 text-muted small">Our Partner</p><br>           
+            
+            <ul class="list-inline text-center">
+                <li class="list-inline-item">
+                    <a href="https://www.ipaymu.com/" target="_blank">
+                      <img class="support mt-2" src="https://pundiku.net/images/ipaymu-long.png" alt="investasi online, investasi digital, ipaymu partner" width="120px" style="float:none !important; margin: 0 auto; margin-bottom: 10px">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="http://www.bprkas.com/" target="_blank">
+                      <img class="support" src="https://pundiku.net/images/bprkasindo.png" alt="solusi modal usaha, online investment, modal umkm" width="140px" style="float:none !important; margin: 0 auto;">
+                    </a>
+                </li>
+            </ul>
+            
+          </div>
+        </div>
+        
+        
+        
+      </div>
+    </section> 
+    
+    
+    
+    <section class="bg-black pt-4 pb-1" style="background-color:#161616">
+      <div class="container">
+        <div class="row" style="text-align: center;">
+          <div class="col-lg-12">
+            <small class="text-center text-white d-block">Terdaftar di:</small>
+            <ul class="list-inline text-center">
+              <li class="list-inline-item text-center">
+                  <a href="https://ojk.go.id/" target="_blank">
+                    <img src="https://pundiku.net/images/ojk-text-white.png" class="support mt-1" alt="pundiku terdaftar ojk, fintect terdaftar ojk, pundiku ojk" style="max-width:120px;">
+                  </a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://afpi.or.id/" target="_blank" class="ml-5 mr-5">
+                    <img src="https://pundiku.net/images/afpi-text-white.png" class="support mt-3" alt="pundiku terdaftar afpi, pundiku afpi, afpi" style="max-width:180px;">
+                  </a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pse.kominfo.go.id/sistem/1498" target="_blank">
+                    <img src="https://pundiku.net/images/kominfo.png" class="support mt-1" alt="bank online, online money lending, solusi modal usaha" style="max-width:50px;">
+                  </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-12">
+            
+            <ul class="list-inline text-center mt-5 p-0 small text-white">
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net" class="text-white">Home</a> 
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/faq" class="text-white">FAQ</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/knowledge" class="text-white">Knowledge Base</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/documents/syarat-ketentuan-pundiku.pdf" class="text-white" target="_blank">Syarat & Ketentuan</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/disclaimer" class="text-white">Disclaimer</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/kontak" class="text-white">Hubungi Kami</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+          
+    </section>
+    <footer class="p-3 text-center">
+        <p class="small p-0 m-0">Copyright ©2019 Pundiku - PT. PUNDIKU MITRA SEJAHTERA. All Rights Reserved</p>
+    </footer>
+    
+    <div class="modal fade" id="simulationModal" tabindex="-1" role="dialog">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Simulasi</h5><button type="button" class="close" id="simulationClose"><span aria-hidden="true">&times;</span></button></div>
+          <div id="modalContent"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="cautionModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true" style="z-index: 999999;" data-backdrop="static" data-keyboard="false">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" style="text-align: center; font-weight: bold; font-size:20px"><i class="fa fa-warning" style="color: orange;"></i> Informasi</h4>
+            
+          </div>
+          <div class="modal-body form">
+            <h4 class="text-center" style="margin-bottom: 20px; margin-top: 10px; font-size: 17px">
+                Mohon maaf sementara sistem di non aktifkan, untuk mengikuti proses pendaftaran di OJK. Terima kasih
+            </h4>
+          </div>
+          <div class="modal-footer" id="footer" style="">
+            <!-- <button type="button" id="btnSave" data-dismiss="modal" class="btn btn-gold"><i class="fa fa-times"></i> Close</button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pace/1.0.2/pace.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-maskmoney/3.0.2/jquery.maskMoney.min.js"></script>
+    <script>
+      $(document).ready( function () {
+                    $('#simulationInvest').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "https://pundiku.net/simulation/invest",
+            data: { amount: $("#amountInvest").val(), risk: $("#riskInvest").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationInvest').html('Mohon menunggu...');        
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationInvest').html('SIMULASI'); 
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationBorrow').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "https://pundiku.net/simulation/borrow",
+            data: { amount: $("#amountBorrow").val(), period: $("#periodBorrow").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationBorrow').html('Mohon menunggu...');       
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationBorrow').html('SIMULASI');
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationClose').on('click', function() {
+              $("#simulationModal").modal('hide');
+          });
+
+          $('.rupiah').maskMoney({thousands:'.',precision:0});
+
+          $('#formLogin').submit(function(){return false;});
+          $('.form-control').prop('disabled', false);
+          $('.form-control').prop('readonly', false);
+
+          $(".input_login").change(function(){
+            $(this).parent().removeClass('has-error');
+            $(this).next().empty();
+          });
+
+          $('.modal').on('hidden.bs.modal', function () {
+            $('body').css('padding-right','0');
+            $('#formLogin')[0].reset();
+            $('.form-control').prop('disabled', false);
+            $('.form-control').prop('readonly', false);
+          })
+      });
+    </script>
+      </body>
+</html>

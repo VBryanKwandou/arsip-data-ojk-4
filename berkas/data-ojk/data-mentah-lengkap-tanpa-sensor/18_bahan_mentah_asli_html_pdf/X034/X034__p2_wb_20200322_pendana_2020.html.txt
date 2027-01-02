@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="http://pundiku.net/images/logo/logo-small.png" />
+    <link rel="icon" href="http://pundiku.net/images/logo/logo-small.png" type="image/x-icon">
+    <meta name="csrf-token" content="stXI3LfM20cJslwt3I0C2sPPCg9qGq1OatQREeuP"> 
+    
+    
+    
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="http://pundiku.net/landingpage/css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/pace/1.0.2/themes/blue/pace-theme-minimal.css">
+    
+        <!-- <script src="/asset/js/app.min.js"></script> -->
+    <!-- core css -->
+    <!-- <link href="/asset/css/ei-icon.css" rel="stylesheet"> -->
+    <!-- <link href="/asset/css/themify-icons.css" rel="stylesheet">
+    <link href="/asset/css/font-awesome.min.css" rel="stylesheet">
+    
+    <link href="/asset/css/app.css" rel="stylesheet"> -->
+    <!-- <link rel="shortcut icon" href="https://ipaymu.com/wp-content/themes/ipaymu-themes/assets/img/favicon.ico" /> -->
+    <title>Pendana - Pundiku</title>
+
+    <style>
+       .nav-item{
+          font-size: 16px;
+       }
+       
+       .dropdown {
+          position: relative;
+          display: inline-block;
+
+        }
+        
+      .dropdown-menu {
+          display: none;
+          position: absolute;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          /*padding: 12px 0;*/
+          z-index: 999;
+          margin-top: -10px;
+          text-transform: none;
+          font-size: 14px;
+          padding: 0;
+      }
+
+      .dropdown-menu a{
+        padding: 9px 20px;
+        color: white;
+        display: block;
+        border-bottom: 0.5px solid #474747;
+        visibility: visible;
+      }
+      .dropdown:hover .dropdown-menu {
+          display: block;
+      }
+     
+     .dropdown-menu a:hover, .dropdown-menu a:active, .dropdown-menu a:focus{
+         text-decoration: none;
+         background-color: #e8e6e6;
+         display: block;
+         visibility: visible;
+      }
+
+      img.support:active, img.support:focus, img.support:hover {
+       -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+      
+      .login_menu{
+          background-color: #fcc633;
+          color: #55554d;
+          border:none;
+          border-radius: 2px;
+      }
+      .login_menu:hover{
+          -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+    </style>
+  </head>
+  <body>
+        <section class="section-nav">
+      <nav class="navbar navbar-expand-lg navbar-dark fixed">
+        <div class="container">
+          <a class="navbar-brand" href="http://pundiku.net"><img src="http://pundiku.net/images/logo/logo-white.png" class="support" alt="pinjaman online" style="width:8em"></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="http://pundiku.net"><i class="fa fa-home"></i> Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="http://pundiku.net/peminjam">Peminjam</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="http://pundiku.net/pendana">Pendana</a>
+              </li>
+              <!-- <li class="nav-item">
+                <a class="nav-link" href="#">Proyek</a>
+              </li> -->
+              <li class="nav-item">
+                <a class="nav-link" href="http://pundiku.net/kontak">Kontak</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="http://pundiku.net/about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link login_menu" href="http://pundiku.net/login"><i class="fa fa-lock"></i> Login</a>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="container text-center" style="color: #fff;padding-top: 50px; padding-bottom: 50px;">
+        <h1 class="pb10" style="font-weight: 700;">Pundiku Sejahtera</h1>
+        <h5 style="line-height: 30px;">Pundiku sejahtera adalah produk pendanaan secara langsung berupa pembiayaan modal kerja kepada pengusaha UMKM/IKM dengan imbal hasil pendanaan tinggi</h5>
+      </div>
+    </section>
+
+    <section class="section-why-investor section-border p-5">
+
+      <div class="container">
+        <div class="row">
+
+          <div class="col-md-7">
+            <h3>Mengapa Pundiku ?</h3><br>
+
+            <ol class="why-investor">
+              <li>Pundiku merupakan media alternatif untuk mendanai secara langsung kepada bidang usaha di sektor. Adapun imbal hasil pendanaan tinggi</li>
+              <li>Pendanaan di Pundiku tidak harus dimulai dengan dana besar, namun dimulai dari Rp. 100.000,-</li>
+              <li>Pundiku merupakan perusahaan yang memiliki wilayah kerja di Bali. Dimana Bali memiliki potensi besar dalam pengembangan usaha sektor UMKM. Sehingga pendanaan yang anda tanamkan memberikan imbal hasil baik serta resiko yang terukur.</li>
+              <li>Pundiku diisi oleh sumber daya manusia yang berpengalaman di sektor jasa keuangan, yang dapat menganalisa dan menyajikan informasi transparan, untuk membantu Pendana dalam menentukan pilihan peminjam yang akan menerima dana pendanaan.</li>
+            </ol>
+          </div>
+
+          <div class="col-md-5">
+            <div class="card">
+              <div class="card-header">
+                Simulasi Pendanaan
+              </div>
+              <div class="card-body">
+                <div class="form-group">
+                    <label>Jumlah pendanaan</label>
+                    <div class="input-group mb-2">
+                      <div class="input-group-prepend">
+                        <div class="input-group-text" >Rp.</div>
+                      </div>
+                      <input type="text" id="amountInvest" class="form-control rupiah" placeholder="" >
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label>Resiko</label>
+                    <select class="form-control" id="riskInvest" >
+                      <option value="A" selected>Rendah</option>
+                      <option value="B">Sedang</option>
+                      <option value="C">Tinggi</option>
+                    </select>
+                  </div>
+
+                  <hr style="margin-top: 2em;">
+
+                  <div class="form-group">
+                    <button type="submit" id="simulationInvest" class="btn btn-gold btn-lg btn-block">SIMULASI</button>
+                  </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-bg-grey section-border text-center" style="padding: 50px 0;">
+      <div class="container">
+        <h3>Fitur Pundiku</h3><br><br>
+
+        <div class="row">
+          <div class="col-md-4">
+            <img src="http://pundiku.net/landingpage/images/shield.png" class="mb25">
+            <h5>Pendanaan Aman</h5>
+            <p class="text-center">Sistem algoritma skor kredit serta standar analisa kredit perbankan, Sehingga calon peminjam terseleksi dengan baik untuk keamanan Pendana.</p>
+          </div>
+          <div class="col-md-4">
+            <img src="http://pundiku.net/landingpage/images/share.png" class="mb25">
+            <h5>Diversifikasi Pendanaan</h5>
+            <p class="text-center">Pundiku memberikan ruang bagi pendana untuk melakukan diversifikasi pendanaan kepada pensesuai dengan tingkat resiko serta imbal hasil yang diinginkan</p>
+          </div>
+          <div class="col-md-4">
+            <img src="http://pundiku.net/landingpage/images/check.png" class="mb25">
+            <h5>Mitra Terpercaya</h5>
+            <p class="text-center">Pundiku merupakan kolaborasi dari pihak-pihak yang kompeten di bidangnya sehingga dapat menjadi mitra yang handal dalam mendanai</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-border text-center" style="padding: 50px 0;">
+      <div class="container">
+        <h3>Perhitungan Laba/Resiko</h3><br><br>
+
+        <div class="row">
+          <div class="col-md-3">
+            <div class="row">
+              <div class="col-md-12 section-border pt25 pb25 grade-blue">
+                <h1>A</h1>
+                <small>Grade</small>
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Resiko Rendah
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Imbal Hasil <strong>9,72%</strong> s.d <strong>10,80%</strong> p.a
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Suku Bunga Efektif
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="row">
+              <div class="col-md-12 section-border pt25 pb25 grade-green">
+                <h1>B</h1>
+                <small>Grade</small>
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Resiko Medium
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Imbal Hasil <strong>11,88%</strong> s.d <strong>12,96%</strong> p.a
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Suku Bunga Efektif
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="row">
+              <div class="col-md-12 section-border pt25 pb25 grade-gold">
+                <h1>C</h1>
+                <small>Grade</small>
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Resiko Tinggi
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Imbal Hasil <strong>15,12%</strong> s.d <strong>16,20%</strong> p.a
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Suku Bunga Efektif
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="row">
+              <div class="col-md-12 section-border pt25 pb25 grade-yellow">
+                <h1>D</h1>
+                <small>Grade</small>
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Resiko Tinggi
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Imbal Hasil <strong>19,20%</strong> s.d <strong>24,00%</strong> p.a
+              </div>
+              <div class="col-md-12 section-border pt15 pb15">
+                Suku Bunga Efektif
+              </div>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    
+    
+    
+    <section class="bg-black pt-4 pb-1" style="background-color:#161616">
+      <div class="container">
+        <div class="row" style="text-align: center;">
+          <div class="col-lg-12">
+            <small class="text-center text-white d-block">Terdaftar di:</small>
+            <ul class="list-inline text-center">
+              <li class="list-inline-item text-center">
+                  <a href="https://ojk.go.id/" target="_blank">
+                    <img src="http://pundiku.net/images/ojk-text-white.png" class="support mt-1" alt="pundiku terdaftar ojk, fintect terdaftar ojk, pundiku ojk" style="max-width:120px;">
+                  </a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://afpi.or.id/" target="_blank" class="ml-5 mr-5">
+                    <img src="http://pundiku.net/images/afpi-text-white.png" class="support mt-3" alt="pundiku terdaftar afpi, pundiku afpi, afpi" style="max-width:180px;">
+                  </a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pse.kominfo.go.id/sistem/1498" target="_blank">
+                    <img src="http://pundiku.net/images/kominfo.png" class="support mt-1" alt="bank online, online money lending, solusi modal usaha" style="max-width:50px;">
+                  </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-12">
+            
+            <ul class="list-inline text-center mt-5 p-0 small text-white">
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net" class="text-white">Home</a> 
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net/faq" class="text-white">FAQ</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net/knowledge" class="text-white">Knowledge Base</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net/documents/syarat-ketentuan-pundiku.pdf" class="text-white" target="_blank">Syarat & Ketentuan</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net/disclaimer" class="text-white">Disclaimer</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="http://pundiku.net/kontak" class="text-white">Hubungi Kami</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+          
+    </section>
+    <footer class="p-3 text-center">
+        <p class="small p-0 m-0">Copyright ©2020 Pundiku - PT. PUNDIKU MITRA SEJAHTERA. All Rights Reserved</p>
+    </footer>
+    
+    <div class="modal fade" id="simulationModal" tabindex="-1" role="dialog">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Simulasi</h5><button type="button" class="close" id="simulationClose"><span aria-hidden="true">&times;</span></button></div>
+          <div id="modalContent"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="cautionModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true" style="z-index: 999999;" data-backdrop="static" data-keyboard="false">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" style="text-align: center; font-weight: bold; font-size:20px"><i class="fa fa-warning" style="color: orange;"></i> Informasi</h4>
+            
+          </div>
+          <div class="modal-body form">
+            <h4 class="text-center" style="margin-bottom: 20px; margin-top: 10px; font-size: 17px">
+                Mohon maaf sementara sistem di non aktifkan, untuk mengikuti proses pendaftaran di OJK. Terima kasih
+            </h4>
+          </div>
+          <div class="modal-footer" id="footer" style="">
+            <!-- <button type="button" id="btnSave" data-dismiss="modal" class="btn btn-gold"><i class="fa fa-times"></i> Close</button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pace/1.0.2/pace.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-maskmoney/3.0.2/jquery.maskMoney.min.js"></script>
+    <script>
+      $(document).ready( function () {
+                    $('#simulationInvest').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "http://pundiku.net/simulation/invest",
+            data: { amount: $("#amountInvest").val(), risk: $("#riskInvest").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationInvest').html('Mohon menunggu...');        
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationInvest').html('SIMULASI'); 
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationBorrow').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "http://pundiku.net/simulation/borrow",
+            data: { amount: $("#amountBorrow").val(), period: $("#periodBorrow").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationBorrow').html('Mohon menunggu...');       
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationBorrow').html('SIMULASI');
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationClose').on('click', function() {
+              $("#simulationModal").modal('hide');
+          });
+
+          $('.rupiah').maskMoney({thousands:'.',precision:0});
+
+          $('#formLogin').submit(function(){return false;});
+          $('.form-control').prop('disabled', false);
+          $('.form-control').prop('readonly', false);
+
+          $(".input_login").change(function(){
+            $(this).parent().removeClass('has-error');
+            $(this).next().empty();
+          });
+
+          $('.modal').on('hidden.bs.modal', function () {
+            $('body').css('padding-right','0');
+            $('#formLogin')[0].reset();
+            $('.form-control').prop('disabled', false);
+            $('.form-control').prop('readonly', false);
+          })
+      });
+    </script>
+      </body>
+</html>

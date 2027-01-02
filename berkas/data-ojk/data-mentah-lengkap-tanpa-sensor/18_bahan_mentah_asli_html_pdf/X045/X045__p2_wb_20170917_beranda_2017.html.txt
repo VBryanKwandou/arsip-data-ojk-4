@@ -1,0 +1,805 @@
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+
+<head>
+	<title>Vestia: Join the global P2P microlending movement</title>
+	<meta name="description" content="Peer-to-peer lending across the international wealth divide.">
+
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=0"> 
+
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="format-detection" content="telephone=no">
+
+
+	<link href="assets/css/bootstrap.css" rel="stylesheet">
+	<link href="assets/css/animate.css" rel="stylesheet">
+	<link href="assets/css/font-awesome.css" rel="stylesheet">
+	<link href="assets/css/font-icomoon.css" rel="stylesheet">
+	<link href="assets/css/fonts.css" rel="stylesheet">
+	<link href="assets/css/main.css" rel="stylesheet">
+	<link href="assets/css/simplePagination.css" rel="stylesheet">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+</head>
+
+  <body>
+
+<div id="loader-wrapper">
+  <div id="loader"></div>
+</div> 
+<div class="overlaid hidden-md-up">
+</div>
+
+<!--- START NAV --->
+<!--
+<div id="loader-wrapper">
+  <div id="loader"></div>
+</div> --> 
+<script type="text/javascript">
+var siteurl = "http://web.vestia.co.id/";
+var rqstUri = "";
+var language = "id" ;
+var langfrmIP = "";
+var level = "0";
+var lender_level = "4";
+var load=0;
+var id = 0;
+var idr = "IDR";
+if(language=="id"){
+	var month = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+	var days = ["Minggu", "Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
+} else {
+	var month = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+	var days = ["Sunday", "Monday", "Tuesday","Wednesday","Thursday","Friday","Saturday"];
+}
+var within = "Berakhir dalam _day_ hari";
+var lang = "id";
+var uri_lang = "";
+var investor = "Investor";
+var collected = "Terkumpul";
+var needed = "Masih Diperlukan";
+var uri = "";
+var show_more = "Lihat Lebih Banyak";
+var week = "Minggu";
+var weekly = "Mingguan";
+var month2 = "Bulan";
+var monthly = "Bulanan";
+var payment_number = "Pembayaran ke";
+var late_day = "Dibayar pada _date_ <br />Telat _day_ Hari";
+var wcicilan = "Cicilan";
+var ontime = "Tepat Waktu";
+var balance = 0;
+</script>
+<div class="overlaid hidden-md-up">
+</div>
+
+<div class="disconnected-network hidden">
+  <div class="container">
+    <span class="float-left">Tidak ada koneksi internet. Silahkan periksa koneksi internet Anda dan coba lagi</span>
+    <span class="float-right"><img src="assets/img/icons/ic_close_white@2x.png" width="25" id="close-connection"/></span>
+  </div>
+</div> <!-- dimunculkan kalau koneksi internet mati -->
+
+
+
+
+<nav class="navbar navbar-toggleable-sm navbar-fixed-top">
+  <div class="container">
+    <button class="navbar-toggler navbar-toggler-left" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" id="left-profile-btn" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+    </button>
+
+    <!--CLOSE BUTTON 1-->
+    <img src="assets/img/icons/ic_close.png" id="close-nav-one"/>
+
+    <a href="?" class="navbar-brand">
+      <img src="assets/img/brand/logo_vestia-dark.png" class="img-fluid" alt="Logo">
+    </a>
+        <div id="profileNotLoggedIn" class="hidden-md-up">
+      <a href="?p=140">
+      <img src="assets/img/icons/ic_profile_blank.png" id="profileNotLoggedIn"/>
+      </a>
+    </div><!-- munculkan ini apabila user belum logged in (remove class hidden)-->
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="nav navbar-nav mr-auto">
+        <li class="nav-item" id="browse">
+          <a class="nav-link" href="?p=139">Browse <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item" id="about-link">
+          <a class="nav-link" href="?p=62">Tentang Kami</a>
+        </li>
+        <li class="nav-item" id="news">
+          <a class="nav-link" href="?p=65">Berita</a>
+        </li>
+        <li class="nav-item" id="faq">
+          <a class="nav-link" href="?p=4">FAQ</a>
+        </li>
+      </ul>
+	
+ 
+	  
+
+      <ul class="form-inline nav navbar-nav">
+        <input class="form-control nav-search hidden-md-down" type="text" placeholder="Search" autocomplete="off" id="search-nav">
+
+        <a class="nav-link dropdown-toggle" id="responsiveNavbarDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          <img id="switched-lang" src="assets/img/icons/ic_flag.png" width="24"/>
+          <img id="default-lang" src="assets/img/icons/ic_flag_english.png" width="24"/>
+        </a>
+
+
+        <div id="languages" class="dropdown-menu dropdown-menu-right dropdown-lang" aria-labelledby="responsiveNavbarDropdown">
+          <a class="dropdown-item" href='javascript:void(0)' onclick='setLanguage("id");' id="indo-lang"><img src="assets/img/icons/ic_flag.png" width="20"/> Bahasa Indonesia</a>
+          <a class="dropdown-item" href='javascript:void(0)' onclick='setLanguage("en");' id="english-lang"><img src="assets/img/icons/ic_flag_english.png" width="20"/> Inggris</a>
+          
+        </div>
+
+              <div id="profileNotLoggedIn" class="hidden-md-down">
+         <a href="?p=140">
+         <img src="assets/img/icons/ic_profile_blank.png" id="profileNotLoggedIn"/></a>
+        </div><!-- dimunculkan apabila blm logged in -->
+      </ul>
+    </div>
+  </div>
+</nav>  
+
+<script src="includes/script/nav.js"></script>
+<!--- END NAV --->
+
+
+
+<!------ START CONTENT --------->
+
+
+
+ <!-------- START SLIDE ------->
+
+	  <section class="cover cover-home">
+        <div id="carousel-home" class="carousel slide" data-ride="carousel">
+
+            <ol class="carousel-indicators" id="ol-car">
+            </ol>
+  
+          <div class="carousel-inner" role="listbox" id="home-car">
+            
+          </div>
+          <a class="carousel-control-prev" href="#carousel-home" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="carousel-control-next" href="#carousel-home" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+    </section>	
+	<!--- END SLIDE --->
+		
+		
+		
+		<!--- START CONTENT ----->
+	  
+	  
+	  <section class="section-main section-home-video">
+      <div class="container">
+        <div class="home-video-text animated fadeInUp delayp3">
+          <h2>Selamat Datang di Vestia</h2>
+          <p>Sebuah platform yang membuat Anda mendapat dua profit sekaligus, yakni membantu sesama dan juga memperoleh profit investasi tanpa modal besar.<br />Saling membantu sesama akan menjadikan hidup Anda menjadi lebih bermakna. Vestia siap senantiasa melayani kebutuhan Anda.             
+          </p>
+        </div>
+        
+        <div class="row">
+          <div class="col-md-9 col-lg-10 col-xl-8">
+            <div class="embed-responsive embed-responsive-16by9">
+              <iframe class="embed-responsive-item" src="images/vestia.mp4" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div><!-- end of row -->
+      </div><!-- end of container -->
+    </section>
+
+    <section class="section-main section-home-stats">
+      <div class="container">
+        <div class="row">
+          <div class="col-6 col-md-3 vp-fadeinup">
+            <h2>99%</h2>
+            <p>Pinjaman dikembalikan</p>
+          </div>
+          <div class="col-6 col-md-3 vp-fadeinup delayp1">
+            <h2>500</h2>
+            <p>Tersebar hingga 500 kota dan kabupaten</p>
+          </div>
+          <div class="col-6 col-md-3 vp-fadeinup delayp2">
+            <h2>2 juta</h2>
+            <p>Tersebar hingga 2 juta kota dan kabupaten</p>
+          </div>
+          <div class="col-6 col-md-3 vp-fadeinup delayp3">
+            <h2>100 miliar</h2>
+            <p>Dana investasi berputar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-main section-home-how-to">
+      <div class="container">
+        <div class="heading">
+          <h2 class="heading-title vp-fadeinup">Cara Berinvestasi</h2>
+        </div>
+        <div class="content">
+          <div class="how-to-list">
+            <div class="row">
+              <div class="col-md-3 vp-fadein">
+                <div class="how-to-item">
+                  <img src="assets/img/home/how-to_registrasi.png" class="img-fluid" alt="How To">
+                  <h3>REGISTRASI / LOGIN</h3>
+                  <p>Daftarkan diri Anda sebagai pengguna Vestia. Untuk mendapatkan berbagai macam manfaat dan profit yang ditawarkan.</p>
+                </div>
+              </div>
+              <div class="col-md-3 vp-fadein delayp1">
+                <div class="how-to-item">
+                  <img src="assets/img/home/how-to_search.png" class="img-fluid" alt="How To">
+                  <h3>CARI CALON PEMINJAM</h3>
+                  <p>Cari calon peminjam dari berbagai kategori pada sektor usaha mikro yang tersebar di seluruh wilayah Indonesia.</p>
+                </div>
+              </div>
+              <div class="col-md-3 vp-fadein delayp2">
+                <div class="how-to-item">
+                  <img src="assets/img/home/how-to_invest.png" class="img-fluid" alt="How To">
+                  <h3>INVESTASI & DONASI</h3>
+                  <p>Anda dapat menempatkan investasi sekaligus melakukan donasi untuk membantu para peminjam dana dari kalangan usaha mikro untuk kelangsungan usaha maupun kesejahteraan kehidupan keluarga mereka.</p>
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="how-to-item vp-fadein delayp3">
+                  <img src="assets/img/home/how-to_profit.png" class="img-fluid" alt="How To">
+                  <h3>MENERIMA PROFIT</h3>
+                  <p>Profit Anda berasal dari modal investasi dengan sistem bagi hasil sesuai kategori usaha pada sektor mikro yang Anda pilih.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-main section-home-category">
+      <div class="container container-sm">
+        <div class="heading">
+          <h2 class="heading-title vp-fadeinup">Kategori</h2>
+        </div>
+        <div class="content">
+          <p class="content-p vp-fadeinup delayp1">Berbagai pilihan bidang investasi pada sektor mikro yang tersedia di platform Vestia. Para peminjam dana pada tiap bidang usaha tersebut tersebar di seluruh wilayah Indonesia.</p>
+          <div class="category-list">
+            <div class="row vp-fadeinup delayp2" id="category-list">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-main section-home-company">
+      <div class="container container-sm">
+        <div class="row">
+          <div class="col-3 col-md-2 vp-fadeinup">
+            <img src="assets/img/home/company_icon.png" class="img-fluid" alt="Company Icon">
+          </div>
+          <div class="col-9 col-md-10 vp-fadeinup delayp1">
+            <h2>Perusahaan & tertarik berinvestasi?</h2>
+            <a href="?p=123" class="btn btn-primary">Gabung Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-main section-home-app">
+      <div class="container container-md">
+        <div class="row row-20">
+          <div class="col-md-8 push-md-4">
+            <div class="heading">
+              <h2 class="heading-title vp-fadeinup">Perorangan & tertarik berinvestasi?<br/>Download aplikasi vestia</h2>
+            </div>
+            <div class="content vp-fadeinup delayp1">
+              <p>Unduh aplikasi Vestia untuk kemudahan investasi cukup dari telepon genggam Anda.</p>
+              <div class="download-app">
+                <div class="row">
+                  <div class="col-6 col-md-4">
+                    <a href="">
+                      <img src="assets/img/common/button_playstore.png" class="img-fluid vp-fadeinup" alt="Download App Store">
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <a href="">
+                      <img src="assets/img/common/button_appstore.png" class="img-fluid" alt="Download Play Store">
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 pull-md-8">
+            <img src="assets/img/home/app_phone.jpg" class="img-phone img-fluid" alt="Phone">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+     <section class="section-main section-home-testimony">
+      <div class="container container-sm">
+        <div class="heading">
+          <h2 class="heading-title vp-fadeinup">Testimoni</h2>
+        </div>
+
+        <div id="carousel-testimonials" class="carousel slide vp-fadeinup delayp1" data-ride="carousel">
+          <div class="carousel-inner" role="listbox" id="carousel-testimonies">
+           
+            
+           
+          </div><!-- end of carousel inner -->
+          <a class="carousel-control-prev" href="#carousel-testimonials" role="button" data-slide="prev">
+            <i class="fa fa-chevron-left" aria-hidden="true"></i>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="carousel-control-next" href="#carousel-testimonials" role="button" data-slide="next">
+            <i class="fa fa-chevron-right" aria-hidden="true"></i>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="overlaid hidden-md-up">
+</div> 
+		
+
+
+<!------ END CONTENT --------->
+
+
+		 </div><!-- /wrapper_content -->
+</div>
+		 
+		 
+
+<footer>
+	<div class="footer-top">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-5">
+					<img src="assets/img/brand/logo_vestia-light.png" class="footer-brand img-fluid" alt="Logo">
+					<p>
+						Platform investasi terkini yang mempertemukan investor dan para peminjam dana pada sektor mikro di seluruh wilayah Indonesia dengan proses yang mudah, cepat, aman dan terpercaya karena berada dalam pengawasan OJK.					</p>
+					<div class="footer-social">
+						<a href=""><i class="fa fa-facebook-square"></i></a>
+						<a href=""><i class="fa fa-twitter"></i></a>
+						<a href=""><i class="fa fa-instagram"></i></a>
+					</div>
+				</div>
+				
+				    				<div class="col-md-3">
+					<ul class="footer-links">
+						<li>
+							<a href="?p=65">Berita <i class="fa fa-angle-right"></i></a>
+						</li>
+						<li>
+							<a href="?p=38">Info Donasi <i class="fa fa-angle-right"></i></a>
+						</li>
+						<li>
+							<a href="?p=4">FAQ <i class="fa fa-angle-right"></i></a>
+						</li>
+						<li>
+							<a href="?p=156">Menjadi Peminjam<i class="fa fa-angle-right"></i></a>
+						</li>
+						<li>
+							<a href="?p=5">Syarat & Ketentuan <i class="fa fa-angle-right"></i></a>
+						</li>
+					</ul>
+				</div>
+
+ 
+ 
+				
+				<div class="col-md-4">
+					<h6>Hubungi Kami</h6>   
+					<p>
+						Gedung Binareka<br />
+						Jl. Tanah Abang IV No. 32<br />
+						Jakarta Pusat<br />
+						DKI Jakarta<br />
+						Indonesia
+					</p>
+					<p><strong>Telp</strong> 021-1234567 / 021-124378</p>
+					<p><strong>Email</strong> <a href="mailto:info@vestia.co.id" class="footer-email">info@vestia.co.id</a></p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container clearfix">
+			<div class="row">
+				<div class="col-lg-6">
+					&copy; 2016-2017 vestia. All rights reserved. Site by <a href="http://www.antikode.com" target="_blank">Antikode</a>.
+				</div>
+				<div class="col-lg-6 text-lg-right">
+					Vestia terdaftar dan diawasi oleh Otoritas Jasa Keuangan				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<div class="modal fade" id="modalContract" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Kontrak Perjanjian</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p style="text-align: center;"><strong>PERJANJIAN PINJAMAN VESTIA</strong></p>
+<p style="text-align: center;"><strong>No. yyyymmdd/PINJ/MemberID/KodeLJK(4 digit)/Sequence(random 3 digit)</strong></p>
+<p>Para pihak yang bertanda tangan di bawah ini:</p>
+<ol>
+<li><span style="display: inline-block; width: 150px;">Nama </span>: <strong>(Nama Investor)</strong></li>
+</ol>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">No. KTP</span>: (NIK KTP)</p>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">Tempat Tanggal Lahir</span>: (Tempat Lahir), (dd) (Nama Bulan) (yyyy)</p>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">Alamat </span>: (Nama Jalan &amp; Nomor), Kecamatan (Nama Kecamatan),</p>
+<p style="padding-left: 200px;">Kota/Kabupaten (Nama Kota/Kabupaten)</p>
+<p style="padding-left: 40px; text-align: justify; padding-top: 25px; padding-bottom: 25px;">Bertindak selaku atas nama (Jika Investor Perorangan) diri sendiri / (Jika Investor Perusahaan) jabatannya sebagai (Nama Jabatan) untuk mewakili (Nama Perusahaan), berkedudukan di (Pilih Satu : Kota/Kabupaten) (Nama Kota/Kabupaten), yang didirikan dengan akta tanggal (Tanggal dengan Format : dd &ndash;(nama bulan)-yyyy) nomor (Nomor Akta), yang dibuat di hadapan (Nama Notaris), Notaris di (Pilih Satu : Kota/Kabupaten) (Nama Kota/Kabupaten), selanjutnya dalam perjanjian ini disebut <strong>PIHAK PERTAMA</strong>;</p>
+<ol start="2">
+<li><span style="display: inline-block; width: 150px;">Nama </span>: <strong>(Nama LJK)</strong></li>
+</ol>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">No. Akta </span>: (Nomor Akta Pendirian Perusahaan)</p>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">Tanggal Pendirian </span>: (dd) (Nama Bulan) (yyyy)</p>
+<p style="padding-left: 40px;"><span style="display: inline-block; width: 150px;">Alamat </span>: (Nama Jalan &amp; Nomor), Kecamatan (Nama Kecamatan),</p>
+<p style="padding-left: 200px;">Kota/Kabupaten (Nama Kota/Kabupaten)</p>
+<p style="padding-left: 40px; text-align: justify; padding-top: 25px; padding-bottom: 25px;">Bertindak selaku atas nama Peminjam yaitu (Nama Peminjam) dengan KTP No.(NIK KTP) dan tanggal lahir (Tempat Lahir)/(dd) (Nama Bulan) (yyyy), serta bertempat tinggal di (Alamat Peminjam lengkap dengan Kota/Kabupaten), selanjutnya dalam perjanjian ini disebut <strong>PIHAK KEDUA</strong>;</p>
+<p style="text-align: justify; padding-top: 25px; padding-bottom: 25px;">Pada hari ini, (Nama Hari), (Tanggal dengan Format : dd &ndash;(nama bulan)-yyyy), masing-masing pihak telah sepakat untuk mengadakan perjanjian kerjasama atas pendanaan pinjaman pada platform Peer to Peer Lending Vestia (selanjutnya disebut Perjanjian Pinjaman atau Perjanjian) dengan ketentuan-ketentuan dan syarat-syarat yang diatur dalam pasal-pasal sebagai berikut:</p>
+<p style="text-align: center;"><strong>Pasal 1<br />Ketentuan Umum</strong></p>
+<ol>
+<li>Pihak Pertama selaku pemilik investasi menyerahkan sejumlah uang tertentu kepada Pihak Kedua untuk dipergunakan sebagai dana pinjaman untuk Peminjam terpiilih sebagaimana tersebut diatas.</li>
+<li>Pihak Kedua selaku pengelola modal dari Pihak Pertama bertanggungjawab untuk mengelola penerusan modal kepada Peminjam terpilih sebagaimana tercantum dalam Pasal 1 Ayat 1.</li>
+<li>Pihak Kedua menerima modal dalam bentuk uang dari Pihak Pertama yang diserahkan pada saat Perjanjian ini disepakati, disetujui dan ditandatangani.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 2<br />Nilai Investasi</strong></p>
+<ol>
+<li>Besar uang investasi, sebagaimana disebut pada Pasal 1 Ayat 1 adalah sebesar Rp.(Jumlah dalam Angka) atau (Terbilang dari Nominal).</li>
+<li>Modal Pihak Pertama tersebut diserahkan kepada Pihak Kedua setelah Perjanjian ini ditandatangani sesuai dengan kesepakatan tenggang waktu yang ditetapkan dan melalui mekanisme pencairan dana pinjaman yang dilakukan antara Pihak Kedua dengan PT Tujuh Mandiri Sejahtera selaku Penyelenggara platform Peer to Peer Lending Vestia.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 3<br />Tujuan Investasi</strong></p>
+<ol>
+<li>Investasi yang dilakukan Pihak Pertama bertujuan untuk pemenuhan kebutuhan nilai pinjaman yang diajukan Peminjam yaitu (Nama Peminjam) yang berlokasi di (Nama Kota/Kabupaten) dan dikelola oleh Pihak Kedua.</li>
+<li>Peminjam memperoleh dana dari Pihak Pertama senilai Rp. (Nominal Investasi) yang merupakan (bagian/nilai penuh &ndash; pilih salah satu) dari kebutuhan Peminjam melalui dan disampaikan oleh Pihak Kedua.</li>
+<li>Atas pemenuhan nilai pinjaman tersebut, Peminjam akan dikenakan bunga pinjaman sebesar xx% per tahun dan penetapan jangka waktu penyelesaian pinjaman selama xx bulan sesuai ketentuan berlaku pada Pihak Kedua selaku pengelola kegiatan pinjam meminjam dimana Peminjam bernaung.</li>
+<li>Ketentuan lainnya terkait dengan biaya dan/atau komisi dan/atau denda yang dibebankan kepada Peminjam akan menjadi kewenangan dan tanggung jawab penuh dari Pihak Kedua yang mengelola Peminjam.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 4<br />Keuntungan</strong></p>
+<ol>
+<li>Keuntungan investasi adalah keuntungan bersih (<em>Nett Profit</em>), berupa keuntungan yang diperoleh dari kegiatan investasi, setelah dikurangi dengan besaran pajak dan biaya administtrasi sesuai ketentuan berlaku.</li>
+</ol>
+<ol start="2">
+<li>Keuntungan tersebut akan dibayarkan oleh Pihak Kedua kepada Pihak Pertama sesuai jadwal pembayaran yang telah ditetapkan, melalui PT. Tujuh Mandiri Sejahtera selaku Penyelenggara platform Peer to Peer Lending Vestia.</li>
+<li>Keuntungan tersebut dapat disampaikan lewat transfer rekening antar bank yang telah ditunjuk/disepakati kepada Pihak Pertama.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 5<br />Kerugian</strong></p>
+<ol>
+<li>Jika terjadi kerugian usaha yang disebabkan oleh suatu hal diluar kesalahan Pihak Kedua sebagaimana tercantum pada Pasal 1 Ayat 2 ditanggung oleh kedua belah Pihak dengan ketentuan, Pihak Pertama akan menerima pengembalian investasi berupa nilai pokok investasi tanpa nilai keuntungan pada batas waktu sebelum terjadinya suatu hal setelah dikurangi jumlah kerugian yang diderita.</li>
+<li>Jika terjadi kerugian usaha yang disebabkan kelalaian oleh Pihak Kedua, maka Pihak Pertama berhak mendapatkan pengembalian modal usaha secara utuh.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 6<br />Masa Berlaku</strong></p>
+<ol>
+<li>Masa berlaku yang tersebut pada Pasal 1 adalah mengikuti jangka watu (durasi atau tenor) pinjaman yang didanai oleh Pihak Pertama dan terhitung sejak pencairan dana pinjaman telah diterima Peminjam.</li>
+<li>Atas kesepakatan Para Pihak, Perjanjian dapat diperpanjang waktunya dan/atau ditambahkan nilai uang pokok investasi yang diatur dalam Perjanjian Baru dan/atau addendum Perjanjian.</li>
+</ol>
+<p style="text-align: center;"><strong>Pasal 7<br />Penyelesaian Perselisihan dan/atau Sengketa</strong></p>
+<ol>
+<li>Pihak Pertama dan Pihak Kedua sepakat bahwa setiap perselisihan, pertentangan dan perbedaan pendapat yang berhubungan dengan Perjanjian ini, sepanjang memungkinkan, diselesaikan secara damai antara para Pihak.</li>
+<li>Para Pihak sepakat untuk selalu melibatkan PT. Tujuh Mandiri Sejahtera selaku Penyelenggara platform Peer to Peer Lending Vestia dalam penyelesaian damai setiap perselisihan, pertentangan dan perbedaan pendapat yang berhubungan dengan Perjanjian ini.</li>
+<li>Bila setelah 60 (enam puluh) Hari Kerja penyelesaian secara damai tidak berhasil tercapai, maka setiap perselisihan, pertentangan dan perbedaan pendapat yang berhubungan dengan Perjanjian ini wajib diselesaikan oleh Para Pihak secara tuntas melalui Badan Mediasi Pembiayaan, Pegadaian, Modal Ventura Indonesia (BMPPVI) dengan menggunakan Peraturan dan Acara BMPPVI dan tunduk pada Peraturan Otoritas Jasa Keuangan Nomor 1/POJK.07/2014 Tentang Lembaga Alternatif Penyelesaian Sengketa berikut semua perubahannya (&rdquo;POJK No. 1/2014&rdquo;).</li>
+<li>Para pihak yang berselisih setuju bahwa pelaksanaan penyelesaian sengketa akan dilakukan dengan cara sebagai berikut :</li>
+<ol style="list-style-type: upper-roman;">
+<li>Proses penyelesaian sengketa dilakukan melalui proses Mediasi, Ajudikasi Dan Abritase berturut-turut hingga tercapai kesepakatan. Proses Mediasi, Ajudikasi Dan Arbitrase diselenggarakan di Jakarta, Indonesia dan dalam bahasa Indonesia;</li>
+<li>Mediator, Ajudikator dan Arbiter yang akan melaksanakan proses Mediasi, Ajudikasi dan Arbitrase berbentuk Majelis yang terdiri dari 3 (tiga) orang Mediator, Ajudikator dan Arbiter yang telah terdaftar di OJK;</li>
+<li>Penunjukan Mediator, Ajudikator dan Arbiter dilaksanakan selambat-lambatnya dalam waktu 30 (tiga puluh) Hari Kalender sejak berakhirnya Masa Tenggang / tidak tercapainya kesepakatan penyelesaian pengaduan dimana masing-masing pihak yang berselisih harus menunjuk seorang Mediator, Ajudikator dan Arbiter;</li>
+<li>Selambat-lambatnya dalam waktu 14 (empat belas) Hari Kalender sejak penunjukan kedua Mediator, Ajudikator dan Arbiter oleh masing-masing pihak yang berselisih, kedua Mediator, Ajudikator dan Arbiter tersebut wajib menunjuk dan memilih Mediator, Ajudikator dan Arbiter ketiga yang akan bertindak sebagai Ketua Majelis;</li>
+<li>Apabila tidak tercapai kesepakatan dalam menunjuk Mediator, Ajudikator dan Arbiter ketiga tersebut, maka pemilihan dan penunjukkan Arbiter tersebut akan diserahkan kepada BMPPVI sesuai dengan Peraturan dan Acara BMPPVI;</li>
+<li>Putusan Majelis bersifat final, mengikat dan mempunyai kekuatan hukum tetap bagi pihak yang berselisih dan wajib dilaksanakan oleh Para Pihak. Para Pihak yang berselisih setuju dan berjanji untuk tidak menggugat atau membatalkan putusan Majelis tersebut di pengadilan manapun juga;</li>
+<li>Untuk melaksanakan putusan Majelis BMPPVI, Para Pihak yang berselisih sepakat untuk memilih domisili (tempat kedudukan hukum) yang tetap dan tidak berubah di Kantor Kepaniteraan Pengadilan Negeri Jakarta Pusat di DKI Jakarta;</li>
+<li>Semua biaya yang timbul sehubungan dengan proses Mediasi, Ajudikasi dan Arbitrase akan ditanggung oleh masing-masing Pihak yang berselisih, kecuali Majelis berpendapat lain;</li>
+<li>Semua hak dan kewajiban Para Pihak yang berselisih berdasarkan Perjanjian akan terus berlaku selama berlangsungnya proses Mediasi, Ajudikasi dan Arbitrase tersebut;</li>
+<li>Tak satu Pihak pun ataupun dari Mediator, Ajudikator dan Arbiter diperbolehkan mengungkapkan adanya, isinya, atau hasil mediasi, ajudikasi dan arbitrase berdasarkan Perjanjian tanpa izin tertulis terlebih dahulu dari Pihak lainnya.</li>
+</ol>
+</ol>
+<p></p>
+<p style="text-align: center;"><strong>Pasal 8<br />Pengakhiran Perjanjian</strong></p>
+<ol>
+<li>Selama masa Perjanjian, Para Pihak tidak dapat merubah atau membatalkan atau memutus Perjanjian ini secara sepihak, kecuali ada kesepakatan bersama yang diatur dalam addendum Perjanjian.</li>
+<li>Tujuh Mandiri Sejahtera selaku Penyelenggara platform Peer to Peer Lending Vestia berhak secara sepihak membatalkan atau memutus Perjanjian ini jika ditemukan kelalaian dari Pihak Pertama dan/atau Pihak Kedua karena satu dan lain hal yang dapat merugikan Para Pihak dan/atau PT. Tujuh Mandiri sejahtera dan seluruh rekanan kerja terkait lainnya ataupun disebabkan oleh ketetapan Pengadilan dan atau hukum dan perundangan lainnya yang berlaku.</li>
+</ol>
+<p></p>
+<p style="text-align: center;"><strong>Pasal 9<br />Ahli Waris</strong></p>
+<ol>
+<li>Apabila Pihak Pertama sebagai pemilik dana investasi dalam masa Perjanjian ini mengalami halangan tetap atau meninggal dunia sehingga tidak bisa melanjutkan pengelolaan dana investasi ini, maka segala urusan yang mengikat dalam Perjanjian ini akan dilanjutkan oleh ahli waris atau kuasa yang ditunjuk (secara tertulis) berdasarkan kesepakatan ahli waris Pihak Pertama.</li>
+<li>Dalam hal Pihak Peminjam yang dikelola Pihak Kedua mengalami halangan tetap atau meninggal dunia sehingga tidak bisa melanjutkan penyelesaian kewajiban pembayaran pinjaman, maka Pihak Kedua berkewajiban untuk menetapkan langkah penyelesaian semaksimal mungkin melalui ahli waris Peminjam dan/atau langkah lain yang bersesuaian mengikuti ketentuan berlaku pada Pihak Kedua guna pemenuhan kewajiban penyelesaian pokok dan keuntungan yang menjadi hak dari Pihak Pertama.</li>
+</ol>
+<p></p>
+<p style="text-align: center;"><strong>Pasal 10<br />Lain-Lain</strong></p>
+<p>Bahwa hal-hal yang tidak dan/atau belum cukup diatur dalam Perjanjian ini akan diputuskan bersama oleh Para Pihak secara Musyawarah serta dengan berpedoman pada ketentuan-ketentuan dan jiwa dari Perjanjian ini, dan dituangkan secara tertulis dalam Addendum Perjanjian yang merupakan bagian yang tidak terpisahkan dari Perjanjian ini atau menjadi satu kesatuan dengan Perjanjian ini.</p>
+<p style="text-align: center;"><strong>Pasal 11<br />Status Hukum</strong></p>
+<p>Bahwa segala sesuatu yang berkaitan dengan Perjanjian ini dengan segala akibatnya, maka Para Pihak sepakat memilih tempat kediaman hukum (domisili) yang umum dan tetap di Kantor Kepaniteraan Pengadilan Negeri di Indonesia.</p>
+<p style="text-align: center;"><strong>Pasal 12<br />Persetujuan</strong></p>
+<ol>
+<li>Perjanjian ini dibuat dan diselesaikan pada hari dan tanggal seperti tersebut pada bagian awal Perjanjian ini.</li>
+<li>Segera, setelah Perjanjian ini dibuat, Para Pihak menandatangani Perjanjian ini secara elektronik dalam keadaan sehat jasmani dan rohani serta tanpa adanya unsur paksaan dari pihak manapun serta dapat dipertanggungjawabkan secara hukum.</li>
+</ol>      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kembali</button>
+        <button type="button" class="btn btn-primary" id="btnSetuju" data-dismiss="modal">Setuju</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="modalContract2" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Kontrak Perjanjian</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+        consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+        cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+        proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br>
+        <br>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+        consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+        cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+        proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br>
+        <br>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+        consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+        cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+        proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br>
+        <br>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+        consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+        cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+        proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kembali</button>
+        <button type="button" class="btn btn-primary" id="btnSetuju2" data-dismiss="modal">Setuju</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Modal: PIN-->
+    <div class="modal fade" id="modalPIN" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Masukkan PIN</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p class="text-center">Masukkan PIN untuk memproses investasi</p>
+            <div class="pin-placeholder">
+              <div class="row row-5">
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[1]" id="pass1">          
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[2]" id="pass2">
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[3]" id="pass3">
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[4]" id="pass4">
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[5]" id="pass5">
+                <input type="password" class="form-control form-control-lg num-inputs" maxlength="1" name="PIN[6]" id="pass6">
+               
+              </div>
+            </div>
+            <a href="" data-toggle="modal" data-target="#lupa-pin-modal" data-dismiss="modal" class="forgot-password cl-blue">Lupa PIN</a>
+            <div class="btn-placeholder">
+              <div class="row">
+                <div class="col-6">
+                  <a data-dismiss="modal" class="btn btn-secondary btn-block">Kembali</a>
+                </div>
+                <div class="col-6">
+                  <button class="btn btn-primary btn-block" id="invest-button">Investasi</button>
+                </div>
+              </div>
+            </div>
+          </div>  
+        </div>
+      </div>
+    </div>
+    
+<!-- Modal Membatalkan Investasi -->
+<div class="modal fade modal-cancel-investment" id="modalCancelInvestment">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Membatalkan Investasi</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="text-center m-b-3">Apakah Anda yakin ingin membatalkan investasi? Anda dapat memilih kembali untuk melanjutkan investasi atau menyimpan proses investasi Anda dalam dokumen sementara.</p>
+      </div>
+
+      <button class="btn btn-secondary btn-simpan-dokumen sementara" id="save-draft">Simpan dokumen sementara & keluar</button>
+
+      <div class="modal-footer">
+        <a class="btn btn-secondary" data-dismiss="modal">Kembali</a>
+        <button class="btn btn-primary" id="cancel-invest">Batal Investasi</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Batal Pendaftaran  -->
+  <div class="modal fade modal-batal-pendaftaran" id="modalBatalPendaftaran">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Batal Pendaftaran</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+          </button>
+        </div>
+        <div class="modal-body text-center">
+          <p>Apakah Anda yakin ingin membatalkan pendaftaran? Proses pendaftaran tidak akan tersimpan.</p>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-md btn-secondary" data-dismiss="modal">Tidak</button>
+          <a href="?p=0" class="btn btn-md btn-primary">Ya</a>
+        </div>
+      
+      </div>
+    </div>
+  </div>
+ <div class="modal fade" id="buat-pin-baru">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title"></h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>Buat 6 digit PIN Baru</p>
+            <div>
+              <div class="row">
+                <input type="password" maxlength="1" required class="num-inputs">
+                <input type="password" maxlength="1" required class="num-inputs">
+                <input type="password" maxlength="1" required class="num-inputs">
+                <input type="password" maxlength="1" required class="num-inputs">
+                <input type="password" maxlength="1" required class="num-inputs">
+                <input type="password" maxlength="1" required class="num-inputs">
+              </div>
+              <button type="button" class="btn btn-primary disabled" disabled id="lanjut-pinbaru" data-dismiss="modal" data-toggle="modal" data-target="#verify-pin">Lanjut</button>
+            </div>
+          </div>
+        </div><!-- end of modal content -->
+      </div>
+    </div>
+
+    <div class="modal fade" id="verify-pin">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Ulangi PIN</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>Masukkan email dan nomor telepon terdaftar Anda untuk mengganti PIN</p>
+            <div>
+              <div class="row">
+                <input type="password" maxlength="1" class="num-inputs" required>
+                <input type="password" maxlength="1" class="num-inputs" required>
+                <input type="password" maxlength="1" class="num-inputs" required>
+                <input type="password" maxlength="1" class="num-inputs" required>
+                <input type="password" maxlength="1" class="num-inputs" required>
+                <input type="password" maxlength="1" class="num-inputs" required>
+              </div>
+              <button type="button" class="btn btn-primary disabled" disabled id="btn-selesai-verify" data-dismiss="modal">Selesai</button>
+            </div>
+          </div>
+        </div><!-- end of modal content -->
+      </div>
+    </div>
+    <div class="modal fade" id="lupa-pin-modal">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Lupa PIN</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><img src="assets/img/icons/ic_close.png"/></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>Masukkan email dan nomor telepon terdaftar Anda untuk mengganti PIN</p>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" class="form-control m-b-1" id="email" aria-describedby="emailHelp" placeholder="Masukkan email">
+              
+              <label for="phone">Nomor Telepon</label>
+              <input type="number" class="form-control" id="phone" aria-describedby="emailHelp" placeholder="Masukan Nomor Telepon">
+
+
+              <button type="button" class="btn btn-secondary">Batal</button>
+              <button type="button" class="btn btn-primary disabled" disabled id="btn-lanjut-pin" data-dismiss="modal" data-toggle="modal" data-target="#buat-pin-baru">Lanjut</button>
+
+            </div>
+          </div>
+        </div><!-- end of modal content -->
+      </div>
+    </div>
+
+<script type="text/javascript">
+if (typeof step == 'undefined')step=0;
+var data = {};
+if (step==1) { 
+	data.loanid = id;
+} else if (step==2) { 
+	data.loanid = id;
+	data.amount = 0;
+} else if (step==3) { 
+	data.loanid = id;
+	data.amount = 0;
+	data.donation = donation;
+}
+
+</script>
+<script src="includes/script/script.js"></script>
+
+    <script src="assets/js/modernizr-2.6.1.min.js"></script>
+    <script src="assets/js/tether-1.2.0.min.js"></script>
+	<script src="assets/js/bootstrap.min.js"></script>
+	<script src="assets/js/holder.js"></script> 
+    <script src="assets/js/viewportchecker.js"></script>
+    <script src="assets/js/highchart.js"></script>
+    <script src="assets/js/exporting.js"></script>
+    <script src="assets/js/highchart-more.js"></script>
+    <script src="assets/js/modernizr-2.6.1.min.js"></script>
+    <script src="assets/js/custom-file-input.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/jquery.simplePagination.js"></script><script>
+var uri_lang= "";
+var invest = "Investasi Sekarang";
+var lang = "id";
+var site = "http://web.vestia.co.id/";
+</script>
+  <script src="includes/script/home.js"></script>
+
+</body>
+</html>
+

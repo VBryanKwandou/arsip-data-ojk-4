@@ -1,0 +1,2574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+       <head>
+              <base href="https://kapitalboost.co.id/">
+              <meta charset="utf-8">
+              <meta http-equiv="X-UA-Compatible" content="IE=edge">
+              <script src='https://www.google.com/recaptcha/api.js'></script>
+              <meta name="viewport" content="user-scalable=no, initial-scale=1.0, maximum-scale=1.0, width=device-width">
+              <meta name="title" content="SME Financing | Kapital Boost"/>
+              <meta name="description" content="Find out more on Islamic Financing Options for SMEs in South-East Asia. Visit our website for details, for enquiries call +65 9477 3150}"/>
+              <meta name="keywords" content="Get Funded"/>
+              <meta name="author" content="">
+              <link rel="shortcut icon" href="ico/favicon.ico">
+
+              <title>SME Financing | Kapital Boost</title>
+
+              <!-- FB -->
+              <meta property='fb:app_id' content="1419559388071407"/>
+              <meta property='og:type' content="website" />
+              <meta property='og:image' content="https://kapitalboost.com/assets/images/Slide1.jpg" />
+              <meta property='og:title' content="SME Financing | Kapital Boost" />
+              <meta property='og:site_name' content="Kapital Boost Crowdfunding" />
+              <meta property='og:description' content="Find out more on Islamic Financing Options for SMEs in South-East Asia. Visit our website for details, for enquiries call +65 9477 3150" />
+              <meta property='og:url' content="https://kapitalboost.com" />
+              <meta property='og:image:width' content="336" />
+              <meta property='og:image:height' content="201" />
+
+
+              <script type="text/javascript">var jslang = 'EN';</script>
+              <link rel="shortcut icon" type="/assets/image/png" href="/assets/images/kp-fav.png" />
+              <link rel="stylesheet" type="text/css" href="/assets/bootstrap/css/bootstrap.min.css" />
+              <link rel="stylesheet" type="text/css" href="/assets/bootstrap/css/bootstrap-theme.min.css" />
+              <link rel="stylesheet" href="/assets/css/new-kp-main.css" />
+              <link rel="stylesheet" href="/assets/css/new-kp-home.css" />
+              <link rel="stylesheet" href="/assets/css/kp-about.css" />
+              <link rel="stylesheet" href="/assets/css/kp-default.css" />
+              <link rel="stylesheet" href="/assets/css/kp-blog.css" />
+              <link rel="stylesheet" href="/assets/css/kp-event.css" />
+              <link rel="stylesheet" href="/assets/css/get-funded.css" />
+              <link rel="stylesheet" href="/assets/css/kp-custom.css" />
+              <!-- <link rel="stylesheet" href="http://localhost:3000/assets/css/get-funded.css" /> -->
+
+              <link rel="stylesheet" href="/assets/css/Box-vs=b1967.r482151-phase1.css" type="text/css" media="screen" />
+              <script type="text/javascript" src="/assets/js/jquery-2.1.3.min.js"></script>
+              <script type="text/javascript" src="/assets/bootstrap/js/bootstrap.min.js"></script>
+              <script type="text/javascript" src="/assets/js/Java_Box.js?vs=b1967.r482151-phase1"></script>
+              <link rel="stylesheet" href="/assets/css/lightbox.min.css" />
+
+             <!-- crazyegg -->
+             <script type="text/javascript" src="//script.crazyegg.com/pages/scripts/0075/8729.js" async="async"></script>
+
+             <script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async=""></script>
+             <script>
+              
+              var OneSignal = window.OneSignal || [];
+              OneSignal.push(function() {
+                OneSignal.init({
+                  appId: "9c40c137-2b01-4c6a-aaec-9ef12aceff6e",
+                });
+              });
+              
+             </script>
+
+             <script async src="https://www.googletagmanager.com/gtag/js?id=UA-151534720-1"></script>
+             <script>
+              
+               window.dataLayer = window.dataLayer || [];
+               function gtag(){dataLayer.push(arguments);}
+               gtag('js', new Date());
+               gtag('config', 'UA-151534720-1');
+              
+             </script>
+
+              <script>
+                     
+                            (function (i, s, o, g, r, a, m) {
+                                   i['GoogleAnalyticsObject'] = r;
+                                   i[r] = i[r] || function () {
+                                          (i[r].q = i[r].q || []).push(arguments)
+                                   }, i[r].l = 1 * new Date();
+                                   a = s.createElement(o),
+                                           m = s.getElementsByTagName(o)[0];
+                                   a.async = 1;
+                                   a.src = g;
+                                   m.parentNode.insertBefore(a, m)
+                            })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+                            ga('create', 'UA-88456967-1', 'auto');
+                            ga('send', 'pageview');
+
+                     
+              </script>
+
+              <!-- Facebook Pixel Code -->
+              <script>
+                     
+                            !function (f, b, e, v, n, t, s) {
+                                   if (f.fbq)
+                                          return;
+                                   n = f.fbq = function () {
+                                          n.callMethod ?
+                                                  n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                   };
+                                   if (!f._fbq)
+                                          f._fbq = n;
+                                   n.push = n;
+                                   n.loaded = !0;
+                                   n.version = '2.0';
+                                   n.queue = [];
+                                   t = b.createElement(e);
+                                   t.async = !0;
+                                   t.src = v;
+                                   s = b.getElementsByTagName(e)[0];
+                                   s.parentNode.insertBefore(t, s)
+                            }(window,
+                                    document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+                            fbq('init', '203885370040865'); // Insert your pixel ID here.
+                            fbq('track', 'PageView');
+                     
+              </script>
+              <noscript>
+              
+              <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=203885370040865&ev=PageView&noscript=1">
+       
+       </noscript>
+
+              <!-- Facebook Pixel Code -->
+              <script>
+                     
+                           !function(f,b,e,v,n,t,s)
+ {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+ if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+ n.queue=[];t=b.createElement(e);t.async=!0;
+ t.src=v;s=b.getElementsByTagName(e)[0];
+ s.parentNode.insertBefore(t,s)}(window, document,'script',
+ 'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '1003903116332179');
+ fbq('track', 'PageView');
+                     
+              </script>
+              <noscript>
+              
+              <img height="1" width="1" style="display:none"
+ src="https://www.facebook.com/tr?id=1003903116332179&ev=PageView&noscript=1"
+/>
+       
+       </noscript>
+
+       <!-- DO NOT MODIFY -->
+       <!-- End Facebook Pixel Code -->
+
+       <script>
+              
+                     window.fbAsyncInit = function () {
+                            FB.init({
+                                   appId: '261151691029080',
+                                   cookie: true,
+                                   xfbml: true,
+                                   version: 'v2.8'
+                            });
+                            FB.AppEvents.logPageView();
+                     };
+                     function checkLoginState() {
+                            $("#fbCover").fadeIn();
+                            $("#lightbox").fadeOut(100);
+                            $("#reg-lightbox").fadeOut(100);
+                            FB.getLoginStatus(function (response) {
+                                   if (response.status === 'connected') {
+                                          var token = response.authResponse.accessToken;
+                                          FB.api('/me?fields=id,name,gender,location', function (response) {
+                                                 console.log(JSON.stringify(response));
+                                                 FB.api('/me/permissions', function (response) {
+                                                        var email = 1;
+                                                        for (i = 0; i < response.data.length; i++) {
+                                                               if (response.data[i].permission == 'email' && response.data[i].status == 'declined') {
+                                                                      $("#fbCover").fadeOut();
+                                                                      // alert("Please provide us your email address via Facebook login");
+                                                                      alert("Tolong masukan email melalui facebook.");
+                                                                      email = 0;
+                                                               }
+                                                        }
+                                                        if (email == 1) {
+                                                               $.post("index.php?class=Member&method=Fblogin", {token: token}, function (reply) {
+                                                                      if (reply == "1") {
+                                                                             location.reload();
+                                                                                                                                       //window.location.href = "https://kapitalboost.com/member/";
+                                                                      }
+                                                               });
+                                                        }
+
+                                                 });
+
+                                          });
+                                   }
+                            });
+                     }
+
+                     (function (d, s, id) {
+                            var js, fjs = d.getElementsByTagName(s)[0];
+                            if (d.getElementById(id)) {
+
+                                   return;
+                            }
+                            js = d.createElement(s);
+                            js.id = id;
+                            js.src = "//connect.facebook.net/en_US/sdk.js";
+                            fjs.parentNode.insertBefore(js, fjs);
+                     }(document, 'script', 'facebook-jssdk'));
+              
+       </script>
+
+       <script src="https://kapitalboost.com/staging/valuepenguin/js/parallax.min.js"></script>
+
+       <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+       <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+       <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+       <script type="text/javascript" src="/assets/js/jquery.mask.min.js"></script>
+
+</head>
+
+<body>
+
+       <div id="main">
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<div class="container-fluid" data-section="tkb">
+  <div class="row">
+    <div class="col-xs-8 col-md-11" align="right">
+      <p>
+        Customer Service :
+          <a target="_blank" href="https://api.whatsapp.com/send?phone=6285947440693" style="color: white;"> <i class="fa fa-whatsapp"></i> 0859-4744-0693 </a>
+      </p>
+    </div>
+    <div class="col-xs-4 col-md-1" align="right">
+      <button class="btn btn-xs btn-primary" data-toggle="modal" data-target="#tkb90">
+        TKB90 : 100%
+      </button>
+    </div>
+  </div>
+</div>
+<div id="menu">
+
+       <div id="menu-back"></div>
+
+       <div id="menu-front">
+
+              <div id="menu-front-inner">
+
+                     <div id="menu-logo">
+
+                            <a href="">
+
+                                   <img alt="Kapital Boost Logo" id="menu-logo-img" src="https://kapitalboost.com/assets/images/logo-baru.png" />
+
+                            </a>
+                            <img alt="Kapital Boost OJK" class="terdaftar" src="/assets/images/terdaftar/ojk.png" />
+                            <img alt="Kapital Boost MUI" class="terdaftar" src="/assets/images/terdaftar/mui.png" />
+                     </div>
+
+                     <ul id="kb-menu">
+
+
+
+							
+								<li>
+
+									<a href="tentang-kami">Tentang Kami</a>
+
+								</li>
+
+								
+									<li>
+
+										<a id="eth-log" class="loginRegisMenu">Danai UKM</a>
+
+									</li>
+
+								
+                <li>
+
+                  <a href="pembiayaan-syariah">Ajukan Pembiayaan</a>
+
+                </li>
+
+
+
+							
+
+
+
+
+                            
+                                  <li>
+                                    <!-- <button type="button" id="reg" class="btn btn-nav btn-line loginRegisMenu" name="button">Daftar</button> -->
+                                    <button type="button" class="btn btn-nav btn-line" data-toggle="modal" data-target="#selectAccountType" name="button">Daftar</button>
+                                  </li>
+
+                                   <li>
+                                     <button type="button" id="eth-log" class="btn btn-nav loginRegisMenu" name="button">Masuk</button>
+                                     <!-- <a id="eth-log" class="loginRegisMenu" style="color: #609edf;">Masuk</a>  -->
+
+                                   </li>
+
+
+                            
+							<!-- <li><a href="https://www.kapitalboost.co.id"> <img src="https://kapitalboost.com/assets/images/idn.png" style="max-width: 15px; margin-bottom: 3.5px;"> Bahasa</a> -->
+
+                            <!-- </li>   -->
+
+                     </ul>
+
+                     <div id="rwd-menu">
+
+                            <div id="rwd-menu-inner">
+
+                                   <div class="rwd-menu-each"></div>
+
+                                   <div class="rwd-menu-each"></div>
+
+                                   <div class="rwd-menu-each"></div>
+
+                            </div>
+
+                     </div>
+
+              </div>
+
+       </div>
+
+</div>
+
+
+
+<div class="logpopupWrap" id="logoutDiv">
+
+       <div class="logpopupInner">
+
+              <div class="logpopupClose">
+
+                     <span class="glyphicon glyphicon-remove"></span>
+
+              </div>
+
+              <div class="logpopupTitle">
+
+                       Apakah Anda yakin akan keluar? 
+              </div>
+
+              <ul class="logpopupYesNo">
+
+                     <li>
+
+                            <a id="logoutBtn">
+
+                                   <p>
+
+                                           Ya 
+                                   </p>
+
+                            </a>
+
+                     </li>
+
+                     <li>
+
+                            <a id="logpopupClose">
+
+                                   <p>
+
+                                           Tidak 
+                                   </p>
+
+                            </a>
+
+                     </li>
+
+              </ul>
+
+       </div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="tkb90" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-body">
+        <h4>
+          Tingkat Keberhasilan Penyelesaian Kewajiban Pinjam Meminjam oleh Kapital Boost
+        </h4>
+        <p>
+          Dalam rangka mematuhi prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, Kapital Boost sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi wajib mempublikasikan tingkat keberhasilan dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”) pada laman utama Kapital Boost. Semakin tinggi persentase TKB90 yang tertera, semakin baik pula penyelenggaraan pinjam meminjam yang dilaksanakan oleh Kapital Boost.
+        </p>
+        <p>
+          Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+        </p>
+        <h5>TKB90 = 100% - TWP90</h5>
+        <p align="center">
+          Outstanding wanprestasi di atas 90 hari
+        </p>
+        <div class="outstanding-tkb">
+          <span class="left">TWP90 =</span>
+          <span class="mid"><hr></span>
+          <span class="right">x 100 %</span>
+        </div>
+        <p align="center">
+          Total Outstanding
+        </p>
+        <p>
+          TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P) lending dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.
+        </p>
+        <p>
+          TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo.
+        </p>
+        <br>
+        <div align="right">
+          <button type="button" class="btn btn-primary" data-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+       <script>
+
+              $(document).ready(function () {
+
+
+
+                     $('#testbro').click(function () {
+
+                                   //$('.logpopupWrap').fadeIn(300);
+
+                                   $("#logoutDiv").fadeIn(300);
+
+
+
+                     });
+
+                     $("#logoutBtn").on("click",function(){
+
+                            FB.logout();
+
+                            window.location = "logout";
+
+                     });
+
+                     $('#logpopupClose').click(function () {
+
+                            $('.logpopupWrap').fadeOut(300);
+
+                     });
+
+                     $('.logpopupClose').click(function () {
+
+                            $('.logpopupWrap').fadeOut(300);
+
+                     });
+
+                     var country = '';
+
+                     if (country == 'SINGAPORE') {
+
+                                   var url = "/xfers/apis/ballance.php";
+
+                            } else {
+
+                                   var url = "/xfers_indo/apis/ballance.php";
+
+                            }
+
+                     $.ajax({
+
+                            url: url,
+
+                            type: 'post',
+
+                            data:{
+
+                                   "getuserballance":''
+
+                            },
+
+                            headers:{
+
+                                   'Content-Type':'application/x-www-form-urlencoded'
+
+                            },
+
+                            dataType: 'json',
+
+                            success: function (data) {
+
+                                   $("#balance").text(data.available_balance);
+
+                            }
+
+                     });
+
+
+
+                     /*$http({
+
+                                   method: 'POST',
+
+                                   url: url,
+
+                                   headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+
+                                   transformRequest: function (obj) {
+
+                                          var str = [];
+
+                                          for (var p in obj)
+
+                                                 str.push(encodeURIComponent(p) + "=" + encodeURIComponent(obj[p]));
+
+                                          return str.join("&");
+
+                                   },
+
+                                   data: {
+
+                                          "getuserballance": $scope.cphone.phone
+
+                                   }
+
+                            }).success(function (res) {
+
+                                   $scope.xballance = res;
+
+                            }).error(function (err) {
+
+                                   alert("No Internet Connection");
+
+                            });*/
+
+              });
+
+              /*
+
+               $("#dialog").dialog({
+
+               autoOpen: false,
+
+               modal: true,
+
+               resizable: false,
+
+               height: "auto",
+
+               width: 400,
+
+               buttons : {
+
+               "Yes" : function() {
+
+               window.location.href="https://kapitalboost.com/logout";
+
+               },
+
+               "No" : function() {
+
+               $(this).dialog("close");
+
+               }
+
+               }
+
+               });
+
+
+
+               $("#testbro").on("click", function(e) {
+
+               e.preventDefault();
+
+               $("#dialog").dialog("open");
+
+               });
+
+               */
+
+       </script>
+
+
+
+
+              <div id="container1">
+
+                     <div class="jumbotron" data-clear data-page="aboutus" style="background-image: url(/assets/images/bg-dapatkan-pembiayaan.jpg)">
+  <div class="title-board">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 pull-right" align="left">
+          <h2 class="title-text">Pembiayaan Syariah</h2>
+          <p class="">
+            Kapital Boost membantu UKM untuk mendapatkan pembiayaan barang yang mengacu kepada Surat Perintah Kerja dari bouwheer.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<br><br>
+<div class="container" data-section="pengajuan">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1">
+      <div class="panel panel-default">
+        <div class="panel-body">
+          <table style="margin: auto;">
+            <tr>
+              <th style="padding: 7px 0;">Maksimal limit</th><td>: IDR 2 Miliar / Perusahaan</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Jangka Waktu</th><td>: 1 bulan s/d 12 bulan</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Pendapatan Tahunan</th><td>: Lebih dari IDR 1 Miliar</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Laporan Keuangan</th><td>: Arus kas yang positif dalam 12 bulan terakhir</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Biaya Platform</th><td>: 5% / kampanye</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Margin untuk Pemberi Pembiayaan</th><td>: setara 1,17 - 1,8% / bulan</td>
+            </tr>
+            <tr>
+              <th style="padding: 7px 0;">Akad</th><td>: Murabahah</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <!-- <h2>Asset Purchasing</h2> -->
+      <!-- <h4 style="text-align: center;">Pembiayaan pembelian barang untuk memenuhi kebutuhan proyek yang berdasarkan SPK</h4> -->
+      <br>
+      <br>
+      <center>
+                  <a href="javascript:void(0);" data-redirect="/member/pengajuan" id="eth-log" class="btn btn-kb btn-orange">Ajukan Sekarang</a>
+          <!-- <button class="btn btn-primary select-type" data-value="2">Ajukan Sekarang</button> -->
+              </center>
+    </div>
+  </div>
+</div>
+<br><br><br>
+<!-- Modal -->
+<div class="modal fade" id="forBorrower" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title" id="myModalLabel">Akun Notifikasi</h4>
+      </div>
+      <div class="modal-body">
+        Maaf akun yang anda gunakan tidak dapat digunakan untuk mengajukan pembiayaan. <br>
+        Jika anda sudah memiliki akun sebagai <b>Penerima Biaya</b> silahkan klik menu <b>keluar</b> dan <b>login</b> kembali menggunakan akun tersebut.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+  $(document).ready(function() {
+    // $(".select-type").click(function() {
+    //   $('#reg-lightbox').fadeIn();
+    // })
+    // $("#eth-log").click(function() {
+    //   console.log($(this).data('redirect'));
+    //   $("[name=redirect]").val($(this).data('redirect'));
+    // })
+  })
+</script>
+
+
+              </div>
+
+              <div id="footer">
+
+       <div id="footer-inner">
+
+              <div id="footer-main">
+
+
+
+				
+					<div id="footer-main-1" class="col-lg-offset-1">
+
+						<h3 class="foot-header">Tentang Kami</h3>
+
+						<p><a class="footer-body"  href="tentang-kami">Tentang Kami</a></p>
+
+						<p><a class="footer-body"  href="cara-kerja">Cara Kerja</a></p>
+
+						<!-- <p><a class="footer-body"  href="media">Media</a></p>                             -->
+
+						<!-- <p><a class="footer-body"  href="career">Karir</a></p> -->
+
+					</div>
+
+					<div id="footer-main-2">
+
+						<h3 class="foot-header">Umum</h3>
+
+						<p><a class="footer-body"  href="campaign/">Kampanye</a></p>
+
+						<!-- <p><a class="footer-body"  href="blog">Blog</a></p> -->
+
+						<!-- <p><a class="footer-body"  href="partners">Partners</a></p> -->
+						<!-- <p><a class="footer-body"  href="partners">Mitra</a></p> -->
+
+					</div>
+
+					<div id="footer-main-3">
+
+						<h3 class="foot-header">Layanan</h3>
+
+						<p><a class="footer-body"  href="pembiayaan-syariah">Dapatkan Pembiayaan</a></p>
+
+						<p><a class="footer-body"  href="faq">FAQs</a></p>
+
+						<p><a class="footer-body"  href="kontak-kami">Kontak Kami</a></p>
+
+					</div>
+
+					<div id="footer-main-5">
+
+						<h3 class="foot-header">Legal</h3>
+
+						<p><a class="footer-body" id="legal-term"  href="legal?t=pengguna">Syarat dan Ketentuan</a></p>
+
+						<p><a class="footer-body" id="legal-privacy"  href="legal?t=perlindungan-privasi">Perlindungan Privasi</a></p>
+
+						<p><a class="footer-body" id="legal-risk"  href="legal?t=pernyataan-risiko">Pernyataan Risiko</a></p>
+
+					</div>
+
+
+
+				
+
+
+                     <!--<div id="footer-main-4">
+
+                            <h3 class="foot-header foot-header-2">  Ikuti Kami  </h3>
+
+
+
+                            <p>-->
+
+                                   <!--<a class="footer-body"  class="sc-fb-icon" href="javaScript:void(0);" target="_blank"><img style="width:42px;height:42px" src="https://kapitalboost.com/assets/images/facebook1.png" /></a>-->
+
+                                   <!--<a class="footer-body"  class="sc-ln-icon" href="https://www.linkedin.com/company/6597611?trk=tyah&trkInfo=clickedVertical:company,clickedEntityId:6597611,idx:1-1-1,tarId:1440685694219,tas:kapital%20boost" target="_blank"><img alt="" src="https://kapitalboost.com/assets/images/linkedin.png" /></a>-->
+
+                                   <!-- <a class="footer-body"  class="sc-tw-icon" href="https://twitter.com/kapitalboost" target="_blank"><img alt="" src="https://kapitalboost.com/assets/images/twitter1.png" style="margin-left: 4px;width:39px;height:39px" /></a> -->
+
+                                   <!--<a class="footer-body"  class="sc-tw-icon" href="javaScript:void(0);" target="_blank"><img alt="" src="https://kapitalboost.com/assets/images/instagram1.png" style="margin-left: 4px;width:39px;height:39px" /></a>-->
+
+                            <!--</p>-->
+
+                            <!-- <div id="ssl-con">
+
+                                   <a class="footer-body"  target="_blank" href="https://www.ssllabs.com/ssltest/analyze.html?d=kapitalboost.co.id" ><img src="https://kapitalboost.com/assets/images/ssl-lab.png" style="padding:1px;background-color:white;border-radius:5px;text-align:center;height: 40px;"></a>
+
+                            </div>-->
+
+                            <!--<div class="ssl_logo_new" >
+
+                                   <a class="footer-body"  href="https://play.google.com/store/apps/details?id=com.kapitalboost" target="_blank"><img alt="Android App" src="https://kapitalboost.com/assets/images/Android.png" height="40" /></a>
+
+
+
+                            </div>
+
+                     </div> -->
+
+              </div>
+
+
+
+				
+					<div id="footer-disclaimer">
+              <h6>PERHATIAN</h6>
+						 <div id="disclaimer-content" class="half-width">
+
+								1. Layanan P2P Lending Syariah (atau Pembiayaan melalui teknologi informasi atau daring (online)) ini merupakan persetujuan dan kesepakatan antara Pemberi Modal dengan Penerima Modal, sehingga segala risiko akan ditanggung oleh masing-masing pihak.<br>
+
+								2. Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pemberi Modal. Tidak ada lembaga atau otoritas negara yang bertanggungjawab atas Risiko Pembiayaan atau gagal bayar ini atau mengkompensasi pihak manapun atas kerugian, kerusakan, biaya atau konsekuensi yang timbul dari sehubungan dengan hal tersebut.<br>
+
+								3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Modal dan/atau Penerima Modal) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.<br>
+
+								4. Pemberi Modal yang belum memiliki pengetahuan dan pengalaman terhadap layanan Pembiayaan ini, disarankan agar tidak menggunakan layanan Pembiayaan ini.<br>
+
+								5. Penerima Modal wajib mempertimbangkan tingkat bagihasil / marjin / ujroh serta biaya - biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.
+
+						 </div>
+
+						 <div id="disclaimer-content"  class="half-width">
+
+								6. Setiap kecurangan yang terjadi akan tercatat secara elektronik di dunia maya dan dapat diketahui oleh masyarakat luas melalui media sosial.<br>
+
+								7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Modal atau Penerima Modal.<br>
+
+								8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Modal maupun Penerima Modal (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Modal dan/atau Penerima Modal.<br>
+
+								9. Setiap transaksi dan kegiatan pemberian modal, pembiayaan, pinjam meminjam atau pelaksanaan kesepakatan mengenai pembiayaan antara atau yang melibatkan Penyelenggara, Pemberi Modal, Mitra Lapangan dan/atau Penerima Modal wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing- masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+
+						 </div>
+
+					</div>
+
+
+
+				
+
+
+				<br>
+				<!-- Need To upload to server -->
+				<!-- <div class="row">
+					<div class="col-lg-3 col-lg-offset-1">
+						<h3>Asosiasi</h3>
+						<a href="https://fintechsyariah.org/" target="_blank">
+							<img src="/assets/images/afsi.png" width="100%" style="margin-top: 10px;">
+						</a>
+					</div>
+					<div class="col-lg-3 col-lg-offset-1">
+						<h3>Terdaftar</h3>
+						<a href="https://pse.kominfo.go.id/sistem/660" target="_blank">
+							<img src="/assets/images/kemkominfo.png" width="80" style="margin-top: 10px;">
+						</a>
+					</div>
+					<div class="col-lg-3">
+						<h3>Terproteksi Oleh</h3><br>
+						<a class="footer-body"  target="_blank" href="https://www.ssllabs.com/ssltest/analyze.html?d=kapitalboost.co.id" ><img src="https://kapitalboost.com/assets/images/ssl-lab.png" style="padding:1px;background-color:white;border-radius:5px;text-align:center;height: 40px;"></a>
+					</div>
+				</div>
+        <br>
+        <div class="row">
+          <div class="col-md-2 col-xs-4">
+            <img alt="Kapital Boost OJK" class="terdaftar" src="/assets/images/terdaftar/ojk.png" width="100%" />
+          </div>
+          <div class="col-md-2 col-xs-4">
+            <img alt="Kapital Boost MUI" class="terdaftar" src="/assets/images/terdaftar/mui.png" width="100%" />
+          </div>
+        </div> -->
+
+
+        <div class="row" data-section="footer-logos">
+          <div class="col-xs-6 col-md-3">
+            <h4>Terdaftar dan Diawasi oleh:</h4>
+            <img alt="Kapital Boost - OJK" class="terdaftar" src="/assets/images/footer/ojk.png" />
+          </div>
+          <div class="col-xs-6 col-md-3">
+            <!-- <h4>Anggota dari:</h4> -->
+            <h4>&nbsp;</h4>
+            <a href="https://fintechsyariah.org/" target="_blank">
+              <img alt="Kapital Boost - AFSI" class="terdaftar" src="/assets/images/footer/afpi.png" />
+            </a>
+          </div>
+          <div class="clearfix visible-xs-block visible-sm-block"></div>
+          <div class="col-xs-6 col-md-2 col-md-offset-1">
+            <h4>Terdaftar:</h4>
+            <a href="https://pse.kominfo.go.id/sistem/660" target="_blank">
+              <img alt="Kapital Boost - Kominfo" class="terdaftar" src="/assets/images/footer/kominfo.png" />
+            </a>
+          </div>
+          <div class="col-xs-6 col-md-3">
+            <h4>Anggota dari:</h4>
+            <img alt="Kapital Boost - FSI" class="terdaftar" src="/assets/images/footer/fsi.png" />
+          </div>
+        </div>
+				<div id="footer-copy">&copy; COPYRIGHT 2019 &bull; PT KAPITAL BOOST INDONESIA</div>
+
+       </div>
+
+       
+
+       <script type="text/javascript">
+
+     //          var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
+     //          (function () {
+
+     //                 var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+
+     //                 s1.async = true;
+
+     //                 s1.src = 'https://embed.tawk.to/57331214c6045a5c6e8d66c1/default';
+
+     //                 s1.charset = 'UTF-8';
+
+     //                 s1.setAttribute('crossorigin', '*');
+
+     //                 s0.parentNode.insertBefore(s1, s0);
+
+     //          })();
+
+
+
+     //          Tawk_API = Tawk_API || {};
+
+     //          Tawk_API.visitor = {
+
+				 //  name: "Name",
+
+				 //  email: "Email Address"
+
+			  // };
+
+
+
+       </script>
+
+       
+
+</div>
+
+       </div>
+       <div id="fbCover" style="display:none">
+              <div style="margin-top:200px;text-align:center">
+                     Log in dengan Facebook. Harap Tunggu.              </div>
+       </div>
+       <div id="lightbox">
+              <div id="login-box">
+                     <div id="login-top">
+                            <a id="close-box">X</a>
+                     </div>
+                     <form name="loginform" id="loginform" method="post" action="">
+                            <input id="redirect-eth-logs" type="hidden" name="redirect" value=""/>
+
+
+                            <div class="form">
+                                   <div id="login-middle">
+                                          <img id="login-logo" alt="" src="https://kapitalboost.com/assets/images/logo-baru.png" />
+                                          <h1 id="login-h1">Masuk</h1>
+                                          <span id="loading-login">Harap tunggu...</span>
+                                          <input id="login-email" name="member_username" type="text" placeholder="username atau alamat email" autocomplete="off" />
+                                          <input id="login-pass" name="member_password" type="password" placeholder="Password" />
+                                   </div>
+                                   <div>
+                                          <div id="log-bottom-1">
+                                                 <!-- <input id="login-submit" value="Log In" type="submit" /> -->
+                                                 <input id="login-submit" value="Masuk" type="submit" />
+                                          </div>
+
+                                          <div id="log-bottom-2"><a id="login-forgot" href="javascript:void(0);" onclick="return forgotForm();" > Lupa Kata Sandi? </a>
+                                                 <br> Belum terdaftar?  <a id="reg-log" href="reg-log" onclick="return logReg();"><b> Daftar sekarang </b></a>
+                                          </div>
+                                   </div>
+
+                            </div>
+                            <!-- <hr id="loginHr"> -->
+                            <!-- <p style="text-align:center"> ATAU </p> -->
+                            <!-- <div id="loginFb" scope="public_profile,email,user_location" auth_type="rerequest" class="fb-login-button" onlogin="checkLoginState();" data-max-rows="1" data-width="100%" data-size="large" data-button-type="login_with" data-show-faces="false" data-auto-logout-link="false" data-use-continue-as="false" style="text-align:center;width:100%"></div> -->
+
+                     </form>
+              </div>
+       </div>
+       <div id="lightbox-campaign" style="display:none">
+              <div id="login-box">
+                     <div id="login-top">
+                            <a id="close-box">X</a>
+                     </div>
+                     <form name="loginform" id="loginform" method="post" action="">
+                            <input id="redirect-eth-logs" type="hidden" name="redirect" value=""/>
+
+
+                            <div class="form">
+                                   <div id="login-middle">
+                                          <img id="login-logo" alt="" src="https://kapitalboost.com/assets/images/logo-baru.png" />
+                                          <h1 id="login-h1"> <br /> Kampanye crowdfunding hanya bisa diakses oleh member yang sudah terdaftar. <br /> Silahkan login atau buat akun sekarang.  </h1>
+                                          <input id="login-email" name="member_username" type="text" placeholder="Username or Email address" autocomplete="off" />
+                                          <input id="login-pass" name="member_password" type="password" placeholder="Password" />
+                                   </div>
+                                   <div>
+                                          <div id="log-bottom-1">
+                                                 <input id="login-submit" value="Log In" type="submit" />
+                                          </div>
+
+                                          <div id="log-bottom-2"><a id="login-forgot" href="javascript:void(0);" onclick="return forgotForm();" > Lupa password? </a>
+                                                 <br> Belum terdaftar?  <a id="reg-log" href="reg-log" onclick="return logReg();"><b> Daftar sekarang </b></a>
+                                          </div>
+                                   </div>
+
+                            </div>
+                            <!-- <hr id="loginHr"> -->
+                            <!-- <p style="text-align:center"> ATAU </p> -->
+                            <!-- <div id="loginFb" scope="public_profile,email,user_location" auth_type="rerequest" class="fb-login-button" onlogin="checkLoginState();" data-max-rows="1" data-width="100%" data-size="large" data-button-type="login_with" data-show-faces="false" data-auto-logout-link="false" data-use-continue-as="false" style="text-align:center;width:100%"></div> -->
+
+                     </form>
+              </div>
+       </div>
+
+       <div id="loginError" class="logpopupWrap">
+              <div class="logpopupInner">
+                     <div class="logpopupClose">
+                            <span class="glyphicon glyphicon-remove"></span>
+                     </div>
+                     <div class="logpopupTitle" style="text-align:left">
+                     Anda belum memverifikasi akun anda. Untuk melakukannya, silakan klik tautan pada email Aktivasi Akun
+                             (mungkin ada di folder Spam Anda) yang dikirimkan kepada Anda tak lama setelah Anda membuat akun dengan kami. <br>
+                            Jika Anda ingin kami mengirim kembali email Aktivasi Akun, silakan isi alamat email Anda di bawah ini dan klik kirim
+                                   </div>
+              <div><input type="text" placeholder="Alamat Email" id="loginErrorEmail"/></div>
+              <div><button class="btn btn-primary" id="loginErrorSubmit">Kirim</button></div>
+
+       </div>
+</div>
+
+
+
+<div id="reg-lightbox">
+       <div id="reg-lightbox-inner" >
+
+              <div id="reg-lightbox-main" >
+                     <div id="reg-lightbox-close">
+                            <span id="reg-close" class="glyphicon glyphicon-remove"></span>
+                     </div>
+                     <div class="user-type">
+                       <div class="row">
+                        <center>
+                          <h2>Pilih Jenis Akun</h3>
+                        </center>
+                        <br>
+                         <div class="col-lg-6">
+                           <button class="btn btn-block btn-primary select-type" data-value="1">Pemberi Pembiayaan</button>
+                         </div>
+                         <div class="col-lg-6">
+                           <button class="btn btn-block btn-primary select-type" data-value="2">Penerima Pembiayaan</button>
+                         </div>
+                       </div>
+                     </div>
+                     <form name="registerform" autocomplete="off" id="registerform" class="hide" method="post" action="index.php?class=Member&method=RegisterForm" >
+                          <input type="hidden" name="member_type" value="1">
+
+                            <div class="regt" style="width:100%"> Pendaftaran Akun </div>
+
+                            <!-- <div  style="width:100%" data-width="100%" scope="public_profile,email,user_location" auth_type="rerequest" class="fb-login-button" onlogin="checkLoginState();" data-max-rows="1" data-size="large" data-button-type="login_with" data-show-faces="false" data-auto-logout-link="false" data-use-continue-as="false" ></div> -->
+
+                            <!-- <hr style="width:100%;margin:10px auto 10px;border-color:#404040"> -->
+                            <!-- <p style="text-align:center;margin-bottom:0;margin-top:10px"> ATAU </p> -->
+
+                            <div id="subtitle_investor" class="regt" style="width:100%">
+                                <h5>  Pemberi Pembiayaan  </h5>
+                            </div>
+
+                            <div id="subtitle_ukm" class="regt" style="width:100%">
+                                <h5>  Penerima Pembiayaan  </h5>
+                            </div>
+
+                            <div id="usernameExist">
+                                   <p>
+                                    Username sudah diambil. Silahkan coba yang lain.                                    </p>
+                            </div>
+                            <div id="emailexist">
+                                   <p>
+                                    Kamu sudah memiliki akun di Kapital Boost. <br /> Silahkan klik tombol di bawah untuk mereset password.                                    </p>
+
+                                   <div class="column-full">
+                                          <input type="button" href="/member/forgot-password" value="Forgot Password" id="gotoforgot"/>
+                                   </div>
+                            </div>
+                            <div class="clearfix"></div>
+                            <div class="form-row">
+                                   <div class="column-one">
+                                          <div class="reg-title" >
+                                                 <select name="member_gender" data-type="select" id="member_gender" class="reg_dropdown" data-target="#er_member_gender" data-text="Pilih Nama Panggilan">
+                                                        <option value="0">Panggilan</option>
+                                                        <option value="mr">Bapak.</option>
+                                                        <option value="mrs">Ibu.</option>
+                                                        <option value="pt">PT.</option>
+                                                        <!-- <option value="ms">Ms.</option> -->
+                                                 </select>
+                                                 <span id="er_member_gender" class="validation-error"></span>
+                                          </div>
+                                   </div>
+                                   <div class="column-three">
+                                          <input placeholder="Nama Depan *" type="text"  name="member_firstname" class=" reg_textbox" value="" data-target="#er_member_firstname" data-text="Nama depan wajib diisi" id="regis4" />
+                                          <span id="er_member_firstname" class="validation-error"></span>
+                                   </div>
+
+                            </div>
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <input placeholder="Nama Belakang *" type="text" name="member_surname" class=" reg_textbox" value="" id="regis0"/>
+                                   </div>
+                            </div>
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <select name="member_country" class="member_country" id="member_kota" data-live-search="true" data-style="btn-default">
+                                                 <option value=""> Pilih negara </option>
+                                                 <!-- <option value="SINGAPORE">SINGAPORE</option>
+                                                 <option value="INDONESIA">INDONESIA</option> -->
+                                                 <option value="AFGHANISTAN">AFGHANISTAN</option>
+<option value="ALBANIA">ALBANIA</option>
+<option value="ALGERIA">ALGERIA</option>
+<option value="AMERICAN SAMOA">AMERICAN SAMOA</option>
+<option value="ANDORRA">ANDORRA</option>
+<option value="ANGOLA">ANGOLA</option>
+<option value="ANGUILLA">ANGUILLA</option>
+<option value="ANTARCTICA">ANTARCTICA</option>
+<option value="ANTIGUA AND BARBUDA">ANTIGUA AND BARBUDA</option>
+<option value="ARGENTINA">ARGENTINA</option>
+<option value="ARMENIA">ARMENIA</option>
+<option value="ARUBA">ARUBA</option>
+<option value="AUSTRALIA">AUSTRALIA</option>
+<option value="AUSTRIA">AUSTRIA</option>
+<option value="AZERBAIJAN">AZERBAIJAN</option>
+<option value="BAHAMAS">BAHAMAS</option>
+<option value="BAHRAIN">BAHRAIN</option>
+<option value="BANGLADESH">BANGLADESH</option>
+<option value="BARBADOS">BARBADOS</option>
+<option value="BELARUS">BELARUS</option>
+<option value="BELGIUM">BELGIUM</option>
+<option value="BELIZE">BELIZE</option>
+<option value="BENIN">BENIN</option>
+<option value="BERMUDA">BERMUDA</option>
+<option value="BHUTAN">BHUTAN</option>
+<option value="BOLIVIA">BOLIVIA</option>
+<option value="BOSNIA AND HERZEGOVINA">BOSNIA AND HERZEGOVINA</option>
+<option value="BOTSWANA">BOTSWANA</option>
+<option value="BOUVET ISLAND">BOUVET ISLAND</option>
+<option value="BRAZIL">BRAZIL</option>
+<option value="BRITISH INDIAN OCEAN TERRITORY">BRITISH INDIAN OCEAN TERRITORY</option>
+<option value="BRUNEI DARUSSALAM">BRUNEI DARUSSALAM</option>
+<option value="BULGARIA">BULGARIA</option>
+<option value="BURKINA FASO">BURKINA FASO</option>
+<option value="BURUNDI">BURUNDI</option>
+<option value="CAMBODIA">CAMBODIA</option>
+<option value="CAMEROON">CAMEROON</option>
+<option value="CANADA">CANADA</option>
+<option value="CAPE VERDE">CAPE VERDE</option>
+<option value="CAYMAN ISLANDS">CAYMAN ISLANDS</option>
+<option value="CENTRAL AFRICAN REPUBLIC">CENTRAL AFRICAN REPUBLIC</option>
+<option value="CHAD">CHAD</option>
+<option value="CHILE">CHILE</option>
+<option value="CHINA">CHINA</option>
+<option value="CHRISTMAS ISLAND">CHRISTMAS ISLAND</option>
+<option value="COCOS (KEELING) ISLANDS">COCOS (KEELING) ISLANDS</option>
+<option value="COLOMBIA">COLOMBIA</option>
+<option value="COMOROS">COMOROS</option>
+<option value="CONGO">CONGO</option>
+<option value="CONGO, THE DEMOCRATIC REPUBLIC OF THE">CONGO, THE DEMOCRATIC REPUBLIC OF THE</option>
+<option value="COOK ISLANDS">COOK ISLANDS</option>
+<option value="COSTA RICA">COSTA RICA</option>
+<option value="COTE D'IVOIRE">COTE D'IVOIRE</option>
+<option value="CROATIA">CROATIA</option>
+<option value="CUBA">CUBA</option>
+<option value="CYPRUS">CYPRUS</option>
+<option value="CZECH REPUBLIC">CZECH REPUBLIC</option>
+<option value="DENMARK">DENMARK</option>
+<option value="DJIBOUTI">DJIBOUTI</option>
+<option value="DOMINICA">DOMINICA</option>
+<option value="DOMINICAN REPUBLIC">DOMINICAN REPUBLIC</option>
+<option value="ECUADOR">ECUADOR</option>
+<option value="EGYPT">EGYPT</option>
+<option value="EL SALVADOR">EL SALVADOR</option>
+<option value="EQUATORIAL GUINEA">EQUATORIAL GUINEA</option>
+<option value="ERITREA">ERITREA</option>
+<option value="ESTONIA">ESTONIA</option>
+<option value="ETHIOPIA">ETHIOPIA</option>
+<option value="FALKLAND ISLANDS (MALVINAS)">FALKLAND ISLANDS (MALVINAS)</option>
+<option value="FAROE ISLANDS">FAROE ISLANDS</option>
+<option value="FIJI">FIJI</option>
+<option value="FINLAND">FINLAND</option>
+<option value="FRANCE">FRANCE</option>
+<option value="FRENCH GUIANA">FRENCH GUIANA</option>
+<option value="FRENCH POLYNESIA">FRENCH POLYNESIA</option>
+<option value="FRENCH SOUTHERN TERRITORIES">FRENCH SOUTHERN TERRITORIES</option>
+<option value="GABON">GABON</option>
+<option value="GAMBIA">GAMBIA</option>
+<option value="GEORGIA">GEORGIA</option>
+<option value="GERMANY">GERMANY</option>
+<option value="GHANA">GHANA</option>
+<option value="GIBRALTAR">GIBRALTAR</option>
+<option value="GREECE">GREECE</option>
+<option value="GREENLAND">GREENLAND</option>
+<option value="GRENADA">GRENADA</option>
+<option value="GUADELOUPE">GUADELOUPE</option>
+<option value="GUAM">GUAM</option>
+<option value="GUATEMALA">GUATEMALA</option>
+<option value="GUINEA">GUINEA</option>
+<option value="GUINEA-BISSAU">GUINEA-BISSAU</option>
+<option value="GUYANA">GUYANA</option>
+<option value="HAITI">HAITI</option>
+<option value="HEARD ISLAND AND MCDONALD ISLANDS">HEARD ISLAND AND MCDONALD ISLANDS</option>
+<option value="HOLY SEE (VATICAN CITY STATE)">HOLY SEE (VATICAN CITY STATE)</option>
+<option value="HONDURAS">HONDURAS</option>
+<option value="HONG KONG">HONG KONG</option>
+<option value="HUNGARY">HUNGARY</option>
+<option value="ICELAND">ICELAND</option>
+<option value="INDIA">INDIA</option>
+<option value="INDONESIA">INDONESIA</option>
+<option value="IRAN, ISLAMIC REPUBLIC OF">IRAN, ISLAMIC REPUBLIC OF</option>
+<option value="IRAQ">IRAQ</option>
+<option value="IRELAND">IRELAND</option>
+<option value="ISRAEL">ISRAEL</option>
+<option value="ITALY">ITALY</option>
+<option value="JAMAICA">JAMAICA</option>
+<option value="JAPAN">JAPAN</option>
+<option value="JORDAN">JORDAN</option>
+<option value="KAZAKHSTAN">KAZAKHSTAN</option>
+<option value="KENYA">KENYA</option>
+<option value="KIRIBATI">KIRIBATI</option>
+<option value="KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF">KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF</option>
+<option value="KOREA, REPUBLIC OF">KOREA, REPUBLIC OF</option>
+<option value="KUWAIT">KUWAIT</option>
+<option value="KYRGYZSTAN">KYRGYZSTAN</option>
+<option value="LAO PEOPLE'S DEMOCRATIC REPUBLIC">LAO PEOPLE'S DEMOCRATIC REPUBLIC</option>
+<option value="LATVIA">LATVIA</option>
+<option value="LEBANON">LEBANON</option>
+<option value="LESOTHO">LESOTHO</option>
+<option value="LIBERIA">LIBERIA</option>
+<option value="LIBYAN ARAB JAMAHIRIYA">LIBYAN ARAB JAMAHIRIYA</option>
+<option value="LIECHTENSTEIN">LIECHTENSTEIN</option>
+<option value="LITHUANIA">LITHUANIA</option>
+<option value="LUXEMBOURG">LUXEMBOURG</option>
+<option value="MACAO">MACAO</option>
+<option value="MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF">MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF</option>
+<option value="MADAGASCAR">MADAGASCAR</option>
+<option value="MALAWI">MALAWI</option>
+<option value="MALAYSIA">MALAYSIA</option>
+<option value="MALDIVES">MALDIVES</option>
+<option value="MALI">MALI</option>
+<option value="MALTA">MALTA</option>
+<option value="MARSHALL ISLANDS">MARSHALL ISLANDS</option>
+<option value="MARTINIQUE">MARTINIQUE</option>
+<option value="MAURITANIA">MAURITANIA</option>
+<option value="MAURITIUS">MAURITIUS</option>
+<option value="MAYOTTE">MAYOTTE</option>
+<option value="MEXICO">MEXICO</option>
+<option value="MICRONESIA, FEDERATED STATES OF">MICRONESIA, FEDERATED STATES OF</option>
+<option value="MOLDOVA, REPUBLIC OF">MOLDOVA, REPUBLIC OF</option>
+<option value="MONACO">MONACO</option>
+<option value="MONGOLIA">MONGOLIA</option>
+<option value="MONTSERRAT">MONTSERRAT</option>
+<option value="MOROCCO">MOROCCO</option>
+<option value="MOZAMBIQUE">MOZAMBIQUE</option>
+<option value="MYANMAR">MYANMAR</option>
+<option value="NAMIBIA">NAMIBIA</option>
+<option value="NAURU">NAURU</option>
+<option value="NEPAL">NEPAL</option>
+<option value="NETHERLANDS">NETHERLANDS</option>
+<option value="NETHERLANDS ANTILLES">NETHERLANDS ANTILLES</option>
+<option value="NEW CALEDONIA">NEW CALEDONIA</option>
+<option value="NEW ZEALAND">NEW ZEALAND</option>
+<option value="NICARAGUA">NICARAGUA</option>
+<option value="NIGER">NIGER</option>
+<option value="NIGERIA">NIGERIA</option>
+<option value="NIUE">NIUE</option>
+<option value="NORFOLK ISLAND">NORFOLK ISLAND</option>
+<option value="NORTHERN MARIANA ISLANDS">NORTHERN MARIANA ISLANDS</option>
+<option value="NORWAY">NORWAY</option>
+<option value="OMAN">OMAN</option>
+<option value="PAKISTAN">PAKISTAN</option>
+<option value="PALAU">PALAU</option>
+<option value="PALESTINIAN TERRITORY, OCCUPIED">PALESTINIAN TERRITORY, OCCUPIED</option>
+<option value="PANAMA">PANAMA</option>
+<option value="PAPUA NEW GUINEA">PAPUA NEW GUINEA</option>
+<option value="PARAGUAY">PARAGUAY</option>
+<option value="PERU">PERU</option>
+<option value="PHILIPPINES">PHILIPPINES</option>
+<option value="PITCAIRN">PITCAIRN</option>
+<option value="POLAND">POLAND</option>
+<option value="PORTUGAL">PORTUGAL</option>
+<option value="PUERTO RICO">PUERTO RICO</option>
+<option value="QATAR">QATAR</option>
+<option value="REUNION">REUNION</option>
+<option value="ROMANIA">ROMANIA</option>
+<option value="RUSSIAN FEDERATION">RUSSIAN FEDERATION</option>
+<option value="RWANDA">RWANDA</option>
+<option value="SAINT HELENA">SAINT HELENA</option>
+<option value="SAINT KITTS AND NEVIS">SAINT KITTS AND NEVIS</option>
+<option value="SAINT LUCIA">SAINT LUCIA</option>
+<option value="SAINT PIERRE AND MIQUELON">SAINT PIERRE AND MIQUELON</option>
+<option value="SAINT VINCENT AND THE GRENADINES">SAINT VINCENT AND THE GRENADINES</option>
+<option value="SAMOA">SAMOA</option>
+<option value="SAN MARINO">SAN MARINO</option>
+<option value="SAO TOME AND PRINCIPE">SAO TOME AND PRINCIPE</option>
+<option value="SAUDI ARABIA">SAUDI ARABIA</option>
+<option value="SENEGAL">SENEGAL</option>
+<option value="SERBIA AND MONTENEGRO">SERBIA AND MONTENEGRO</option>
+<option value="SEYCHELLES">SEYCHELLES</option>
+<option value="SIERRA LEONE">SIERRA LEONE</option>
+<option value="SINGAPORE">SINGAPORE</option>
+<option value="SLOVAKIA">SLOVAKIA</option>
+<option value="SLOVENIA">SLOVENIA</option>
+<option value="SOLOMON ISLANDS">SOLOMON ISLANDS</option>
+<option value="SOMALIA">SOMALIA</option>
+<option value="SOUTH AFRICA">SOUTH AFRICA</option>
+<option value="SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS">SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS</option>
+<option value="SPAIN">SPAIN</option>
+<option value="SRI LANKA">SRI LANKA</option>
+<option value="SUDAN">SUDAN</option>
+<option value="SURINAME">SURINAME</option>
+<option value="SVALBARD AND JAN MAYEN">SVALBARD AND JAN MAYEN</option>
+<option value="SWAZILAND">SWAZILAND</option>
+<option value="SWEDEN">SWEDEN</option>
+<option value="SWITZERLAND">SWITZERLAND</option>
+<option value="SYRIAN ARAB REPUBLIC">SYRIAN ARAB REPUBLIC</option>
+<option value="TAIWAN, PROVINCE OF CHINA">TAIWAN, PROVINCE OF CHINA</option>
+<option value="TAJIKISTAN">TAJIKISTAN</option>
+<option value="TANZANIA, UNITED REPUBLIC OF">TANZANIA, UNITED REPUBLIC OF</option>
+<option value="THAILAND">THAILAND</option>
+<option value="TIMOR-LESTE">TIMOR-LESTE</option>
+<option value="TOGO">TOGO</option>
+<option value="TOKELAU">TOKELAU</option>
+<option value="TONGA">TONGA</option>
+<option value="TRINIDAD AND TOBAGO">TRINIDAD AND TOBAGO</option>
+<option value="TUNISIA">TUNISIA</option>
+<option value="TURKEY">TURKEY</option>
+<option value="TURKMENISTAN">TURKMENISTAN</option>
+<option value="TURKS AND CAICOS ISLANDS">TURKS AND CAICOS ISLANDS</option>
+<option value="TUVALU">TUVALU</option>
+<option value="UGANDA">UGANDA</option>
+<option value="UKRAINE">UKRAINE</option>
+<option value="UNITED ARAB EMIRATES">UNITED ARAB EMIRATES</option>
+<option value="UNITED KINGDOM">UNITED KINGDOM</option>
+<option value="UNITED STATES MINOR OUTLYING ISLANDS">UNITED STATES MINOR OUTLYING ISLANDS</option>
+<option value="UNITED STATES OF AMERICA">UNITED STATES OF AMERICA</option>
+<option value="URUGUAY">URUGUAY</option>
+<option value="UZBEKISTAN">UZBEKISTAN</option>
+<option value="VANUATU">VANUATU</option>
+<option value="VENEZUELA">VENEZUELA</option>
+<option value="VIET NAM">VIET NAM</option>
+<option value="VIRGIN ISLANDS, BRITISH">VIRGIN ISLANDS, BRITISH</option>
+<option value="VIRGIN ISLANDS, U.S.">VIRGIN ISLANDS, U.S.</option>
+<option value="WALLIS AND FUTUNA">WALLIS AND FUTUNA</option>
+<option value="WESTERN SAHARA">WESTERN SAHARA</option>
+<option value="YEMEN">YEMEN</option>
+<option value="ZAMBIA">ZAMBIA</option>
+<option value="ZIMBABWE">ZIMBABWE</option>
+
+                                          </select>
+                                   </div>
+                            </div>
+
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <input placeholder="Username *" autocomplete="off" type="text" name="member_username" class=" reg_textbox" value="" id="regis1" data-target="#er_member_username" data-text="Username wajib diisi"/>
+                                          <span id="er_member_username" class="validation-error"></span>
+                                   </div>
+                            </div>
+
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <div class="reg-title"></div>
+                                          <input placeholder="Alamat Email *" autocomplete="off" type="text" name="member_email" class=" reg_textbox" value="" id="regis5" data-target="#er_member_email" data-text="Alamat email wajib diisi">
+                                          <span id="er_member_email" class="validation-error"></span>
+                                   </div>
+                            </div>
+
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <div class="reg-title"></div>
+                                          <input placeholder="Nomor Telepon *" autocomplete="off" type="text" name="member_mobile_no" class="reg_textbox" value="" id="member_mobile_no" data-target="#er_member_mobile_no" data-text="Nomor telepon wajib diisi">
+                                          <span id="er_member_mobile_no" class="validation-error"></span>
+                                   </div>
+                            </div>
+
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <div class="reg-title"></div>
+                                          <input placeholder="Kata Sandi - Minimal 8 Karakter" autocomplete="off" type="password" name="member_password" class=" reg_textbox" value="" id="regis2" data-target="#er_member_password" data-text="Password wajib diisi"/>
+                                          <span id="er_member_password" class="validation-error"></span>
+                                   </div>
+                            </div>
+
+                            <div class="form-row">
+                                   <div class="column-full">
+                                          <div class="reg-title"></div>
+                                          <input placeholder="Konfirmasi Kata Sandi" type="password" name="retype_password" class=" reg_textbox" value="" id="regis3" data-target="#er_retype_password" data-text="Ketik ulang password anda"/>
+                                          <span id="er_retype_password" class="validation-error"></span>
+                                   </div>
+                            </div>
+                                                 <div class="form-row">
+                                   <div class="column-full">
+                                          <select name="how_you_know" data-type="select" class=" member_country" id="member_kota" data-live-search="true" data-style="btn-default" data-target="#er_how_you_know" data-text="Wajib diisi">
+                                                 <option value=""> Bagaimana anda mengetahui kami? </option>
+                                                  <option value="1"> Mesin Pencari </option>
+                                                                                      <option value="2"> Iklan </option>
+                                                                                      <option value="3"> Media Sosial </option>
+                                                                                      <option value="4"> Teman/Keluarga </option>
+                                                                                      <option value="5"> Acara Komunitas </option>
+                                                                                      <option value="6"> Berita/Blog/Majalah </option>
+                                                                                      <option value="7"> Lain-lain </option>
+
+                                          </select>
+                                          <span id="er_how_you_know" class="validation-error"></span>
+                                   </div>
+                            </div>
+
+                            <!-- this field was hidden -->
+                            <div class="form-row hide">
+                                   <div class="column-full" style="color: #000;text-align: left;">
+                                          <div class="reg-title"></div>
+                                          <input type="checkbox" name="confirm" id="CAT_Custom_20022898_0"/> <span class="req"> *</span>Saya setuju dengan <a href="https://kapitalboost.co.id/legal#term">Peraturan Penggunaan</a> dan <a href="https://kapitalboost.co.id/legal#privacy">Perlindungan Privasi </a>                                    </div>
+                            </div>
+
+                            <!-- <div class="form-row">
+                                   <div class="column-full">
+                                                                        <br>
+                                          <div class="reg-title"></div>
+                                          <div class="g-recaptcha"  data-sitekey="6LeVMJQUAAAAAKF_gtqLYHtXWbvAuSFHnha_y09j"  ></div>
+                                                                        <br>
+                                   </div>
+                            </div> -->
+
+                            <div class="form-row">
+                                   <br>
+                                   <button id="register-submit" type="button">
+                                    Daftar 
+                            </button>
+                            <br>
+
+
+                     </div>
+
+
+              </form>
+       </div>
+
+
+</div>
+</div>
+<div class="regThankWrap">
+       <div class='regThankInner'>
+              <div class='regThankClose'>
+                     <span class='glyphicon glyphicon-remove'></span>
+              </div>
+              <div class='regThankTitle'>
+               Terima kasih atas pendaftaran anda!        </div>
+       <div class='regThankText' data-type="">
+                 Akun anda telah berhasil teraktivasi. Untuk memulai pengajuan pembiayaan usaha, mohon klik tautan dibawah ini
+          <br>
+          <a href="/member/pengajuan">Ajukan Sekarang</a>
+       </div>
+</div>
+</div>
+<!-- Verification Successful -->
+<div class="VerifySuccessfulWrap" style="display:none;">
+       <div class='regThankInner'>
+              <div class='regThankClose'>
+                     <span class='glyphicon glyphicon-remove'></span>
+              </div>
+              <div class='regThankTitle'>
+               Akun Teraktivasi!        </div>
+       <div class='regThankText' data-type="">
+       	        Akun anda telah berhasil teraktivasi, untuk memulai memberikan pembiayaan kepada salah satu kampanye pembiayaan, silahkan lengkapi data pada akun anda.
+        <br>
+        <a href="member/profile.php">Mulai Lengkapi Sekarang</a>
+              <!--You may login either with your email address : . or your username :  in the future.-->
+          <!--  Terima kasih karena sudah bergabung sebagai pemberi pembiayaan di Kapital Boost. Untuk mulai memberikan pembiayaan, anda harus melengkapi profil anda terlebih dahulu dengan memberikan dokumen - dokumen dan informasi yang dibutuhkan. <a href="member/profile.php">Lengkapi profil anda sekarang</a>, atau anda bisa melakukannya nanti.  -->
+</div>
+</div>
+</div>
+<!--Verification Failed -->
+<div class="VerifyFailedWrap" style="display: none;">
+       <div class='regThankInner'>
+              <div class='regThankClose'>
+                     <span class='glyphicon glyphicon-remove'></span>
+              </div>
+              <div class='regThankTitle'>
+               Akun Gagal Diaktivasi!        </div>
+       <div class='regThankText'>
+        Terdapat kesalahan dalam verifikasi akun anda. Silahkan kontak kami untuk info lebih lanjut. </div>
+</div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="legalAgreementPeraturan" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" data-backdrop="static" data-keyboard="false">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button> -->
+        <h4 class="modal-title" id="myModalLabel"><b>Peraturan Penggunaan</b></h4>
+      </div>
+      <div class="modal-body" style="max-height: 400px;overflow-y: scroll;">
+        <h2>Peraturan Penggunaan</h2>
+        <p>
+          <p style="text-align:justify">Situs web ini dan kandungan di dalamnya bukan merupakan saran keuangan, saran pembiayaan, atau pengumpulan minat pembiayaan keuangan di Indonesia atau wilayah lain. PT Kapital Boost Indonesia adalah perusahaan yang mengkhususkan diri dalam memasang-masangkan peluang pembiayaan antara anggota terdaftar kami dengan usaha kecil menengah (&ldquo;UKM&rdquo;). Berkaitan dengan peluang pembiayaan tersebut, kebutuhan dan kewajiban untuk melakukan uji tuntas sepenuhnya berada di pihak anggota kami, karena layanan kami tidak mencakup pemberian saran terkait hal tersebut. Seluruh urusan dan transaksi terjadi secara langsung antara UKM, pemilik proyek, dan agen yang telah mendapat persetujuan (yang disebut sebagai &ldquo;anggota&rdquo; kami).</p>
+
+<p style="text-align:justify">Selain itu, kami menyatakan bahwa dalam menyusun dan memperoleh informasi dalam dokumen ini, meski kami telah melakukan langkah-langkah yang sewajarnya untuk memastikan keandalan dan akurasi, PT Kapital Boost Indonesia dan afiliasi, direktur, karyawan, dan mitranya tidak memberikan jaminan mengenai kandungan dan kelengkapan serta tidak menerima tanggung jawab apa pun atas kerugian yang dapat timbul dari pemanfaatan informasi tersebut.</p>
+
+<p style="text-align:justify">Pendapat yang dinyatakan dalam dokumen ini adalah pendapat yang dimiliki oleh PT Kapital Boost Indonesia pada saat penulisan dokumen ini. Jika tidak dinyatakan lain, seluruh angka dalam dokumen ini belum menjalani audit. Khususnya, penerima dokumen disarankan untuk memeriksa bahwa informasi yang disediakan telah sesuai dengan keadaan masing-masing penerima berkaitan dengan konsekuensi hukum, peraturan, perpajakan, atau lain-lain, jika perlu dengan bantuan dari penasihat profesional.</p>
+
+<p style="text-align:justify">Dokumen ini tidak dapat direproduksi secara sebagian atau sepenuhnya tanpa izin tertulis dari PT Kapital Boost Indonesia. Dokumen ini dengan tegas tidak ditujukan kepada pihak-pihak yang, akibat kewarganegaraan atau tempat tinggal, tidak diperbolehkan mengakses informasi semacam ini berdasarkan peraturan lokal mereka.</p>
+
+<p style="text-align:justify">Setiap pembiayaan melibatkan risiko, terutama yang berkaitan dengan fluktuasi nilai dan imbal. pembiayaan dalam mata uang asing melibatkan risiko tambahan terkait perubahan nilai mata uang asing terhadap mata uang rujukan pemberi pembiayaan. Harap dicatat bahwa riwayat hasil dan skenario pembiayaan tidak dapat dijadikan jaminan akan kinerja di kemudian hari. Terima kasih telah membaca pemberitahuan ini. Jika Anda memerlukan informasi lebih lanjut atau klarifikasi dari kami mengenai urusan ini, silakan menghubungi kami via email di support@kapitalboost.co.id.</p>
+
+        </p>
+        <br>
+        <br>
+        <center>
+          <button type="button" class="btn btn-kb btn-red btn-small" id="user-disagree">Tidak Setuju</button>
+          <button type="button" class="btn btn-kb btn-orange btn-small" id="pengaturan-user-agree">Setuju</button>
+        </center>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="legalAgreementPerlindungan" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" data-backdrop="static" data-keyboard="false">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button> -->
+        <h4 class="modal-title" id="myModalLabel"><b>Perlindungan Privasi</b></h4>
+      </div>
+      <div class="modal-body" style="max-height: 400px;overflow-y: scroll;">
+
+        <h2>Perlindungan Privasi</h2>
+        <p>
+          <p style="text-align:justify">Kapital Boost sangat serius dalam memperlakukan privasi Anda. Kami meminta Anda membaca kebijakan privasi (&ldquo;Kebijakan&rdquo;) ini dengan teliti, karena Kebijakan ini mengandung informasi penting mengenai apa yang terjadi saat Kapital Boost mengumpulkan informasi pribadi mengenai Anda dan bagaimana Kapital Boost memanfaatkan data pribadi Anda.</p>
+
+<p style="text-align:justify">Kebijakan ini berlaku untuk informasi yang kami kumpulkan di www.kapitalboost.co.id&nbsp;dan seluruh sub-domainnya mengenai:</p>
+
+<p style="margin-left:36pt; text-align:justify">i) pengunjung situs web kami (&ldquo;Situs&rdquo;) dan</p>
+
+<p style="margin-left:36pt; text-align:justify">ii) orang-orang yang mendaftarkan emailnya kepada kami.</p>
+
+<p>&nbsp;</p>
+
+<h3 style="text-align:justify"><strong><span style="color:#1f497d">1. Informasi yang dikumpulkan dari seluruh pengunjung Situs </span></strong></h3>
+
+<p style="text-align:justify">Kami akan mendapatkan data pribadi mengenai Anda saat Anda mengunjungi Situs kami. Saat Anda mengunjungi kami, kami dapat memantau penggunaan Situs ini melalui pemakaian cookies dan perangkat pelacakan yang serupa. Misalnya, kami dapat memantau berapa kali Anda mengunjungi Situs kami atau laman mana saja yang Anda buka. Informasi ini membantu kami membangun profil pengguna. Sebagian data ini akan digabungkan atau bersifat statistik, yang berarti kami tidak dapat mengidentifikasi Anda secara individu. Silakan melihat lebih lanjut dalam bagian Penggunaan Cookies berikut.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">2. Informasi yang dikumpulkan dari pengguna yang mendaftarkan emailnya kepada kami</span></strong></h3>
+
+<p style="text-align:justify">Kami mengumpulkan, menggunakan, dan/atau mengolah data pribadi Anda untuk keperluan-keperluan berikut:</p>
+
+<p style="margin-left:36pt; text-align:justify">(a) mengirimkan materi pemasaran kepada Anda dan menghubungi Anda mengenai produk dan jasa yang mungkin Anda minati</p>
+
+<p style="margin-left:36pt; text-align:justify">(b) menjalankan uji tuntas dan kegiatan seleksi lain, atau untuk mencegah atau menyelidiki kecurangan atau kegiatan lain yang melanggar hukum</p>
+
+<p style="margin-left:36pt; text-align:justify">(c) melakukan penyimpanan, hosting, back up data pribadi, di dalam maupun di luar Indonesia,</p>
+
+<p style="text-align:justify">(secara kolektif disebut sebagai &ldquo;Keperluan&rdquo;).</p>
+
+<p style="text-align:justify"><strong>Penarikan kesediaan untuk menerima pesan pemasaran</strong></p>
+
+<p style="text-align:justify">Jika Anda ingin menarik kesediaan untuk menerima materi pemasaran, silakan mengirim email ke support@kapitalboost.co.id dengan judul UNSUBSCRIBE atau langsung mengklik pilihan opt-out dari buletin Mailchimp.</p>
+
+<p style="text-align:justify"><strong>Penarikan kesediaan atas penggunaan data pribadi</strong></p>
+
+<p style="text-align:justify">Jika Anda ingin menarik kesediaan atas penggunaan data pribadi Anda oleh Kapital Boost dan menghapus/menonaktifkan akun Anda, silakan mengirim email ke support@kapitalboost.co.id dengan judul DE-ACTIVATE ACCOUNT.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">3. Penggunaan cookies</span></strong></h3>
+
+<p style="text-align:justify">Cookies adalah file berbentuk teks yang disimpan di komputer Anda untuk mengumpulkan informasi log internet standar dan informasi perilaku pengunjung. Informasi ini digunakan untuk melacak penggunaan Situs oleh pengunjung dan mengumpulkan laporan statistik mengenai kegiatan di Situs. Untuk informasi lebih lanjut mengenai cookies, silakan kunjungi www.aboutcookies.org atau www.allaboutcookies.org. Anda dapat mengatur browser Anda untuk tidak menerima cookies dan situs-situs tersebut dapat memberi tahu Anda mengenai cara menghapus cookies dari browser. Namun, dalam beberapa kasus, beberapa fitur Situs kami tidak dapat berfungsi jika Anda menghapus cookies dari browser Anda.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">4. Cara kami melindungi informasi Anda</span></strong></h3>
+
+<p style="text-align:justify">Kami berkomitmen mempertahankan keamanan informasi pribadi. Kami telah menerapkan prosedur keamanan dan langkah-langkah teknis dan organisasi yang wajar untuk melindungi informasi pribadi Anda, seperti melindungi Situs kami dengan SSL.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">5. Akses terhadap informasi Anda serta pemutakhiran atau koreksi terhadap informasi Anda</span></strong></h3>
+
+<p style="text-align:justify">Anda berhak meminta salinan atas informasi mengenai Anda yang kami simpan. Jika Anda menginginkan salinan atas sebagian atau keseluruhan informasi pribadi Anda, silakan kirimkan email ke support@kapitalboost.co.id. Kami dapat mengenakan sejumlah kecil biaya untuk jasa tersebut.</p>
+
+<p style="text-align:justify">Kami ingin memastikan bahwa informasi pribadi Anda bersifat akurat dan mutakhir. Jika ada perubahan dalam informasi apa pun yang Anda sediakan untuk Kapital Boost, misalnya perubahan alamat email, nama, atau perincian pembayaran, atau jika Anda ingin membatalkan pendaftaran, harap memberitahukan informasi yang akurat kepada kami dengan mengirimkan email ke support@kapitalboost.co.id. Anda dapat meminta kami, atau kami dapat meminta Anda, untuk mengoreksi informasi yang menurut Anda atau kami tidak akurat, dan Anda juga dapat meminta kami untuk menghapus informasi yang menurut Anda tidak akurat.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">6. Penyangkalan pengungkapan</span></strong></h3>
+
+<p style="text-align:justify">Kami tidak menjual, menukar, atau mengalihkan dalam cara lain apa pun informasi yang dapat diidentifikasi sebagai milik pribadi Anda kepada pihak ketiga. Ini tidak mencakup pihak ketiga yang telah dipercaya&nbsp; yang membantu kami dalam mengoperasikan Situs kami, menjalankan usaha kami untuk melakukan fungsi-fungsi tertentu yang berkaitan dengan Keperluan, atau memberikan layanan kepada Anda, selama pihak-pihak tersebut sepakat untuk merahasiakan informasi tersebut.</p>
+
+<p style="text-align:justify">Kami juga dapat mengungkap informasi Anda jika kami meyakini pengungkapan tersebut harus dilakukan untuk mematuhi hukum, menegakkan kebijakan Situs kami, atau melindungi hak, harta, atau keselamatan kami dan pihak lain. Namun, informasi pengunjung yang tidak dapat diidentifikasi sebagai milik pribadi dapat disediakan kepada pihak lain untuk keperluan pemasaran, periklanan, atau keperluan lain.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">7. Tautan ke situs lain</span></strong></h3>
+
+<p style="text-align:justify">Situs kami dapat mengandung tautan ke situs lain. Kebijakan privasi ini hanya berlaku untuk Situs ini, sehingga jika Anda mengikuti tautan ke situs lain, Anda harus mencermati kebijakan privasi di setiap situs tersebut.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">8. Perubahan terhadap kebijakan privasi</span></strong></h3>
+
+<p style="text-align:justify">Kami memeriksa kebijakan privasi ini secara rutin. Jika kami mengubah kebijakan privasi ini, kami akan menerbitkan perubahannya di laman ini dan memasang pemberitahuan di laman lain Situs ini, agar Anda dapat senantiasa mengetahui informasi apa yang kami kumpulkan dan bagaimana kami memakainya.</p>
+
+<h3 style="text-align:justify"><br />
+<strong><span style="color:#1f497d">9. Cara menghubungi kami</span></strong></h3>
+
+<p style="text-align:justify">Kami menyambut pandangan Anda mengenai Situs kami dan kebijakan privasinya. Jika Anda ingin menyampaikan pertanyaan atau komentar, silakan kirimkan email ke support@kapitalboost.co.id.</p>
+
+        </p>
+
+        <br>
+        <br>
+        <center>
+          <button type="button" class="btn btn-kb btn-red btn-small" id="perlindungan-user-disagree">Tidak Setuju</button>
+          <button type="button" class="btn btn-kb btn-orange btn-small" id="perlindungan-user-agree">Setuju</button>
+        </center>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<!-- <div class="modal fade" id="OJK-Msg" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document" style="margin-top: 240px;">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title" id="myModalLabel">Info</h4>
+      </div>
+      <div class="modal-body">
+        <h2 style="font-size: 28px;padding: 30px 0;font-weight: normal;">
+          Sedang dalam proses pendaftaran OJK
+        </h2>
+
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<!-- New Registration Popup -->
+<div class="modal fade" id="selectAccountType" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog modal-md" role="document">
+    <div class="modal-content">
+      <div class="modal-body">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <center>
+          <h4>Pilih Jenis Akun</h4>
+          <img src="/assets/images/icons/register-type.png" alt="" width="100%" />
+        </center>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-kb select-register-type" data-value="1">Pemberi Pembiayaan</button>
+        <button type="button" class="btn btn-kb select-register-type" data-value="2">Penerima Pembiayaan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="newRegisterForm" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" data-backdrop="static" data-keyboard="false">
+  <div class="modal-dialog modal-md" role="document">
+    <div class="modal-content">
+      <div class="modal-body">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <div class="row">
+          <div class="col-lg-12">
+            <h3>Pendaftaran Akun</h3>
+            <h5 class="member-type">Pemberi Pembiayaan</h5>
+          </div>
+        </div>
+        <br>
+        <form autocomplete="off" id="registerform2" method="post" action="index.php?class=Member&method=RegisterForm" >
+          <input type="hidden" name="member_type" value="1">
+          <div class="row">
+            <div class="col-lg-6">
+              <div class="form-group">
+                <select class="form-control" name="member_gender" data-type="select" data-target="#er_member_gender_2" data-text="Pilih Nama Panggilan">
+                  <option value="0">Panggilan</option>
+                  <option value="mr">Bapak.</option>
+                  <option value="mrs">Ibu.</option>
+                  <option value="pt">PT.</option>
+                </select>
+                <span id="er_member_gender_2" class="validator"></span>
+              </div>
+            </div>
+            <div class="clearfix"></div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="text" class="form-control" id="nama-depan" name="member_firstname" placeholder="Nama Depan" data-target="#er_member_firstname_2" data-text="Nama depan wajib diisi">
+                <span id="er_member_firstname_2" class="validator"></span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="text" class="form-control" id="nama-belakang" name="member_surname" placeholder="Nama Belakang">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <select class="form-control" name="member_country">
+                  <option value="0"> Pilih negara </option>
+                  <!-- <option value="SINGAPORE">SINGAPORE</option>
+                  <option value="INDONESIA">INDONESIA</option> -->
+                  <option value="AFGHANISTAN">AFGHANISTAN</option>
+<option value="ALBANIA">ALBANIA</option>
+<option value="ALGERIA">ALGERIA</option>
+<option value="AMERICAN SAMOA">AMERICAN SAMOA</option>
+<option value="ANDORRA">ANDORRA</option>
+<option value="ANGOLA">ANGOLA</option>
+<option value="ANGUILLA">ANGUILLA</option>
+<option value="ANTARCTICA">ANTARCTICA</option>
+<option value="ANTIGUA AND BARBUDA">ANTIGUA AND BARBUDA</option>
+<option value="ARGENTINA">ARGENTINA</option>
+<option value="ARMENIA">ARMENIA</option>
+<option value="ARUBA">ARUBA</option>
+<option value="AUSTRALIA">AUSTRALIA</option>
+<option value="AUSTRIA">AUSTRIA</option>
+<option value="AZERBAIJAN">AZERBAIJAN</option>
+<option value="BAHAMAS">BAHAMAS</option>
+<option value="BAHRAIN">BAHRAIN</option>
+<option value="BANGLADESH">BANGLADESH</option>
+<option value="BARBADOS">BARBADOS</option>
+<option value="BELARUS">BELARUS</option>
+<option value="BELGIUM">BELGIUM</option>
+<option value="BELIZE">BELIZE</option>
+<option value="BENIN">BENIN</option>
+<option value="BERMUDA">BERMUDA</option>
+<option value="BHUTAN">BHUTAN</option>
+<option value="BOLIVIA">BOLIVIA</option>
+<option value="BOSNIA AND HERZEGOVINA">BOSNIA AND HERZEGOVINA</option>
+<option value="BOTSWANA">BOTSWANA</option>
+<option value="BOUVET ISLAND">BOUVET ISLAND</option>
+<option value="BRAZIL">BRAZIL</option>
+<option value="BRITISH INDIAN OCEAN TERRITORY">BRITISH INDIAN OCEAN TERRITORY</option>
+<option value="BRUNEI DARUSSALAM">BRUNEI DARUSSALAM</option>
+<option value="BULGARIA">BULGARIA</option>
+<option value="BURKINA FASO">BURKINA FASO</option>
+<option value="BURUNDI">BURUNDI</option>
+<option value="CAMBODIA">CAMBODIA</option>
+<option value="CAMEROON">CAMEROON</option>
+<option value="CANADA">CANADA</option>
+<option value="CAPE VERDE">CAPE VERDE</option>
+<option value="CAYMAN ISLANDS">CAYMAN ISLANDS</option>
+<option value="CENTRAL AFRICAN REPUBLIC">CENTRAL AFRICAN REPUBLIC</option>
+<option value="CHAD">CHAD</option>
+<option value="CHILE">CHILE</option>
+<option value="CHINA">CHINA</option>
+<option value="CHRISTMAS ISLAND">CHRISTMAS ISLAND</option>
+<option value="COCOS (KEELING) ISLANDS">COCOS (KEELING) ISLANDS</option>
+<option value="COLOMBIA">COLOMBIA</option>
+<option value="COMOROS">COMOROS</option>
+<option value="CONGO">CONGO</option>
+<option value="CONGO, THE DEMOCRATIC REPUBLIC OF THE">CONGO, THE DEMOCRATIC REPUBLIC OF THE</option>
+<option value="COOK ISLANDS">COOK ISLANDS</option>
+<option value="COSTA RICA">COSTA RICA</option>
+<option value="COTE D'IVOIRE">COTE D'IVOIRE</option>
+<option value="CROATIA">CROATIA</option>
+<option value="CUBA">CUBA</option>
+<option value="CYPRUS">CYPRUS</option>
+<option value="CZECH REPUBLIC">CZECH REPUBLIC</option>
+<option value="DENMARK">DENMARK</option>
+<option value="DJIBOUTI">DJIBOUTI</option>
+<option value="DOMINICA">DOMINICA</option>
+<option value="DOMINICAN REPUBLIC">DOMINICAN REPUBLIC</option>
+<option value="ECUADOR">ECUADOR</option>
+<option value="EGYPT">EGYPT</option>
+<option value="EL SALVADOR">EL SALVADOR</option>
+<option value="EQUATORIAL GUINEA">EQUATORIAL GUINEA</option>
+<option value="ERITREA">ERITREA</option>
+<option value="ESTONIA">ESTONIA</option>
+<option value="ETHIOPIA">ETHIOPIA</option>
+<option value="FALKLAND ISLANDS (MALVINAS)">FALKLAND ISLANDS (MALVINAS)</option>
+<option value="FAROE ISLANDS">FAROE ISLANDS</option>
+<option value="FIJI">FIJI</option>
+<option value="FINLAND">FINLAND</option>
+<option value="FRANCE">FRANCE</option>
+<option value="FRENCH GUIANA">FRENCH GUIANA</option>
+<option value="FRENCH POLYNESIA">FRENCH POLYNESIA</option>
+<option value="FRENCH SOUTHERN TERRITORIES">FRENCH SOUTHERN TERRITORIES</option>
+<option value="GABON">GABON</option>
+<option value="GAMBIA">GAMBIA</option>
+<option value="GEORGIA">GEORGIA</option>
+<option value="GERMANY">GERMANY</option>
+<option value="GHANA">GHANA</option>
+<option value="GIBRALTAR">GIBRALTAR</option>
+<option value="GREECE">GREECE</option>
+<option value="GREENLAND">GREENLAND</option>
+<option value="GRENADA">GRENADA</option>
+<option value="GUADELOUPE">GUADELOUPE</option>
+<option value="GUAM">GUAM</option>
+<option value="GUATEMALA">GUATEMALA</option>
+<option value="GUINEA">GUINEA</option>
+<option value="GUINEA-BISSAU">GUINEA-BISSAU</option>
+<option value="GUYANA">GUYANA</option>
+<option value="HAITI">HAITI</option>
+<option value="HEARD ISLAND AND MCDONALD ISLANDS">HEARD ISLAND AND MCDONALD ISLANDS</option>
+<option value="HOLY SEE (VATICAN CITY STATE)">HOLY SEE (VATICAN CITY STATE)</option>
+<option value="HONDURAS">HONDURAS</option>
+<option value="HONG KONG">HONG KONG</option>
+<option value="HUNGARY">HUNGARY</option>
+<option value="ICELAND">ICELAND</option>
+<option value="INDIA">INDIA</option>
+<option value="INDONESIA">INDONESIA</option>
+<option value="IRAN, ISLAMIC REPUBLIC OF">IRAN, ISLAMIC REPUBLIC OF</option>
+<option value="IRAQ">IRAQ</option>
+<option value="IRELAND">IRELAND</option>
+<option value="ISRAEL">ISRAEL</option>
+<option value="ITALY">ITALY</option>
+<option value="JAMAICA">JAMAICA</option>
+<option value="JAPAN">JAPAN</option>
+<option value="JORDAN">JORDAN</option>
+<option value="KAZAKHSTAN">KAZAKHSTAN</option>
+<option value="KENYA">KENYA</option>
+<option value="KIRIBATI">KIRIBATI</option>
+<option value="KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF">KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF</option>
+<option value="KOREA, REPUBLIC OF">KOREA, REPUBLIC OF</option>
+<option value="KUWAIT">KUWAIT</option>
+<option value="KYRGYZSTAN">KYRGYZSTAN</option>
+<option value="LAO PEOPLE'S DEMOCRATIC REPUBLIC">LAO PEOPLE'S DEMOCRATIC REPUBLIC</option>
+<option value="LATVIA">LATVIA</option>
+<option value="LEBANON">LEBANON</option>
+<option value="LESOTHO">LESOTHO</option>
+<option value="LIBERIA">LIBERIA</option>
+<option value="LIBYAN ARAB JAMAHIRIYA">LIBYAN ARAB JAMAHIRIYA</option>
+<option value="LIECHTENSTEIN">LIECHTENSTEIN</option>
+<option value="LITHUANIA">LITHUANIA</option>
+<option value="LUXEMBOURG">LUXEMBOURG</option>
+<option value="MACAO">MACAO</option>
+<option value="MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF">MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF</option>
+<option value="MADAGASCAR">MADAGASCAR</option>
+<option value="MALAWI">MALAWI</option>
+<option value="MALAYSIA">MALAYSIA</option>
+<option value="MALDIVES">MALDIVES</option>
+<option value="MALI">MALI</option>
+<option value="MALTA">MALTA</option>
+<option value="MARSHALL ISLANDS">MARSHALL ISLANDS</option>
+<option value="MARTINIQUE">MARTINIQUE</option>
+<option value="MAURITANIA">MAURITANIA</option>
+<option value="MAURITIUS">MAURITIUS</option>
+<option value="MAYOTTE">MAYOTTE</option>
+<option value="MEXICO">MEXICO</option>
+<option value="MICRONESIA, FEDERATED STATES OF">MICRONESIA, FEDERATED STATES OF</option>
+<option value="MOLDOVA, REPUBLIC OF">MOLDOVA, REPUBLIC OF</option>
+<option value="MONACO">MONACO</option>
+<option value="MONGOLIA">MONGOLIA</option>
+<option value="MONTSERRAT">MONTSERRAT</option>
+<option value="MOROCCO">MOROCCO</option>
+<option value="MOZAMBIQUE">MOZAMBIQUE</option>
+<option value="MYANMAR">MYANMAR</option>
+<option value="NAMIBIA">NAMIBIA</option>
+<option value="NAURU">NAURU</option>
+<option value="NEPAL">NEPAL</option>
+<option value="NETHERLANDS">NETHERLANDS</option>
+<option value="NETHERLANDS ANTILLES">NETHERLANDS ANTILLES</option>
+<option value="NEW CALEDONIA">NEW CALEDONIA</option>
+<option value="NEW ZEALAND">NEW ZEALAND</option>
+<option value="NICARAGUA">NICARAGUA</option>
+<option value="NIGER">NIGER</option>
+<option value="NIGERIA">NIGERIA</option>
+<option value="NIUE">NIUE</option>
+<option value="NORFOLK ISLAND">NORFOLK ISLAND</option>
+<option value="NORTHERN MARIANA ISLANDS">NORTHERN MARIANA ISLANDS</option>
+<option value="NORWAY">NORWAY</option>
+<option value="OMAN">OMAN</option>
+<option value="PAKISTAN">PAKISTAN</option>
+<option value="PALAU">PALAU</option>
+<option value="PALESTINIAN TERRITORY, OCCUPIED">PALESTINIAN TERRITORY, OCCUPIED</option>
+<option value="PANAMA">PANAMA</option>
+<option value="PAPUA NEW GUINEA">PAPUA NEW GUINEA</option>
+<option value="PARAGUAY">PARAGUAY</option>
+<option value="PERU">PERU</option>
+<option value="PHILIPPINES">PHILIPPINES</option>
+<option value="PITCAIRN">PITCAIRN</option>
+<option value="POLAND">POLAND</option>
+<option value="PORTUGAL">PORTUGAL</option>
+<option value="PUERTO RICO">PUERTO RICO</option>
+<option value="QATAR">QATAR</option>
+<option value="REUNION">REUNION</option>
+<option value="ROMANIA">ROMANIA</option>
+<option value="RUSSIAN FEDERATION">RUSSIAN FEDERATION</option>
+<option value="RWANDA">RWANDA</option>
+<option value="SAINT HELENA">SAINT HELENA</option>
+<option value="SAINT KITTS AND NEVIS">SAINT KITTS AND NEVIS</option>
+<option value="SAINT LUCIA">SAINT LUCIA</option>
+<option value="SAINT PIERRE AND MIQUELON">SAINT PIERRE AND MIQUELON</option>
+<option value="SAINT VINCENT AND THE GRENADINES">SAINT VINCENT AND THE GRENADINES</option>
+<option value="SAMOA">SAMOA</option>
+<option value="SAN MARINO">SAN MARINO</option>
+<option value="SAO TOME AND PRINCIPE">SAO TOME AND PRINCIPE</option>
+<option value="SAUDI ARABIA">SAUDI ARABIA</option>
+<option value="SENEGAL">SENEGAL</option>
+<option value="SERBIA AND MONTENEGRO">SERBIA AND MONTENEGRO</option>
+<option value="SEYCHELLES">SEYCHELLES</option>
+<option value="SIERRA LEONE">SIERRA LEONE</option>
+<option value="SINGAPORE">SINGAPORE</option>
+<option value="SLOVAKIA">SLOVAKIA</option>
+<option value="SLOVENIA">SLOVENIA</option>
+<option value="SOLOMON ISLANDS">SOLOMON ISLANDS</option>
+<option value="SOMALIA">SOMALIA</option>
+<option value="SOUTH AFRICA">SOUTH AFRICA</option>
+<option value="SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS">SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS</option>
+<option value="SPAIN">SPAIN</option>
+<option value="SRI LANKA">SRI LANKA</option>
+<option value="SUDAN">SUDAN</option>
+<option value="SURINAME">SURINAME</option>
+<option value="SVALBARD AND JAN MAYEN">SVALBARD AND JAN MAYEN</option>
+<option value="SWAZILAND">SWAZILAND</option>
+<option value="SWEDEN">SWEDEN</option>
+<option value="SWITZERLAND">SWITZERLAND</option>
+<option value="SYRIAN ARAB REPUBLIC">SYRIAN ARAB REPUBLIC</option>
+<option value="TAIWAN, PROVINCE OF CHINA">TAIWAN, PROVINCE OF CHINA</option>
+<option value="TAJIKISTAN">TAJIKISTAN</option>
+<option value="TANZANIA, UNITED REPUBLIC OF">TANZANIA, UNITED REPUBLIC OF</option>
+<option value="THAILAND">THAILAND</option>
+<option value="TIMOR-LESTE">TIMOR-LESTE</option>
+<option value="TOGO">TOGO</option>
+<option value="TOKELAU">TOKELAU</option>
+<option value="TONGA">TONGA</option>
+<option value="TRINIDAD AND TOBAGO">TRINIDAD AND TOBAGO</option>
+<option value="TUNISIA">TUNISIA</option>
+<option value="TURKEY">TURKEY</option>
+<option value="TURKMENISTAN">TURKMENISTAN</option>
+<option value="TURKS AND CAICOS ISLANDS">TURKS AND CAICOS ISLANDS</option>
+<option value="TUVALU">TUVALU</option>
+<option value="UGANDA">UGANDA</option>
+<option value="UKRAINE">UKRAINE</option>
+<option value="UNITED ARAB EMIRATES">UNITED ARAB EMIRATES</option>
+<option value="UNITED KINGDOM">UNITED KINGDOM</option>
+<option value="UNITED STATES MINOR OUTLYING ISLANDS">UNITED STATES MINOR OUTLYING ISLANDS</option>
+<option value="UNITED STATES OF AMERICA">UNITED STATES OF AMERICA</option>
+<option value="URUGUAY">URUGUAY</option>
+<option value="UZBEKISTAN">UZBEKISTAN</option>
+<option value="VANUATU">VANUATU</option>
+<option value="VENEZUELA">VENEZUELA</option>
+<option value="VIET NAM">VIET NAM</option>
+<option value="VIRGIN ISLANDS, BRITISH">VIRGIN ISLANDS, BRITISH</option>
+<option value="VIRGIN ISLANDS, U.S.">VIRGIN ISLANDS, U.S.</option>
+<option value="WALLIS AND FUTUNA">WALLIS AND FUTUNA</option>
+<option value="WESTERN SAHARA">WESTERN SAHARA</option>
+<option value="YEMEN">YEMEN</option>
+<option value="ZAMBIA">ZAMBIA</option>
+<option value="ZIMBABWE">ZIMBABWE</option>
+
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="text" class="form-control" id="username" name="member_username" placeholder="Username" data-target="#er_member_username_2" data-text="Username wajib diisi">
+                <span id="er_member_username_2" class="validator"></span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="text" class="form-control" id="email" name="member_email" placeholder="Alamat Email" data-target="#er_member_email_2" data-text="Alamat email wajib diisi">
+                <span class="validator" id="er_member_email_2"></span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="text" class="form-control" id="phone_number" name="member_mobile_no" placeholder="Nomor HP" data-target="#er_member_mobile_no_2" data-text="Nomor HP wajib diisi">
+                <span class="validator" id="er_member_mobile_no_2"></span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="password" class="form-control" id="password" name="member_password" placeholder="Kata Sandi" data-target="#er_member_password_2" data-text="Password wajib diisi">
+                <span class="validator" id="er_member_password_2"></span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="form-group">
+                <input type="password" class="form-control" id="password_confirmation" name="retype_password" placeholder="Konfirmasi Kata Sandi" data-target="#er_retype_password_2" data-text="Ketik ulang password anda">
+                <span class="validator" id="er_retype_password_2"></span>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="form-group">
+                <select class="form-control full-border" name="how_you_know" data-target="#er_how_you_know_2" data-text="Pilih salah satu">
+                  <option value="">Bagaimana anda mengetahui kami?</option>
+                  <option value="1">Mesin Pencari</option>
+                  <option value="2">Iklan</option>
+                  <option value="3">Media Sosial</option>
+                  <option value="4">Teman/Keluarga</option>
+                  <option value="5">Acara Komunitas</option>
+                  <option value="6">Berita/Blog/Majalah</option>
+                  <option value="7">Lain-lain</option>
+                </select>
+                <span class="validator" id="er_how_you_know_2"></span>
+              </div>
+            </div>
+          </div>
+          <br><br>
+          <center>
+            <button type="button" class="btn btn-kb btn-orange" id="reg-submit">Daftar</button>
+          </center>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript" src="/assets/js/kp-main.js"></script>
+<script type="text/javascript" src="/assets/js/lightbox.min.js"></script>
+<script type="text/javascript" src="/assets/js/kp-default.js"></script>
+
+
+       <script type="text/javascript">
+              function Check(str) {
+                     var format = /[!$%=\[\]{};':"\\|<>]+/;
+                     if (format.test(str)) {
+                            return true;
+                     } else {
+                            return false;
+                     }
+              }
+
+              // $(document).ready(function() {
+              //   $('#OJK-Msg').modal('show');
+              // })
+
+              $(function () {
+                     var $doc = $(document);
+                     var $rwd_shown = false;
+                     var index = [];
+                     $doc.on('tap click', '#rwd-menu', function () {
+                            if (!$rwd_shown) {
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(0).fadeOut(100);
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(1).addClass('rwd-cross-1');
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(2).addClass('rwd-cross-2');
+                                   $('#menu').addClass('menu-rwd-show');
+                                   $rwd_shown = true;
+                            } else {
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(0).fadeIn(100);
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(1).removeClass('rwd-cross-1');
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(2).removeClass('rwd-cross-2');
+                                   $('#menu').removeClass('menu-rwd-show');
+                                   $rwd_shown = false;
+                            }
+                     });
+
+                     $('#login-submit').click(function (e) {
+                     			$("#loading-login").addClass('show');
+
+                            e.preventDefault();
+                            $.post('index.php?class=Member&method=LoginForm', $('#loginform').serialize(), function (reply) {
+                                   if (reply.status == 1) {
+                                          if (reply.redirect == "https://kapitalboost.com/") {
+                                                 location.reload();
+                                                                                     //window.location.href = "https://kapitalboost.com/member/";
+                                          } else {
+                                                 window.location.href = reply.redirect;
+                                                                                      //window.location.href = "https://kapitalboost.com/member/";
+                                          }
+                                   } else if (reply.status == 2) {
+                                          $("#lightbox").hide();
+                                          $("#loginError").fadeIn();
+                                          $("#loading-login").removeClass('show');
+                                   } else {
+                                          $("#loading-login").removeClass('show');
+                                          alert(reply.error);
+                                   }
+                            }, 'json');
+                     });
+
+                     //
+                     $('#login-submit2').click(function (e) {
+                            e.preventDefault();
+
+                            $.post('index.php?class=Member&method=LoginForm', $('#loginform').serialize(), function (reply) {
+                                   if (reply.status) {
+                                          window.location.href = reply.redirect;
+                                   } else {
+                                          alert(reply.error);
+                                   }
+                            }, 'json');
+                     });
+                     //
+
+                     $("#loginErrorSubmit").on("click", function (e) {
+                            e.preventDefault();
+                            var email = $("#loginErrorEmail").val();
+                            if (email != "") {
+                                   $.post("index.php?class=Member&method=Reactivate", {email: email}, function (reply) {
+                                          var repli = JSON.parse(reply);
+                                          console.log(repli.status);
+                                          if (repli.status == "0") {
+                                                 alert("Alamat email ini tidak ada dalam catatan kami");
+                                          } else if (repli.status == "1") {
+                                                 alert("Akun ini sudah diverifikasi");
+                                          } else {
+                                                 $("loginError").fadeOut();
+                                                 alert("Email aktivasi telah dikirim ke email Anda");
+                                          }
+                                   });
+                            } else {
+                                   alert("Silahkan masukkan alamat email Anda");
+                            }
+
+                     });
+
+                     $('#emailexist').hide();
+                     $("#usernameExist").hide();
+
+
+                     $(".regThankClose").click(function() {
+                     	$('.regThankWrap').fadeOut(100);
+                      //$('.VerifySuccessfulWrap').fadeOut(10000);
+											$('.VerifySuccessfulWrap').fadeOut(500);
+                      $('.VerifyFailedWrap').fadeOut(100);
+                     });
+
+                     $doc.on('click', '#kap-header-arr', function () {
+                            $("html, body").animate({
+                                   scrollTop: $('#home-2').offset().top - 70
+                            }, 600);
+                     });
+
+
+                     $doc.on('click', '#eth-log-2', function () {
+                            $('#lightbox').fadeIn();
+                     });
+
+                     $doc.on('click', '.eth-logs', function () {
+                            var index = $(this).index();
+                            var parentIndex = $(this).parent().index();
+                            if (parentIndex != 4) {
+                                   if (campaigns[index] == null || campaigns[index] == "") {
+                                          redirect = "https://kapitalboost.co.id/campaign/";
+                                   } else {
+                                          redirect = "https://kapitalboost.co.id/campaign/view/" + campaigns[index];
+                                   }
+                            } else {
+                                   if (campaigns[index] == null || campaigns[index] == "") {
+                                          redirect = "https://kapitalboost.co.id/campaign/";
+                                   } else {
+                                          redirect = "https://kapitalboost.co.id/campaign/view/" + campaigns[index + 3];
+                                   }
+                            }
+                            // if ($(this).data('redirect')) {
+                            //        console.log($(this).data('redirect'));
+                            //        redirect = $(this).data('redirect');
+                            // }
+
+                            document.getElementById('redirect-eth-logs').value = redirect;
+                     });
+
+                     $doc.on('click', '.eth-log-privates', function () {
+                            var index = $(this).index();
+                            if (campaigns[index] == null || campaigns[index] == "") {
+                                   redirect = "https://kapitalboost.co.id/campaign/";
+                            } else {
+                                   redirect = "https://kapitalboost.co.id/campaign/view/" + campaigns[index];
+                            }
+                            document.getElementById('redirect-eth-log-privates').value = redirect;
+                     });
+
+
+                     $doc.on('click', '#eth-log', function () {
+                            $('#lightbox').fadeIn();
+
+                     });
+
+                     $doc.on('click', '#eth-log-campaign', function () {
+                            $('#lightbox-campaign').fadeIn();
+
+                     });
+                     $doc.on('click', '#reg', function () {
+                            $('#reg-lightbox').fadeIn();
+
+                     });
+
+                     $doc.on('click', '#close-box', function () {
+                            $('#lightbox').fadeOut();
+
+
+                     });
+
+
+
+
+                     $doc.on('click', '#real-close-box', function () {
+
+                            $('#real-lightbox').fadeOut();
+
+                     });
+
+                     $doc.on('click', '#kap-header-button-1', function () {
+
+                            $('#vid-lightbox').fadeIn();
+
+                     });
+
+                     $doc.on('click', '#reg-close', function () {
+
+                            $('#reg-lightbox').fadeOut();
+
+                     });
+
+                     /*
+                      $doc.on('click', '.invest-btn', function() {
+
+                      $('#invest-lightbox').fadeIn();
+                      $('#invest-con-1').show();
+
+                      });
+
+                      $doc.on('click', '#invest-close-box', function() {
+
+                      $('#invest-lightbox').fadeOut();
+
+                      });
+                      */
+
+
+
+                     var featuredlist = new Array('5880164', '5670036', '5821367');
+
+
+
+
+
+              });
+       </script>
+       <script type="text/javascript">
+              $(document).ready(function () {
+                     $('#close-box').click(function () {
+                            $('#lightbox').fadeOut(800);
+                     });
+              });
+       </script>
+       <script>
+              $(window).load(function () {
+
+                     $('.campaignWrap').show();
+                     $('#dasMenu2').hide();
+
+                     verifiedEmail = QueryString.email;
+                     verifiedUsername = QueryString.username;
+                     if ("undefined" === typeof verifiedEmail) {
+                     } else {
+                            if (verifiedEmail != "failed") {
+                                   //$(".VerifySuccessfulWrap").fadeIn(200).delay(15000).fadeOut(300);
+								   					$(".VerifySuccessfulWrap").fadeIn(200);
+                            } else {
+                                   $(".VerifyFailedWrap").fadeIn(200);
+                            }
+                            removeParam("email");
+                            removeParam("username");
+                     }
+
+                     function moveDiv() {
+                            var autoTop = $('#home-1-inner').height();
+                            var objTop = $('.kapHeaderSliderHome').height();
+
+                            $('.kapHeaderSliderHome').css('top', (autoTop / 2) - (objTop / 2));
+                     }
+
+                     moveDiv();
+
+                     $(window).resize(function () {
+                            moveDiv();
+                     });
+
+
+                     function moveDivEtc() {
+                            var autoTopBottom = $('.allBanner').height();
+                            var autoRightLeft = $('.allBanner').width();
+                            var objTopBottom = $('.allTitle').height();
+                            var objRightLeft = $('.allTitle').width();
+
+                            $('.allTitle').css('top', (autoTopBottom / 2) - (objTopBottom / 2)).css('left', (autoRightLeft / 2) - (objRightLeft / 2));
+                     }
+
+                     moveDivEtc();
+
+                     $(window).resize(function () {
+                            moveDivEtc();
+                     });
+
+                     $(document).ready(function () {
+                            $('#dasMenu1').click(function () {
+                                   $('#dasMenu1').hide();
+                                   $('#dasMenu2').show();
+                                   $('.dasUl').slideDown();
+                            });
+
+                            $('#dasMenu2').click(function () {
+                                   $('#dasMenu2').hide();
+                                   $('#dasMenu1').show();
+                                   $('.dasUl').slideUp();
+                            });
+                     });
+
+
+                     var $win = $(window);
+                     var $home_gallery = $('#home-gallery');
+                     var $home_gallery_each = $('.home-gallery-each');
+                     var $home_gallery_canvas = $('#home-gallery-canvas');
+                     var $home = $('#home');
+                     var $home_1 = $('#home-1-inner');
+                     var $home_1_inner = $('#home-1');
+                     var $home_2 = $('#home-2');
+                     var $home_2_map = $('#home-2-map');
+                     var $galstat = 1;
+                     var $gallength = $home_gallery_each.length;
+
+
+                     $('.home-gallery-each').each(function () {
+
+                            var $src = $(this).find('.home-gallery-each-src').val();
+                            $(this).css('background-image', 'url(' + $src + ')');
+
+                     });
+
+                     var gallery_loop = function () {
+
+                            $home_gallery_each.fadeOut(800);
+                            $home_gallery.find('.home-gallery-each:nth-child(' + $galstat + ')').fadeIn(800);
+
+                            if ($galstat >= $gallength) {
+                                   $galstat = 1;
+                            } else {
+                                   $galstat++;
+                            }
+
+                            setTimeout(gallery_loop, 8000);
+                     };
+
+                     gallery_loop();
+
+                     var bannerTo = 1;
+                     var bannerPrev;
+                     var bannerNext;
+
+                     $('.kapHeaderSlider:nth-child(1)').fadeIn(800);
+
+                     setInterval(function () {
+                            if (bannerTo > 2) {
+                                   bannerTo = 1;
+                                   bannerPrev = bannerTo - 1;
+                                   bannerNext = bannerTo + 1;
+                                   $('.kapHeaderSlider:nth-child(' + bannerTo + ')').fadeIn(800);
+                                   $('.kapHeaderSlider:nth-child(' + bannerPrev + ')').fadeOut(800);
+                                   $('.kapHeaderSlider:nth-child(3)').fadeOut(800);
+                            } else {
+                                   bannerTo++;
+                                   bannerPrev = bannerTo - 1;
+                                   bannerNext = bannerTo + 1;
+                                   $('.kapHeaderSlider:nth-child(' + bannerTo + ')').fadeIn(800);
+                                   $('.kapHeaderSlider:nth-child(' + bannerPrev + ')').fadeOut(800);
+                                   $('.kapHeaderSlider:nth-child(' + bannerNext + ')').fadeOut(800);
+                            }
+                     }, 8000);
+              });
+       </script>
+
+       <script>
+              $(function () {
+
+                     var today = new Date();
+                     var firstDate = new Date(today.getFullYear(), today.getMonth() + 1, today.getDate());
+                     var oneDay = 24 * 60 * 60 * 1000;
+
+                     $('.campaigns-list-con').each(function () {
+                            var $bar_width = 0;
+
+                            var $curr_amt = $(this).find('.curr-amount').val();
+                            var $total_amt = $(this).find('.total-amount').val();
+
+                            var $bar_width = ($curr_amt / $total_amt) * 100;
+
+                            if ($bar_width > 100)
+                                   $bar_width = 100;
+
+                            $(this).find('.campaigns-bar-inner').animate({
+                                   'width': $bar_width + '%'
+                            }, 500);
+
+                     });
+
+
+              });
+       </script>
+
+       <script type="text/javascript">
+              $(function () {
+
+                     var $win = $(window);
+                     var $doc = $(document);
+                     var $stat = 0;
+                     var $doc = $(document);
+                     var $rwd_shown = false;
+                     $doc.on('tap click', '#rwd-menu', function () {
+
+                            if (!$rwd_shown) {
+
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(0).fadeOut(100);
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(1).addClass('rwd-cross-1');
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(2).addClass('rwd-cross-2');
+                                   $('#menu').addClass('menu-rwd-show');
+                                   $rwd_shown = true;
+                            } else {
+
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(0).fadeIn(100);
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(1).removeClass('rwd-cross-1');
+                                   $('#rwd-menu-inner').children('.rwd-menu-each').eq(2).removeClass('rwd-cross-2');
+                                   $('#menu').removeClass('menu-rwd-show');
+                                   $rwd_shown = false;
+                            }
+                     });
+
+              });
+       </script>
+       <script type="text/javascript">
+              function logReg() {
+                     $('#lightbox').fadeOut();
+                     $('#reg-lightbox').fadeIn();
+              }
+              function forgotForm() {
+                     window.location.href = 'member/forgot-password';
+              }
+       </script>
+
+       <script type="text/javascript">
+              $(document).ready(function () {
+                     $('#close-box').click(function () {
+                            $('#lightbox').fadeOut(800);
+                     });
+              });
+       </script>
+
+       <script type="text/javascript">
+              $(document).ready(function () {
+                     $('#image-popup').click(function () {
+                            $('#image-popup-wadah').fadeIn(800);
+                     });
+
+                     $('#close-popup').click(function () {
+                            $('#image-popup-wadah').fadeOut(800);
+                     });
+
+                     $('#image-popup-s').click(function () {
+                            $('#image-popup-wadah-s').fadeIn(800);
+                     });
+
+                     $('#close-popup-s').click(function () {
+                            $('#image-popup-wadah-s').fadeOut(800);
+                     });
+              });
+              $(document).ready(function () {
+                     $('#dropContent1').click(function () {
+                            $('#dropContent1').hide();
+                            $('#dropContent2').show();
+                            $('#dropItem').slideDown();
+                     });
+
+                     $('#dropContent2').click(function () {
+                            $('#dropContent2').hide();
+                            $('#dropContent1').show();
+                            $('#dropItem').slideUp();
+                     });
+
+                     $('.HIYDropMenuItem > li').click(function () {
+                            $('#dropContent1').hide();
+                            $('#dropContent2').show();
+                            $('#dropItem').slideUp();
+                     });
+              });
+
+              $(document).ready(function () {
+                     $('a[href^="how-it-works#"]').on('click', function (e) {
+                            e.preventDefault();
+
+                            var target = this.hash,
+                                    $target = $(target);
+
+                            $('html, body').stop(true, true).animate({
+                                   'scrollTop': $target.offset().top - 90
+                            }, 900, 'swing');
+                     });
+              });
+
+
+
+              /* start watch video */
+              $(document).ready(function () {
+                     $('#VWButton').click(function () {
+                            $('.watchVideo').fadeIn(800);
+                     });
+
+                     $('.VWClose').click(function () {
+                            $('.watchVideo').fadeOut(800);
+                     });
+              });
+              /* end watch video */
+
+
+
+              /* start new header */
+              $(document).ready(function () {
+                     $('#newOpen').click(function () {
+                            $('#newOpen').hide();
+                            $('#newClose').show();
+                            $('.newMenu').slideDown();
+                     });
+
+                     $('#newClose').click(function () {
+                            $('#newClose').hide();
+                            $('#newOpen').show();
+                            $('.newMenu').slideUp();
+                     });
+
+                     $('.newMenu').mouseup(function () {
+                            return false;
+                     });
+                     $(document).mouseup(function () {
+                            $('.newMenu').slideUp();
+                     });
+              });
+              /* end new header */
+
+
+
+              /* start contact us */
+              $(document).ready(function () {
+                     $(window).load(function () {
+                            $('.contactWrap').fadeIn(200);
+                            $('.contactClose').click(function () {
+                                   $('.contactWrap').fadeOut(200);
+                            });
+                     });
+              });
+              /* end contact us */
+
+              //start menu slide
+              $(document).ready(function () {
+                     $('#menu_slide').click(function () {
+                            var $this = $(this);
+                            var $target = $this.attr('class');
+
+                            if ($target == 'plus') {
+                                   $('#menu_slide').attr('class', 'minus').text('-');
+                            }
+                            if ($target == 'minus') {
+                                   $('#menu_slide').attr('class', 'plus').text('+');
+                            }
+
+                            $('.howUl, .howUlFaq').slideToggle();
+                     });
+              });
+                       $(document).ready(function () {
+                              $("label").tooltip({
+                                   'selector': '',
+                                   'placement': 'top',
+                                   'container':'body'
+                              });
+                            });
+
+                            $('.auto-tooltip').tooltip();
+              //end menu slide
+       </script>
+
+          <!-- <script>
+  (function (w,i,d,g,e,t,s) {w[d] = w[d]||[];t= i.createElement(g);
+    t.async=1;t.src=e;s=i.getElementsByTagName(g)[0];s.parentNode.insertBefore(t, s);
+  })(window, document, '_gscq','script','//widgets.getsitecontrol.com/119013/script.js');
+</script> -->
+
+
+<!--Start of Tawk.to Script-->
+<link rel="stylesheet" href="/assets/css/kp-custom.css" />
+<script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/5dca7886d96992700fc7044a/default';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  })();
+</script>
+<!--End of Tawk.to Script-->
+
+</body>
+</html>

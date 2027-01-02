@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb" dir="ltr">
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+                                <!-- head -->
+                <base href="https://www.kredible.co.id/tentang-kami/tentang-kami-2" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="description" content="Kredible adalah layanan Peer-to Peer lending di Indonesia. Ajukan kebutuhan pinjaman usaha Anda dan pinjamkan uang anda ke usaha berpotensial" />
+	<meta name="generator" content="Joomla! - Open Source Content Management" />
+	<title>Tentang Kredible</title>
+	<link href="/images/kredible_logo_only.png" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="https://www.kredible.co.id/component/search/?Itemid=967&amp;format=opensearch" rel="search" title="Search Kredible" type="application/opensearchdescription+xml" />
+	<link href="/components/com_sppagebuilder/assets/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/animate.min.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/sppagebuilder.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/sppagecontainer.css" rel="stylesheet" type="text/css" />
+	<link href="/media/com_rsform/css/front.css?58e43366709aebd95859771d1166f787" rel="stylesheet" type="text/css" />
+	<link href="/media/com_rsform/css/frameworks/responsive/responsive.css?58e43366709aebd95859771d1166f787" rel="stylesheet" type="text/css" />
+	<link href="/media/com_rstbox/css/engagebox.css?v=3.4.8" rel="stylesheet" type="text/css" />
+	<link href="//fonts.googleapis.com/css?family=Ubuntu:300,300italic,regular,italic,500,500italic,700,700italic&amp;subset=latin-ext" rel="stylesheet" type="text/css" />
+	<link href="//fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,regular,italic,700,700italic,900,900italic&amp;subset=latin-ext" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/legacy.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/template.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/presets/preset1.css" rel="stylesheet" type="text/css" class="preset" />
+	<link href="/templates/shaper_finance/css/template_kredible.css" rel="stylesheet" type="text/css" />
+	<link href="/plugins/system/helix3/assets/css/pagebuilder.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/shaper_finance/css/frontend-edit.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/magnific-popup.css" rel="stylesheet" type="text/css" />
+	<style type="text/css">
+.sp-page-builder .page-content #section-id-1513834629473{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;background-color:#ffffff;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1513834629473{padding-top:20px;padding-right:0px;padding-bottom:20px;padding-left:0px;} }#column-id-1513834629472{box-shadow:0 0 0 0 #fff;}#sppb-addon-1513834834055 {padding:20px 70px 70px 70px;}#sppb-addon-1513834834055 .sppb-addon-title {margin-top:20px;margin-bottom:20px;font-weight:400;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1513834834055 {padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;}}.sp-page-builder .page-content #section-id-1573797588860{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;background-color:#f1f2f2;}#column-id-1573797588859{box-shadow:0 0 0 0 #fff;}#sppb-addon-wrapper-1573797588863 {margin:0px 0px 30px 0px;}#sppb-addon-1573797588863 {box-shadow:0 0 0 0 #ffffff;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-wrapper-1573797588863 {margin-top:0px;margin-right:0px;margin-bottom:20px;margin-left:0px;}}@media (max-width:767px) {#sppb-addon-wrapper-1573797588863 {margin-top:0px;margin-right:0px;margin-bottom:10px;margin-left:0px;}}#sppb-addon-1573797588863 h2.sppb-addon-title {margin:0px 0px 0 0px; text-transform:none; padding:0px 0px 0px 0px; }#sppb-addon-wrapper-1573797588866 {margin:50px 50px 50px 50px;}@media (max-width:767px) {#sppb-addon-wrapper-1573797588866 {margin-top:20px;margin-right:20px;margin-bottom:20px;margin-left:20px;}}#sppb-addon-wrapper-1573797588871 {margin:0px 0px 30px 0px;}#sppb-addon-1573797588871 {box-shadow:0 0 0 0 #ffffff;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-wrapper-1573797588871 {margin-top:0px;margin-right:0px;margin-bottom:20px;margin-left:0px;}}@media (max-width:767px) {#sppb-addon-wrapper-1573797588871 {margin-top:0px;margin-right:0px;margin-bottom:10px;margin-left:0px;}}#sppb-addon-1573797588871 h2.sppb-addon-title {margin:0px 0px 0 0px; text-transform:none; padding:0px 0px 0px 0px; }.sp-page-builder .page-content #section-id-1513836578233{padding-top:50px;padding-right:0px;padding-bottom:30px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;background-color:#ffffff;}@media (min-width:768px) and (max-width:991px) { .sp-page-builder .page-content #section-id-1513836578233{padding-top:30px;padding-right:0px;padding-bottom:30px;padding-left:0px;} }@media (max-width:767px) { .sp-page-builder .page-content #section-id-1513836578233{padding-top:30px;padding-right:0px;padding-bottom:30px;padding-left:0px;} }#column-id-1513836577521{box-shadow:0 0 0 0 #fff;}#sppb-addon-wrapper-1573797588883 {margin:0px 0px 0px 0px;}#sppb-addon-1573797588883 {box-shadow:0 0 0 0 #ffffff;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-wrapper-1573797588883 {margin-top:0px;margin-right:0px;margin-bottom:20px;margin-left:0px;}}@media (max-width:767px) {#sppb-addon-wrapper-1573797588883 {margin-top:0px;margin-right:0px;margin-bottom:10px;margin-left:0px;}}#sppb-addon-1573797588883 h2.sppb-addon-title {margin:0px 0px 30px 0px; text-transform:none; padding:0px 0px 0px 0px; }#sppb-addon-wrapper-1582212210866 {margin:0px 0px 0px 0px;}#sppb-addon-1582212210866 {box-shadow:0 0 0 0 #ffffff;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-wrapper-1582212210866 {margin-top:0px;margin-right:0px;margin-bottom:20px;margin-left:0px;}}@media (max-width:767px) {#sppb-addon-wrapper-1582212210866 {margin-top:0px;margin-right:0px;margin-bottom:10px;margin-left:0px;}}
+		#rstbox_1 .rstbox-close:hover {
+			color: rgba(128, 128, 128, 1) !important;
+		}	
+	body{font-family:Ubuntu, sans-serif; font-size:16px; font-weight:300; }h1{font-family:Ubuntu, sans-serif; font-size:72px; font-weight:300; }h2{font-family:Ubuntu, sans-serif; font-size:36px; font-weight:300; }h4{font-family:Lato, sans-serif; font-size:16px; font-weight:normal; }h5{font-family:Lato, sans-serif; font-size:14px; font-weight:normal; }h6{font-family:Lato, sans-serif; font-size:12px; font-weight:normal; }#sp-top-bar{ background-color:#97c11d;color:#283b59; }#sp-logo-wrapper{ color:#ffffff; }#sp-logo2{ background-color:#ffffff; }#sp-after-header2-no-fluid-width{ background-color:#ffffff; }#sp-main-body{ background-color:#ffffff; }#sp-top-bar-kredible{ background-color:#97c11d; }
+	</style>
+	<script type="application/json" class="joomla-script-options new">{"csrf.token":"1f4717f63c3c9266a7310249fc58bc5d","system.paths":{"root":"","base":""}}</script>
+	<script src="/media/jui/js/jquery.min.js?58e43366709aebd95859771d1166f787" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-noconflict.js?58e43366709aebd95859771d1166f787" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js?58e43366709aebd95859771d1166f787" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/jquery.parallax.js" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/sppagebuilder.js" type="text/javascript"></script>
+	<script src="/media/com_rsform/js/script.js?58e43366709aebd95859771d1166f787" type="text/javascript"></script>
+	<script src="/media/com_rstbox/js/velocity.js?v=3.4.8" type="text/javascript"></script>
+	<script src="/media/com_rstbox/js/velocity.ui.js?v=3.4.8" type="text/javascript"></script>
+	<script src="/media/com_rstbox/js/engagebox.js?v=3.4.8" type="text/javascript"></script>
+	<script src="/templates/shaper_finance/js/bootstrap.min.js" type="text/javascript"></script>
+	<script src="/templates/shaper_finance/js/jquery.sticky.js" type="text/javascript"></script>
+	<script src="/templates/shaper_finance/js/main.js" type="text/javascript"></script>
+	<script src="/templates/shaper_finance/js/frontend-edit.js" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/jquery.magnific-popup.min.js" type="text/javascript"></script>
+	<script src="/media/system/js/core.js?58e43366709aebd95859771d1166f787" type="text/javascript"></script>
+	<script type="text/javascript">
+;(function ($) {
+	$.ajaxSetup({
+		headers: {
+			'X-CSRF-Token': Joomla.getOptions('csrf.token')
+		}
+	});
+})(jQuery);RSFormPro.Translations.add(14, "KTP", "VALIDATIONMESSAGE", "Please upload KTP");RSFormPro.Translations.add(14, "KTP", "COM_RSFORM_FILE_EXCEEDS_LIMIT", "Selected file %1$s exceeds maximum allowed size of %2$s kb.");RSFormPro.Translations.add(14, "KTP", "COM_RSFORM_FILE_EXTENSION_NOT_ALLOWED", "Selected file %s extension is not allowed.");RSFormPro.Translations.add(14, "KTP", "COM_RSFORM_MINFILES_REQUIRED", "This field requires at least %d files to be uploaded.");RSFormPro.Translations.add(14, "KTP", "COM_RSFORM_MAXFILES_REQUIRED", "You have added too many files - this field allows a maximum of %d files to be uploaded.");RSFormProUtils.addEvent(window, 'load', function(){
+    RSFormPro.Ajax.overrideSubmit(14, {"parent":"","field":"rsform-error"}, false);
+});
+var sp_preloader = '0';
+
+var sp_gotop = '0';
+
+var sp_offanimation = 'default';
+
+	</script>
+	<meta property="og:title" content="Tentang Kredible" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://www.kredible.co.id/tentang-kami/tentang-kami-2" />
+	<meta property="og:site_name" content="Kredible" />
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:site" content="Kredible" />
+
+                				
+                </head>
+                <body class="site com-sppagebuilder view-page no-layout no-task itemid-967 en-gb ltr  sticky-header layout-fluid off-canvas-menu-init">
+
+                    <div class="body-wrapper">
+                        <div class="body-innerwrapper">
+                            <section id="sp-top-bar" class=" hidden-xs hidden-sm hidden-md"><div class="container"><div class="row"><div id="sp-top1" class="col-xs-12 col-sm-6 col-md-6"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="110">
+	<div class="page-content">
+		<div id="section-id-1513327430674" class="sppb-section" ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1513327430673"><div id="column-id-1513327430673" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1513327430677" class="sppb-addon-wrapper"><div id="sppb-addon-1513327430677" class="clearfix "     ><div class="sppb-addon sppb-addon-feature sppb-text-left "><div class="sppb-addon-content sppb-text-left"><div class="sppb-media"><div class="pull-left"><div class="sppb-icon"><span class="sppb-icon-container" aria-label=""><i class="fa fa-train" aria-hidden="true"></i></span></div></div><div class="sppb-media-body"><div class="sppb-media-content"><div class="sppb-addon-text"><strong>ADA PERTANYAAN?</strong> <a href="/index.php/contact-us">CLICK HERE</a></div></div></div></div></div></div><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1513327430677 {}}@media (max-width: 767px) {#sppb-addon-1513327430677 {}}</style><style type="text/css">#sppb-addon-1513327430677 .sppb-addon-text {font-size: 12px;}#sppb-addon-1513327430677 .sppb-icon .sppb-icon-container {box-shadow: ;display:inline-block;text-align:center;padding: 0 0 0 0;border-width:0px;}#sppb-addon-1513327430677 .sppb-icon .sppb-icon-container > i {font-size:12px;width:12px;height:12px;line-height:12px;}@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1513327430677 .sppb-media .sppb-media-body {width: auto;}}@media (max-width: 767px) {#sppb-addon-1513327430677 .sppb-media .sppb-media-body {width: auto;}}#sppb-addon-1513327430677{transition:.3s;}#sppb-addon-1513327430677:hover{box-shadow: ;}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576681283876{padding-top:15px;padding-right:0px;padding-bottom:15px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.sp-page-builder .page-content #section-id-1577112713959{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112713975{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1577112172490{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112172502{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576766874571{padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;background-color:#fff;}#column-id-1576766874570{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1513327430674{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1513327430673{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div><div id="sp-top2" class="col-xs-12 col-sm-6 col-md-6"><div class="sp-column "><ul class="social-icons"><li><a target="_blank" href="http://www.facebook.com/joomshaper"><i class="fa fa-facebook"></i></a></li><li><a target="_blank" href="http://twitter.com/joomshaper"><i class="fa fa-twitter"></i></a></li><li><a target="_blank" href="#"><i class="fa fa-instagram"></i></a></li></ul></div></div></div></div></section><section id="sp-logo-wrapper" class="kredible-main-menu-box"><div class="container"><div class="row"><div id="sp-logo" class="col-sm-6 col-md-2"><div class="sp-column "><div class="logo"><a href="/"><img class="sp-default-logo" src="/images/kredible_logo.png" alt="Kredible"></a></div></div></div><div id="sp-menu" class="col-sm-6 col-md-8"><div class="sp-column ">			<div class='sp-megamenu-wrapper'>
+				<a id="offcanvas-toggler" class="visible-sm visible-xs" href="#"><i class="fa fa-bars"></i></a>
+				<ul class="sp-megamenu-parent menu-slide-down hidden-sm hidden-xs"><li class="sp-menu-item"></li><li class="sp-menu-item"><a  href="/pendanaan"  >Pendanaan</a></li><li class="sp-menu-item sp-has-child"><a  href="/pinjaman/pinjaman-modal-kerja-umkm"  >Pinjaman</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a  href="/pinjaman/pinjaman-modal-kerja-umkm"  >Pinjaman Modal Kerja UMKM</a></li><li class="sp-menu-item"><a  href="/pinjaman/refinancing-mobil"  >Refinancing Mobil</a></li></ul></div></div></li><li class="sp-menu-item"><a  href="/faq"  >FAQ</a></li><li class="sp-menu-item sp-has-child"><a  href="/cara-kerja/cara-kerja"  >Cara Kerja</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a  href="/cara-kerja/cara-kerja"  >Cara Kerja</a></li><li class="sp-menu-item"><a  href="/cara-kerja/layanan-kredible-care"  >Layanan Kredible Care</a></li><li class="sp-menu-item"><a  href="/cara-kerja/karir"  >Karir</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child active"><a  href="/tentang-kami/tentang-kami-2"  >Tentang Kami</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item current-item active"><a  href="/tentang-kami/tentang-kami-2"  >Tentang Kredible</a></li><li class="sp-menu-item"><a  href="/tentang-kami/tim-kredible"  >Tim Kredible</a></li><li class="sp-menu-item"><a  href="/tentang-kami/hubungi-kami"  >Hubungi Kami</a></li><li class="sp-menu-item"><a  href="/tentang-kami/blog"  >Blog</a></li></ul></div></div></li><li class="sp-menu-item"><a  href="https://lender.kredible.co.id/signIn" rel="noopener noreferrer" target="_blank" >Masuk</a></li></ul>			</div>
+		</div></div><div id="sp-logo-header-right" class="col-sm-2 col-md-2 hidden-sm hidden-xs"><div class="sp-column tkb90"><div class="sp-module "><div class="sp-module-content"><div class="tkb90">
+	TKB90: <span id="kredible-index-npl"></span>
+</div>
+<script type="text/javascript">
+jQuery( document ).ready(function() {
+
+    function annotize(numString) {
+        if (String(numString).length <= 9 && String(numString).length >= 7) {
+            return abbreviate(parseInt(numString), 0, false, false)
+        } else {
+            return abbreviate(parseInt(numString), 3, false, false)
+        }
+    }
+
+    function annotate(number, maxPlaces, forcePlaces, abbr) {
+        // set places to false to not round
+        var rounded = 0
+        switch(abbr) {
+            case 'T':
+                rounded = number / 1e12
+                break
+            case 'M':
+                rounded = number / 1e9
+                break
+            case 'Jt':
+                rounded = number / 1e6
+                break
+            case 'Rb':
+                rounded = number / 1e3
+                break
+            case '':
+                rounded = number
+                break
+        }
+        if(maxPlaces !== false) {
+            var test = new RegExp('\\.\\d{' + (maxPlaces + 1) + ',}$')
+            if(test.test(('' + rounded))) {
+                rounded = rounded.toFixed(maxPlaces)
+            }
+        }
+        if(forcePlaces !== false) {
+            rounded = Number(rounded).toFixed(forcePlaces)
+        }
+        return "Rp <b>" + rounded + "</b> " + abbr
+    }
+
+    function abbreviate(number, maxPlaces, forcePlaces, forceLetter) {
+        number = Number(number)
+        forceLetter = forceLetter || false
+        if(forceLetter !== false) {
+            return annotate(number, maxPlaces, forcePlaces, forceLetter)
+        }
+        var abbr
+        if(number >= 1e12) {
+            abbr = 'T'
+        }
+        else if(number >= 1e9) {
+            abbr = 'M'
+        }
+        else if(number >= 1e6) {
+            abbr = 'Jt'
+        }
+        else if(number >= 1e3) {
+            abbr = 'Rb'
+        }
+        else {
+            abbr = ''
+        }
+        return annotate(number, maxPlaces, forcePlaces, abbr)
+    }
+
+    function getFormatedDate() {
+        var date = new Date;
+        var day = date.getDay();
+        var month = date.getMonth();
+        var year = date.getFullYear();
+
+        var months = {
+          0: 'Jan',
+          1: 'Feb',
+          2: 'Mar',
+          3: 'Apr',
+          4: 'May',
+          5: 'Jun',
+          6: 'Jul',
+          7: 'Aug',
+          8: 'Sep',
+          9: 'Oct',
+          10: 'Nov',
+          11: 'Dec'
+        }
+
+        return day + " " + months[month] + " " + year;
+    }
+
+    jQuery.get("https://my.lifeincube.com:8443/kredible/api/v1/npl_index", function( data ) {
+        var total_delayed_installment_balance = data.data.total_delayed_installment_balance;
+        var total_active_installment_balance = data.data.total_active_installment_balance;
+        var tkb90 = (1-(total_delayed_installment_balance / total_active_installment_balance)) * 100;
+        jQuery("#kredible-index-npl").text(tkb90.toFixed(2)).append("%");
+        jQuery(".kredible-index-npl").text(tkb90.toFixed(2)).append("%");
+
+        jQuery(".kredible-index-npl-total-active-installment-balance").html(annotize(total_active_installment_balance));
+        jQuery(".kredible-index-npl-total-delayed-installment-balance").html(annotize(total_delayed_installment_balance));
+        jQuery(".kredible-index-npl-date").text("Per " + getFormatedDate());
+
+    });
+
+});
+
+</script>
+</div></div></div></div></div></div></section><section id="sp-logo2"><div class="container"><div class="row"><div id="sp-logo-akreditasi" class="col-sm-12 col-md-12"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="144">
+	<div class="page-content">
+		<div id="section-id-1576766874571" class="sppb-section top-logo-header-akreditasi" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1576766874570"><div id="column-id-1576766874570" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1576766874575" class="sppb-addon-wrapper"><div id="sppb-addon-1576766874575" class="clearfix "     ><div class="sppb-addon sppb-addon-single-image sppb-text-center "><div class="sppb-addon-content"><div class="sppb-addon-single-image-container"><img class="sppb-img-responsive" src="/images/kredible/akreditasi-top-logo.png" alt="Image" title=""></div></div></div><style type="text/css">#sppb-addon-wrapper-1576766874575 {
+margin:0px 0px 0 0px;}
+#sppb-addon-1576766874575 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576766874575 {}#sppb-addon-wrapper-1576766874575 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576766874575 {}#sppb-addon-wrapper-1576766874575 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">#sppb-addon-1576766874575 img{}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576681283876{padding-top:15px;padding-right:0px;padding-bottom:15px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.sp-page-builder .page-content #section-id-1577112713959{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112713975{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1577112172490{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112172502{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576766874571{padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;background-color:#fff;}#column-id-1576766874570{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div></div></div></section><header id="sp-header"><div class="container"><div class="row"><div id="sp-logo" class="col-sm-2 col-md-2"><div class="sp-column logo-img-sticky"><div class="logo"><a href="/"><img class="sp-default-logo" src="/images/kredible_logo.png" alt="Kredible"></a></div></div></div><div id="sp-menu" class="col-xs-2 col-sm-1 col-md-9"><div class="sp-column ">			<div class='sp-megamenu-wrapper'>
+				<a id="offcanvas-toggler" class="visible-sm visible-xs" href="#"><i class="fa fa-bars"></i></a>
+				<ul class="sp-megamenu-parent menu-slide-down hidden-sm hidden-xs"><li class="sp-menu-item"></li><li class="sp-menu-item"><a  href="/pendanaan"  >Pendanaan</a></li><li class="sp-menu-item sp-has-child"><a  href="/pinjaman/pinjaman-modal-kerja-umkm"  >Pinjaman</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a  href="/pinjaman/pinjaman-modal-kerja-umkm"  >Pinjaman Modal Kerja UMKM</a></li><li class="sp-menu-item"><a  href="/pinjaman/refinancing-mobil"  >Refinancing Mobil</a></li></ul></div></div></li><li class="sp-menu-item"><a  href="/faq"  >FAQ</a></li><li class="sp-menu-item sp-has-child"><a  href="/cara-kerja/cara-kerja"  >Cara Kerja</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a  href="/cara-kerja/cara-kerja"  >Cara Kerja</a></li><li class="sp-menu-item"><a  href="/cara-kerja/layanan-kredible-care"  >Layanan Kredible Care</a></li><li class="sp-menu-item"><a  href="/cara-kerja/karir"  >Karir</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child active"><a  href="/tentang-kami/tentang-kami-2"  >Tentang Kami</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 240px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item current-item active"><a  href="/tentang-kami/tentang-kami-2"  >Tentang Kredible</a></li><li class="sp-menu-item"><a  href="/tentang-kami/tim-kredible"  >Tim Kredible</a></li><li class="sp-menu-item"><a  href="/tentang-kami/hubungi-kami"  >Hubungi Kami</a></li><li class="sp-menu-item"><a  href="/tentang-kami/blog"  >Blog</a></li></ul></div></div></li><li class="sp-menu-item"><a  href="https://lender.kredible.co.id/signIn" rel="noopener noreferrer" target="_blank" >Masuk</a></li></ul>			</div>
+		</div></div><div id="sp-search" class="col-xs-10 col-sm-11 col-md-1 hidden-md hidden-lg hidden-sm hidden-xs"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="search">
+	<form action="/tentang-kami/tentang-kami-2" method="post">
+		<input name="searchword" id="mod-search-searchword" maxlength="200"  class="inputbox search-query" type="text" size="20" placeholder="Search ..." />		<input type="hidden" name="task" value="search" />
+		<input type="hidden" name="option" value="com_search" />
+		<input type="hidden" name="Itemid" value="967" />
+	</form>
+</div>
+</div></div></div></div></div></div></header><section id="sp-after-header-fluid-width"><div class="row"><div id="sp-after-header" class="col-sm-12 col-md-12"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="148">
+	<div class="page-content">
+		<div id="section-id-1577112172490" class="sppb-section" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1577112172502"><div id="column-id-1577112172502" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1577112172503" class="sppb-addon-wrapper"><div id="sppb-addon-1577112172503" class="clearfix "     ><div class="sppb-addon sppb-addon-single-image sppb-text-center "><div class="sppb-addon-content"><div class="sppb-addon-single-image-container"><img class="sppb-img-responsive" src="/images/banners/sub-banner1.jpg" alt="Image" title=""></div></div></div><style type="text/css">#sppb-addon-wrapper-1577112172503 {
+margin:0px 0px 0px 0px;}
+#sppb-addon-1577112172503 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1577112172503 {}#sppb-addon-wrapper-1577112172503 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1577112172503 {}#sppb-addon-wrapper-1577112172503 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">#sppb-addon-1577112172503 img{}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576681283876{padding-top:15px;padding-right:0px;padding-bottom:15px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.sp-page-builder .page-content #section-id-1577112713959{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112713975{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1577112172490{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112172502{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div></div></section><section id="sp-after-header2-no-fluid-width"><div class="container"><div class="row"><div id="sp-after-header2" class="col-sm-12 col-md-12"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="149">
+	<div class="page-content">
+		<div id="section-id-1577112713959" class="sppb-section" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1577112713975"><div id="column-id-1577112713975" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1577112713976" class="sppb-addon-wrapper"><div id="sppb-addon-1577112713976" class="clearfix "     ><div class="sppb-addon sppb-addon-module menu-tentang-kami"><div class="sppb-addon-content"><div class="sp-module "><div class="sp-module-content"><ul class="nav menu">
+<li class="item-967  current active"><a href="/tentang-kami/tentang-kami-2" > Tentang Kredible</a></li><li class="item-968"><a href="/tentang-kami/tim-kredible" > Tim Kredible</a></li><li class="item-975"><a href="/tentang-kami/hubungi-kami" > Hubungi Kami</a></li><li class="item-934"><a href="/tentang-kami/blog" > Blog</a></li></ul>
+</div></div></div></div><style type="text/css">#sppb-addon-wrapper-1577112713976 {
+margin:0px 0px 0 0px;}
+#sppb-addon-1577112713976 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1577112713976 {}#sppb-addon-wrapper-1577112713976 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1577112713976 {}#sppb-addon-wrapper-1577112713976 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576681283876{padding-top:15px;padding-right:0px;padding-bottom:15px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.sp-page-builder .page-content #section-id-1577112713959{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1577112713975{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div></div></div></section><section id="sp-main-body"><div class="row"><div id="sp-component" class="col-sm-12 col-md-12"><div class="sp-column "><div id="system-message-container">
+	</div>
+
+<div id="sp-page-builder" class="sp-page-builder  page-4">
+
+	
+	<div class="page-content">
+				<section id="section-id-1513834629473" class="sppb-section apa-itu-kredible-info" ><div class="sppb-row-overlay"></div><div class="sppb-row-container"><div class="sppb-row"><div class="sppb-col-md-12 sppb-col-sm-12 sppb-col-xs-12" id="column-wrap-id-1513834629472"><div id="column-id-1513834629472" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1513834834055" class="sppb-addon-wrapper"><div id="sppb-addon-1513834834055" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-center "><h3 class="sppb-addon-title">Apa itu <span>Kredible</span>?</h3><div class="sppb-addon-content">Kredible adalah Perusahaan Finansial Teknologi yang telah terdaftar dan diawasi oleh Otoritas Jasa Keuangan sejak April 2019 yang bergerak di bidang Peer to Peer Lending yang menghubungkan Pendana dan Peminjam dalam sebuah platform digital untuk mengembangkan Usahanya. Bersama CEO Kami Mr. Vincent Tandanu Kredible bertekad untuk membantu perekonomian di Indonesia serta mengedepankan aspek finansial bagi para UMKM (Usaha Mikro Kecil dan Menengah) yang ada di Indonesia.</div></div></div></div></div></div></div></div></div></section><section id="section-id-1573797588860" class="sppb-section visi-misi-box" ><div class="sppb-row-container"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1573797588859"><div id="column-id-1573797588859" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573797588863" class="sppb-addon-wrapper"><div id="sppb-addon-1573797588863" class="clearfix "     ><div class="sppb-addon sppb-addon-header sppb-text-center"><h2 class="sppb-addon-title">VISI</h2></div></div></div><div id="sppb-addon-wrapper-1573797588866" class="sppb-addon-wrapper"><div id="sppb-addon-1573797588866" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-center "><div class="sppb-addon-content">“Menjadi salah satu perusahaan penyedia jasa keuangan terbaik di Indonesia, serta mitra terpercaya<br />dalam penyediaan layanan solusi keuangan yang inovatif bagi masyarakat.”</div></div></div></div><div id="sppb-addon-wrapper-1573797588871" class="sppb-addon-wrapper"><div id="sppb-addon-1573797588871" class="clearfix "     ><div class="sppb-addon sppb-addon-header sppb-text-center"><h2 class="sppb-addon-title">MISI</h2></div></div></div><div id="sppb-addon-wrapper-1573797588874" class="sppb-addon-wrapper"><div id="sppb-addon-1573797588874" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-center "><div class="sppb-addon-content">Untuk dapat mencapai visi tersebut, maka Kredible memiliki beberapa misi untuk dilakukan. Diantaranya:<br /><br />1.<br />Menciptakan hubungan jangka panjang yang saling menguntungkan antara penerima pinjaman,<br />penyelenggara dan pemberi pinjaman.<br /><br />2.<br />Melakukan program edukasi kepada masyarakat terkait dengan perkembangan Fintech di Indonesia<br />demi meningkatkan literasi dan inklusi keuangan.<br /><br />3.<br />Menyediakan berbagai produk dan jasa keuangan yang inovatif,bersaing serta memiliki nilai tambah<br />bagi masyarakat.<br /><br />4.<br />Mengembangkan sistem dan teknologi terkini dan terhandal.<br /><br />5.<br />Menciptakan lingkungan kerja yang baik bagi karyawan, serta mengembangkan potensi karyawan.<br /><br />6.<br />Menjalankan bisnis sesuai dengan aturan yang berlaku.</div></div></div></div></div></div></div></div></div></section><section id="section-id-1513836578233" class="sppb-section partner-box" ><div class="sppb-row-container"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1513836577521"><div id="column-id-1513836577521" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573797588883" class="sppb-addon-wrapper"><div id="sppb-addon-1573797588883" class="clearfix "     ><div class="sppb-addon sppb-addon-header sppb-text-center"><h2 class="sppb-addon-title">Partner</h2></div></div></div><div id="sppb-addon-wrapper-1582212210866" class="sppb-addon-wrapper"><div id="sppb-addon-1582212210866" class="clearfix "     ><div class="sppb-addon sppb-addon-clients sppb-text-center partner-kami"><div class="sppb-addon-content"><div class="sppb-row"><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image.png" alt="Client 1"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-1.png" alt="Client 2"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-2.png" alt="Client 3"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-3.png" alt="Client 4"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-4.png" alt="Client 5"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-5.png" alt="Client 6"></div><div class="sppb-col-sm-3"><img class="sppb-img-responsive" src="/images/kredible/partner-kami/Image-6.png" alt="Buana Finance"></div></div></div></div></div></div></div></div></div></div></div></section>			</div>
+</div>
+</div></div></div></section><section id="sp-top-bar-kredible"><div class="container"><div class="row"><div id="sp-topbar-kredible" class="col-sm-12 col-md-12"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="142">
+	<div class="page-content">
+		<div id="section-id-1576681283876" class="sppb-section topbar-kredible-homepage-box" ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-9 sppb-col-sm-5" id="column-wrap-id-1576681283902"><div id="column-id-1576681283902" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1576681283903" class="sppb-addon-wrapper"><div id="sppb-addon-1576681283903" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block  text3"><div class="sppb-addon-content">Dapatkan komisi untuk setiap pemberian pinjaman dan pinjaman anggota yang Anda refer. Pelajari lebih lanjut</div></div><style type="text/css">#sppb-addon-wrapper-1576681283903 {
+margin:0px 0px 0 0px;}
+#sppb-addon-1576681283903 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576681283903 {}#sppb-addon-wrapper-1576681283903 {margin-top: 0px;margin-right: 0px;margin-bottom: 0px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576681283903 {}#sppb-addon-wrapper-1576681283903 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div><div class="sppb-col-md-3 sppb-col-sm-3" id="column-wrap-id-1576682205508"><div id="column-id-1576682205508" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1576681283905" class="sppb-addon-wrapper"><div id="sppb-addon-1576681283905" class="clearfix "     ><div class="sppb-addon sppb-addon-button-group sppb-text-center"><div class="sppb-addon-content"><a href="#daftar-sebagai-referral-form-out" id="btn-1576681283905" class="sppb-btn  sppb-btn-primary sppb-btn-rounded sppb-btn-flat">Daftar sebagai <span>Referral</span></a></div></div><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576681283905 {}#sppb-addon-wrapper-1576681283905 {margin-top: 0px;margin-right: 0px;margin-bottom: 0px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576681283905 {}#sppb-addon-wrapper-1576681283905 {margin-top: 0px;margin-right: 0px;margin-bottom: 0px;margin-left: 0px;}}</style><style type="text/css">#sppb-addon-1576681283905 .sppb-addon-content {margin: -5px;}#sppb-addon-1576681283905 .sppb-addon-content .sppb-btn {margin: 5px;}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576681283876{padding-top:15px;padding-right:0px;padding-bottom:15px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}</style>	</div>
+</div>
+</div></div></div></div></div></div></section><footer id="sp-footer"><div class="container"><div class="row"><div id="sp-footer-body" class="col-sm-12 col-md-12"><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="127">
+	<div class="page-content">
+		<div id="section-id-1573276011384" class="sppb-section" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-7" id="column-wrap-id-1573276011383"><div id="column-id-1573276011383" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573285840096" class="sppb-addon-wrapper"><div id="sppb-addon-1573285840096" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-left layanan-pengaduan"><div class="sppb-addon-content">Layanan Pengaduan Kredible</div></div><style type="text/css">#sppb-addon-wrapper-1573285840096 {
+margin:0px 0px 20px 0px;}
+#sppb-addon-1573285840096 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573285840096 {}#sppb-addon-wrapper-1573285840096 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573285840096 {}#sppb-addon-wrapper-1573285840096 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div><div id="sppb-addon-wrapper-1573285840099" class="sppb-addon-wrapper"><div id="sppb-addon-1573285840099" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-left "><div class="sppb-addon-content">Suarakan Kritik, saran, dan keluhan anda melalui<br />Custemer support kami:</div></div><style type="text/css">#sppb-addon-wrapper-1573285840099 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573285840099 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573285840099 {}#sppb-addon-wrapper-1573285840099 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573285840099 {}#sppb-addon-wrapper-1573285840099 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div><div id="sppb-addon-wrapper-1576771866029" class="sppb-addon-wrapper"><div id="sppb-addon-1576771866029" class="clearfix "     ><div class="sppb-addon sppb-addon-module "><div class="sppb-addon-content"><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="145">
+	<div class="page-content">
+		<div id="section-id-1576771459454" class="sppb-section footer-kontak-kredible" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-6" id="column-wrap-id-1576771459452"><div id="column-id-1576771459452" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1576772464081" class="sppb-addon-wrapper"><div id="sppb-addon-1576772464081" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block  "><h3 class="sppb-addon-title"><img src="/images/kredible/icon-telephone.png" alt="icon"/></h3><div class="sppb-addon-content"><strong>(021) 5033 1688</strong></div></div><style type="text/css">#sppb-addon-wrapper-1576772464081 {
+margin:0px 0px 0 0px;}
+#sppb-addon-1576772464081 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576772464081 {}#sppb-addon-wrapper-1576772464081 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576772464081 {}#sppb-addon-wrapper-1576772464081 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div><div class="sppb-col-md-6" id="column-wrap-id-1576771459453"><div id="column-id-1576771459453" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1576773680562" class="sppb-addon-wrapper"><div id="sppb-addon-1576773680562" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block  "><h3 class="sppb-addon-title"><img src="/images/kredible/icon-email.png" alt="icon-email"/></h3><div class="sppb-addon-content">help@kredible.co.id</div></div><style type="text/css">#sppb-addon-wrapper-1576773680562 {
+margin:0px 0px 0 0px;}
+#sppb-addon-1576773680562 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576773680562 {}#sppb-addon-wrapper-1576773680562 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576773680562 {}#sppb-addon-wrapper-1576773680562 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div><style type="text/css">#sppb-addon-wrapper-1576771866029 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1576771866029 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1576771866029 {}#sppb-addon-wrapper-1576771866029 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1576771866029 {}#sppb-addon-wrapper-1576771866029 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style></div></div><div id="sppb-addon-wrapper-1573286039045" class="sppb-addon-wrapper"><div id="sppb-addon-1573286039045" class="clearfix "     ><div class="sppb-text-left"><a href="/cara-kerja/layanan-kredible-care" id="btn-1573286039045" class="sppb-btn  button-1 sppb-btn-default sppb-btn-xlg sppb-btn-rounded">Selengkapnya, Klik disini</a></div><style type="text/css">#sppb-addon-wrapper-1573286039045 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573286039045 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573286039045 {}#sppb-addon-wrapper-1573286039045 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573286039045 {}#sppb-addon-wrapper-1573286039045 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">#sppb-addon-1573286039045 .sppb-btn i {margin:0px 0px 0px 0px;}</style></div></div></div></div></div><div class="sppb-col-md-5" id="column-wrap-id-1573285840092"><div id="column-id-1573285840092" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1583323930119" class="sppb-addon-wrapper"><div id="sppb-addon-1583323930119" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block  footer-telah-tersertifikasi"><h3 class="sppb-addon-title">Telah Tersertifikasi</h3><div class="sppb-addon-content"><img class="" src="/images/CBQA_GLOBAL-KAN_logo.png" alt="" width="300px" /></div></div><style type="text/css">#sppb-addon-wrapper-1583323930119 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1583323930119 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1583323930119 {}#sppb-addon-wrapper-1583323930119 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1583323930119 {}#sppb-addon-wrapper-1583323930119 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div><div class="sppb-col-md-12" id="column-wrap-id-1573293966657"><div id="column-id-1573293966657" class="sppb-column" ><div class="sppb-column-addons"><div id="section-id-1576774038972" class="sppb-section" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1576774038973"><div id="column-id-1576774038973" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573294190297" class="sppb-addon-wrapper"><div id="sppb-addon-1573294190297" class="clearfix "     ><div class="sppb-addon sppb-addon-single-image sppb-text-center image-kredible-footer-logo"><div class="sppb-addon-content"><div class="sppb-addon-single-image-container"><img class="sppb-img-responsive" src="/images/kredible_logo_only.png" alt="Image" title=""></div></div></div><style type="text/css">#sppb-addon-wrapper-1573294190297 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573294190297 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573294190297 {}#sppb-addon-wrapper-1573294190297 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573294190297 {}#sppb-addon-wrapper-1573294190297 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">#sppb-addon-1573294190297 img{}</style></div></div><div id="sppb-addon-wrapper-1573276011387" class="sppb-addon-wrapper"><div id="sppb-addon-1573276011387" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-left kebijakan"><div class="sppb-addon-content"><ol>
+<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, Batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, Batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemnberi Pinjaman atau Penerima Pinjaman.</li>
+<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+</ol>
+<br /><br />Selamat datang di layanan Kredible. Terima kasih telah mengunjungi Situs dan/atau Aplikasi Kredible. Sebelum mengakses dan/atau menggunakan Layanan melalui Situs dan/atau Aplikasi Kredible, pastikan Anda membaca dengan cermat dan hati-hati mengenai Syarat dan Ketentuan Penggunaan Situs dan/atau Aplikasi Kredible (“Syarat dan Ketentuan”) pada halaman ini. <br /><br />Pengguna setuju bahwa dengan mengakses dan menggunakan Layanan Kredible melalui Situs dan/atau Aplikasi Kredible, Pengguna telah membaca, memahami, menerima, dan menyetujui Syarat dan Ketentuan ini dan setuju untuk terikat secara hukum oleh Syarat dan Ketentuan ini dan dokumen-dokumen lain sehubungan dengan itu. Jika Pengguna tidak menyetujui Syarat dan Ketentuan ini, diharapkan untuk tidak mengakses dan menggunakan Layanan Kredible.<br /><br />Syarat dan Ketentuan ini dapat Kredible ubah sewaktu-waktu tanpa pemberitahuan terlebih dahulu. Namun demikian, Kredible akan selalu menginformasikan kepada Pengguna, baik melalui Situs dan/atau Aplikasi Kredible atau e-mail Pengguna.</div></div><style type="text/css">#sppb-addon-wrapper-1573276011387 {
+margin:0px 0px 0px 0px;}
+#sppb-addon-1573276011387 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573276011387 {}#sppb-addon-wrapper-1573276011387 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573276011387 {}#sppb-addon-wrapper-1573276011387 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}</style></div></div></div></div></div></div><div id="section-id-1573276427334" class="sppb-section" ><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-6" id="column-wrap-id-1573276427332"><div id="column-id-1573276427332" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573276961170" class="sppb-addon-wrapper"><div id="sppb-addon-1573276961170" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-left "><div class="sppb-addon-content"><img src="/images/kredible_logo_footer.png" alt="footer-logo" /><br /> © 2019 PT Sinergi Mitra Finansial. All Rights Reserved.</div></div><style type="text/css">#sppb-addon-wrapper-1573276961170 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573276961170 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573276961170 {}#sppb-addon-wrapper-1573276961170 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573276961170 {}#sppb-addon-wrapper-1573276961170 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div></div></div></div><div class="sppb-col-md-6" id="column-wrap-id-1573276427333"><div id="column-id-1573276427333" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573276427340" class="sppb-addon-wrapper"><div id="sppb-addon-1573276427340" class="clearfix "     ><div class="sppb-addon sppb-addon-module "><div class="sppb-addon-content"><div class="sp-module "><div class="sp-module-content"><div class="mod-sppagebuilder  sp-page-builder" data-module_id="121">
+	<div class="page-content">
+		<div id="section-id-1514291088187" class="sppb-section footer-kredible-right" ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1514291088186"><div id="column-id-1514291088186" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-wrapper-1573270390394" class="sppb-addon-wrapper"><div id="sppb-addon-1573270390394" class="clearfix "     ><div class="sppb-addon sppb-addon-text-block sppb-text-right "><div class="sppb-addon-content">Temukan kami di media sosial</div></div><style type="text/css">#sppb-addon-wrapper-1573270390394 {
+margin:0px 0px 10px 0px;}
+#sppb-addon-1573270390394 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573270390394 {}#sppb-addon-wrapper-1573270390394 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573270390394 {}#sppb-addon-wrapper-1573270390394 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {}@media (max-width: 767px) {}</style></div></div><div id="sppb-addon-wrapper-1514291088190" class="sppb-addon-wrapper"><div id="sppb-addon-1514291088190" class="clearfix "     ><div class="sppb-addon sppb-addon-social-media sosmed"><div class="social-media-text-wrap"><a href="https://www.facebook.com/kredible.id/" target="_blank" data-toggle="tooltip" data-placement="top"><i class="fa fa-facebook "></i></a><a href="https://www.instagram.com/kredible.id/" target="_blank" data-toggle="tooltip" data-placement="top"><i class="fa fa-instagram "></i></a><a href="https://www.youtube.com/channel/UCY77DAU6fDAv6lozw64vRWw" target="_blank" data-toggle="tooltip" data-placement="top"><i class="fa fa-youtube "></i></a></div></div><style type="text/css">@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1514291088190 {}}@media (max-width: 767px) {#sppb-addon-1514291088190 {}#sppb-addon-wrapper-1514291088190 {margin-bottom: 20px;}}</style></div></div><div id="sppb-addon-wrapper-1573270889312" class="sppb-addon-wrapper"><div id="sppb-addon-1573270889312" class="clearfix "     ><div class="sppb-addon sppb-addon-module "><div class="sppb-addon-content"><ul class="nav menu">
+<li class="item-558"><a href="/syarat-dan-ketentuan" > Syarat &amp; Ketentuan</a></li></ul>
+</div></div><style type="text/css">#sppb-addon-wrapper-1573270889312 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573270889312 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573270889312 {}#sppb-addon-wrapper-1573270889312 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573270889312 {}#sppb-addon-wrapper-1573270889312 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div><style type="text/css">#sppb-addon-wrapper-1573276427340 {
+margin:0px 0px 30px 0px;}
+#sppb-addon-1573276427340 {
+	box-shadow: 0 0 0 0 #ffffff;
+}
+@media (min-width: 768px) and (max-width: 991px) {#sppb-addon-1573276427340 {}#sppb-addon-wrapper-1573276427340 {margin-top: 0px;margin-right: 0px;margin-bottom: 20px;margin-left: 0px;}}@media (max-width: 767px) {#sppb-addon-1573276427340 {}#sppb-addon-wrapper-1573276427340 {margin-top: 0px;margin-right: 0px;margin-bottom: 10px;margin-left: 0px;}}</style></div></div></div></div></div></div></div></div><style type="text/css">.sp-page-builder .page-content #section-id-1573276011384{padding-top:50px;padding-right:0px;padding-bottom:50px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1573276011384{padding-top:10px;padding-right:0px;padding-bottom:10px;padding-left:0px;} }#column-id-1573276011383{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576771459454{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576771459452{box-shadow:0 0 0 0 #fff;}#column-id-1576771459453{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1576774038972{padding-top:0;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1576774038973{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1573276427334{padding-top:50px;padding-right:0px;padding-bottom:0;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1573276427332{box-shadow:0 0 0 0 #fff;}#column-id-1573276427333{box-shadow:0 0 0 0 #fff;}.sp-page-builder .page-content #section-id-1514291088187{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#column-id-1514291088186{box-shadow:0 0 0 0 #fff;}</style>	</div>
+</div>
+</div></div></div></div></div></div></footer>                        </div> <!-- /.body-innerwrapper -->
+                    </div> <!-- /.body-innerwrapper -->
+
+                    <!-- Off Canvas Menu -->
+                    <div class="offcanvas-menu">
+                        <a href="#" class="close-offcanvas"><i class="fa fa-remove"></i></a>
+                        <div class="offcanvas-inner">
+                                                          <div class="sp-module "><h3 class="sp-module-title">Search</h3><div class="sp-module-content"><div class="search">
+	<form action="/tentang-kami/tentang-kami-2" method="post">
+		<input name="searchword" id="mod-search-searchword" maxlength="200"  class="inputbox search-query" type="text" size="20" placeholder="Search ..." />		<input type="hidden" name="task" value="search" />
+		<input type="hidden" name="option" value="com_search" />
+		<input type="hidden" name="Itemid" value="967" />
+	</form>
+</div>
+</div></div><div class="sp-module "><div class="sp-module-content"><ul class="nav menu">
+<li class="item-942"><a href="/pendanaan" > Pendanaan</a></li><li class="item-981  deeper parent"><a href="/pinjaman/pinjaman-modal-kerja-umkm" > Pinjaman</a><span class="offcanvas-menu-toggler collapsed" data-toggle="collapse" data-target="#collapse-menu-981"><i class="open-icon fa fa-angle-down"></i><i class="close-icon fa fa-angle-up"></i></span><ul class="collapse" id="collapse-menu-981"><li class="item-943"><a href="/pinjaman/pinjaman-modal-kerja-umkm" > Pinjaman Modal Kerja UMKM</a></li><li class="item-982"><a href="/pinjaman/refinancing-mobil" > Refinancing Mobil</a></li></ul></li><li class="item-944"><a href="/faq" > FAQ</a></li><li class="item-945  deeper parent"><a href="/cara-kerja/cara-kerja" > Cara Kerja</a><span class="offcanvas-menu-toggler collapsed" data-toggle="collapse" data-target="#collapse-menu-945"><i class="open-icon fa fa-angle-down"></i><i class="close-icon fa fa-angle-up"></i></span><ul class="collapse" id="collapse-menu-945"><li class="item-979"><a href="/cara-kerja/cara-kerja" > Cara Kerja</a></li><li class="item-976"><a href="/cara-kerja/layanan-kredible-care" > Layanan Kredible Care</a></li><li class="item-977"><a href="/cara-kerja/karir" > Karir</a></li></ul></li><li class="item-544  current active deeper parent"><a href="/tentang-kami/tentang-kami-2" > Tentang Kami</a><span class="offcanvas-menu-toggler collapsed" data-toggle="collapse" data-target="#collapse-menu-544"><i class="open-icon fa fa-angle-down"></i><i class="close-icon fa fa-angle-up"></i></span><ul class="collapse" id="collapse-menu-544"><li class="item-967  current active"><a href="/tentang-kami/tentang-kami-2" > Tentang Kredible</a></li><li class="item-968"><a href="/tentang-kami/tim-kredible" > Tim Kredible</a></li><li class="item-975"><a href="/tentang-kami/hubungi-kami" > Hubungi Kami</a></li><li class="item-934"><a href="/tentang-kami/blog" > Blog</a></li></ul></li><li class="item-946"><a href="https://lender.kredible.co.id/signIn" target="_blank" > Masuk</a></li></ul>
+</div></div>
+                                                    </div> <!-- /.offcanvas-inner -->
+                    </div> <!-- /.offcanvas-menu -->
+
+                    
+                    
+                    <!-- Preloader -->
+                    
+                    <!-- Go to top -->
+                    
+                
+<div class="rstboxes" data-t="1f4717f63c3c9266a7310249fc58bc5d" data-baseurl="https://www.kredible.co.id/" data-site="a98e7a6ec94efe5a811ee5fe8896e320" data-debug="0" >
+
+	
+	
+	<div id="rstbox_1"  class="rstbox rstbox_top-center rstbox_module    rstbox_shd_1 formVer" data-settings='{"delay":"0","transitionin":"rstbox.slideUpIn","transitionout":"rstbox.slideUpOut","duration":"400","autohide":"1","closeopened":"0","preventpagescroll":false,"log":1,"testmode":"0","autoclose":false,"triggerelement":"#btn-1576681283905","triggerpreventdefault":"1"}' data-trigger="onclick" data-cookietype="never" data-cookie="30" data-title="Daftar Sebagai Referal Form" style="max-width:500px;height:auto;background-color:rgba(255, 255, 255, 1);color:rgba(51, 51, 51, 1);border:solid 15px rgba(151, 193, 29, 1);border-radius:0px;padding:20px;z-index:99999">
+		
+		
+<span data-ebox-cmd="closeKeep" class="rstbox-close" aria-label="Close" style="color:rgba(174, 174, 174, 1);font-size:22px">
+			<span aria-hidden="true">&times;</span>
+	</span>
+	
+
+		<div class="rstbox-container">
+						<div class="rstbox-content">
+				
+<div class="rsformdaftar-sebagai-referal-rsform">
+	<form method="post"  id="userForm" class="formResponsive" enctype="multipart/form-data" action="https://www.kredible.co.id/tentang-kami/tentang-kami-2"><div id="rsform_error_14" style="display: none;"><p class="formRed">Please complete all required fields!</p></div>
+<!-- Do not remove this ID, it is used to identify the page so that the pagination script can work correctly -->
+<fieldset class="formContainer formVertical" id="rsform_14_page_0">
+	<div class="formRow">
+		<div class="formSpan12">
+			<div class="rsform-block rsform-block-nama">
+				<label class="formControlLabel" for="Nama">Nama<strong class="formRequired">(*)</strong></label>
+				<div class="formControls">
+					<div class="formBody">
+						<input type="text" value="" size="20" placeholder="Nama" name="form[Nama]" id="Nama" class="rsform-input-box" />
+						<span class="formValidation"><span id="component104" class="formNoError">Please insert your fullname</span></span>
+						<p class="formDescription"></p>
+					</div>
+				</div>
+			</div>
+			<div class="rsform-block rsform-block-notelepon">
+				<label class="formControlLabel" for="NoTelepon">Nomor Telepon<strong class="formRequired">(*)</strong></label>
+				<div class="formControls">
+					<div class="formBody">
+						<input type="text" value="" size="20" placeholder="No. Telepon" name="form[NoTelepon]" id="NoTelepon" class="rsform-input-box" />
+						<span class="formValidation"><span id="component105" class="formNoError">Please insert your Telephone Number</span></span>
+						<p class="formDescription"></p>
+					</div>
+				</div>
+			</div>
+			<div class="rsform-block rsform-block-ktp">
+				<label class="formControlLabel" for="KTP">KTP<strong class="formRequired">(*)</strong></label>
+				<div class="formControls">
+					<div class="formBody">
+						<input type="file" name="form[KTP]" id="KTP" class="rsform-upload-box" data-rsfp-required="true" data-rsfp-exts="[&quot;pdf&quot;,&quot;jpg&quot;,&quot;jpeg&quot;]" />
+						<span class="formValidation"><span id="component108" class="formNoError">Please upload KTP</span></span>
+						<p class="formDescription"></p>
+					</div>
+				</div>
+			</div>
+			<div class="rsform-block rsform-block-submit">
+				<label class="formControlLabel" for="Submit"></label>
+				<div class="formControls">
+					<div class="formBody">
+						<button type="submit" name="form[Submit]" id="Submit" class="rsform-submit-button" >KIRIM</button>
+						<span class="formValidation"></span>
+						<p class="formDescription"></p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</fieldset><input type="hidden" name="form[formId]" value="14"/></form><script type="text/javascript">RSFormPro.Ajax.URL = "\/component\/rsform\/?task=ajaxValidate";</script>
+<script type="text/javascript">
+ajaxExtraValidationScript[14] = function(task, formId, data){ 
+var formComponents = {};
+formComponents[104]='Nama';formComponents[105]='NoTelepon';
+RSFormPro.Ajax.displayValidationErrors(formComponents, task, formId, data);
+};
+</script></div>			</div>
+		</div>
+			</div>	
+	</div>
+
+</body>
+                </html>

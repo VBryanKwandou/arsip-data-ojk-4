@@ -1,0 +1,986 @@
+<!DOCTYPE html> 
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="singapore loans, singapore loan, loan in singapore, personal finance, mutual fund, singapore funds, singapore investment, singapore investments, investment in singapore">
+    <meta name="apple-itunes-app" content="app-id=1061018232">
+    <meta name="google-play-app" content="app-id=com.app.seedin">
+
+    <link rel="manifest" href="/.well-known/manifest.json">
+
+    <link rel="icon" type="image/png" href="/images/seedin_favicon.png?t=1.61" />
+    
+    
+    	    	
+	<script src="/asset/js/jquery.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery.password.validator.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/popup-hook.js?t5.09" type="text/javascript"></script>
+    
+         	
+       	 <meta name="description" content="Supporting Local SMEs through Business financing.">
+     	 <link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap-extension.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap/css/bootstrap-toggle.min.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap-datepicker/css/bootstrap-datepicker.min.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/bootstrap-slider/dist/css/bootstrap-slider.css?t5.09" media="screen" />
+<link rel="stylesheet" type="text/css" href="/asset/plugin/remodal/jquery.remodal.css?t5.09" media="screen" />
+<title>Kredible - Statistics</title>
+        
+    <script>
+		var app = {"urlbase":"\/","urlsite":"\/","is_guest":true,"currency_code":"Rp","currency_short_code":"Rp","currency":"Rp","currency_sign":"Rp","system_date_format_form":"dd\/mm\/yyyy","withdrawable":5000,"paypal_fee_rate":null,"paypal_charge":null,"paypal_rebate":null,"product_b":2,"icet":true,"is_admin":false,"csrf_token":"1746a169f635fb82844342933450bbdeaf71497f","csrf_token_name":"YII_CSRF_TOKEN"};
+
+                    var openLoginModal = false;            
+        
+	</script>
+
+            <!-- Facebook Pixel Code -->
+        <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window,document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+         fbq('init', '816613208450831'); 
+        fbq('track', 'PageView');
+        </script>
+        <noscript>
+         <img height="1" width="1" 
+        src="https://www.facebook.com/tr?id=816613208450831&ev=PageView
+        &noscript=1"/>
+        </noscript>
+        <!-- End Facebook Pixel Code -->
+    
+    
+        	<meta property="og:title" content="Kredible - Statistics" />
+    
+    
+    
+    <meta property="og:image" content="https://kredible.co.id/file/banner?img=seedin.jpg" />
+    
+
+<style type="text/css">
+html,body,div,span,img,table,tbody,tfoot,thead,tr,th,td,header{border:0;font-size:100%;font:inherit;vertical-align:baseline;margin:0;padding:0 }
+body{line-height:1}ol,ul{list-style:none}table{border-collapse:collapse;border-spacing:0}
+body{background:#fff; width:100%; margin:0; font-family:'Open Sans', Arial, Helvetica, sans-serif; font-size:13px; line-height:19px; -webkit-font-smoothing:antialiased; font-smoothing:antialiased; -webkit-transition: opacity 1s ease; -webkit-text-size-adjust: 100%; }
+p{margin:0 0 15px; -webkit-margin-before:0; -webkit-margin-after:15px; }
+table{border-spacing:0px; border-collapse:collapse; }
+a{text-decoration:none; color:#6aa2db;}
+a, a:active, img:active{outline:0;}
+img{border:0; outline:0;}
+ul{margin:0; padding:0;}
+b, strong{font-weight:bold;}
+i, em{font-style:italic;}
+u{text-decoration:underline;}
+.wrapper{height:100%; margin:0 auto; width:100%; max-width:990px; box-sizing:border-box; }
+.logo{position:relative; z-index:10;}
+.logo img{float:left;}
+.main{margin:10px 0 25px; overflow:hidden;}
+/*#topmenu{z-index:5000; width:100%; position: fixed; top: 0; left: 0; }*/
+.topbar{background:#003370; color:#fff; height:39px; }
+.topbar a{color:#b2d8fe;}
+.topbar > .wrapper > a{padding:10px 0;}
+.topnav{float:right;height: 29px}
+.topnav li{float:left; position:relative; }
+.topnav li > a{color:#fff; display:block; margin:0 15px; position:relative; padding:10px 0;}
+.topnav li > a:hover{color:#b2d8fe;}
+.topnav li:last-child > a{margin-right:0;}
+#pop_login, #pop_faq, #pop_help, #pop_about_us{display:none; visibility:hidden;}
+.got_qn{float:left; display:block;}
+.mainnav ul{float:right; overflow:hidden; margin:25px 0 0;}
+.mainnav li{margin:0 0 0 25px;}
+.mainnav li a{display:block;}
+
+.navbar{background:rgba(251,251,251,0.8); padding: 20px 0; overflow:hidden; border-radius:0px !important; }
+.navbar a{color:#6d6d6d; font-size:13px; text-transform:uppercase;}
+.navbar .fa{font-size:14px; color:#999; margin-right:3px;}
+.mob_menu_toggle{font-size:20px; color:#6d6d6d; position:absolute; right:10px; top:10px; display:none; }
+.mob_menu_toggle .fa{font-size:20px;}
+#confirm-overlay{width:100% !important; }
+@media only screen and (max-width : 1024px) { 
+	.topbar .wrapper,
+    .main .wrapper{padding:0 10px;}
+    .logo{margin-left:10px;}
+}
+@media only screen and (max-width : 640px) {
+	.topbar{height:29px;}
+    .topbar > .wrapper > a, .topnav li > a{padding:5px 0;}
+    .logo{margin-bottom:10px;}
+}
+@media only screen and (max-width : 480px) { 
+    .logo{margin-bottom:5px;}
+    .logo img{height:35px;float:none;}
+    .navbar .logo{width: 100%;margin: 0 auto 6px;text-align: center;}
+    .got_qn{display:none;}
+    .topbar{text-align:center;}
+    .topnav{display:block; float:none; width:100%;}
+    .topnav li{float:none; display:inline-block;}
+    .topnav li > a{margin:0 10px;}
+}
+
+
+#smart-banner-space {
+    width: 100%;
+    height: 82px;
+    background-color: gray;
+    overflow: hidden;
+    display: none;
+}
+
+</style>
+
+            <!-- Global site tag (gtag.js) - Google Ads: 803801123 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-803801123"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'AW-803801123');
+        </script>
+    </head>
+
+<body class="">
+ 
+
+<div class="container" style="width: 100% !important; padding: 0;">
+
+
+    <div id="topmenu" class="topmenu-fixed">
+    	<!-- div style="background-color:#000; color:#fff; font-size:11pt; text-align:center; padding:10px;"> <b><span style="color:#CF9A2C; font-size:20px;">Announcement :</span> <br></b>SeedIn (Singapore)’s online platform will be undergoing a maintenance on Thursday (2 July 2015) from 08 00 – 09 00 Hours (+GMT). <br>During the maintenance, all transactional functions will be disabled. We seek for your kind understanding! </div -->
+        <div class="topbar">
+            <div class="wrapper">
+               <div class="pull-left" style="margin: 10px 10px 0 0;">
+                    Language : <span class="language" data-value='english'>English</span> | 
+                    <span class="language" data-value='bahasa'>Indonesia</span>
+                </div>
+                <!--<div class="geosite dropdown" style="float: left">
+                    <a href="javascript:void(0)"  id="countries" data-toggle="dropdown" >
+                        <i class="flag-icon flag-icon-id"></i> ID <span class="caret"></span>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="countries" style="min-width: inherit;">
+                        <li><a href="https://sg.seedin.tech"><i class="flag-icon flag-icon-sg"></i> EN</a></li>
+                        <li><a href="https://kh.seedin.tech"><i class="flag-icon flag-icon-kh"></i> KH</a></li>
+                        <li><a href="https://tw.seedin.tech"><i class="flag-icon flag-icon-tw"></i> 繁體</a></li>
+                        <li><a href="https://ph.seedin.tech"><i class="flag-icon flag-icon-ph"></i> EN</a></li>
+                    </ul>
+                </div>-->
+
+                <ul class="topnav">
+                    <!--<li class="mobile_hide"><a href="/about-us"  ><i class="fa fa-users"></i> About Us</a></li>
+                    <li class="mobile_hide"><a href="/faq"  ><i class="fa fa-question-circle"></i> FAQ</a></li>-->
+                    <li><a href="kredble-lend">Lend</a></li>
+                    <li><a href="kredble-borrow">Borrow</a></li>
+                    <li><a href="javascript:void(0);" onclick="return toggleHelp()">Help <i class="fa fa-caret-down"></i></a>
+                        <div id="pop_help">
+                            <a href="/faq">FAQ</a>
+                            <hr>
+                            <a href="kredble-care">Kredible Care</a>
+                        </div>
+                    </li>
+                    <!--<li><a href="javascript:void(0);" onclick="return toggleAboutUs()">ABOUT US <i class="fa fa-caret-down"></i></a>-->
+                        <!--<div id="pop_about_us">
+                            <a href="#">About Kredible</a>
+                            <hr>
+                            <a href="#">BLOG</a>
+                        </div>-->
+                    <!--</li>-->
+                    <li><a href="about-us">About Us</a></li>
+                    
+                        
+                        <li><a href="javascript:void(0);"  onclick="return modLogin(null,'')"><i class="fa fa-user"></i> Sign In</a>
+            			    <form id="login-form" action="/" method="post">
+<div style="display:none"><input type="hidden" value="1746a169f635fb82844342933450bbdeaf71497f" name="YII_CSRF_TOKEN" /></div>
+                            <div class="form_login" id="pop_login">
+                                <!--<a href="" class="btn_loginfb"><i class="fa fa-facebook-official"></i> Login with Facebook</a>
+                                <hr>-->
+                                <div class="form_group">
+                                    <input type="hidden" name="LoginForm[a]" id="LoginForm_a" value="">
+                                    <input type="hidden" name="mailtrackid" id="mailtrackid" value=""  >
+                                    <input type="hidden" name="site_referrer" value="" />
+                                    <input type="hidden" name="utm_source" value="" />
+                                    <input type="hidden" name="utm_campaign" value="" />
+                                    <input type="hidden" name="utm_term" value="" />
+                                    <input type="hidden" name="utm_content" value="" />
+                                    <input type="hidden" name="utm_medium" value="" />
+
+                                    <input type="text" placeholder="Email"  name="LoginForm[username]" id="LoginForm_username" autocorrect="off">
+
+                                    <input type="password" placeholder="Password" name="LoginForm[password]" id="LoginForm_password"  autocorrect="off" autocomplete='off' >
+
+                                                                            <select name="LoginForm[login_as]">
+                                            <option value="1" selected="selected">Sign In as Lender</option>
+                                            <option value="2">Sign In as Borrower</option>
+                                        </select>
+                                    
+                                    <em><a href="/request-password">Forgot your password?</a></em>
+                                    <div class="btn_cont">
+                                        <a  class="btn btn_blue small" id="btn_login_submit"  >
+                                            <img src="/images/loader.svg" class="inline-ajax-loader" height="15">
+                                            <span>Sign In</span>
+                                        </a>
+                                        <div class="hideSubmitButton"> <input type="submit" name="yt0" value="Submit" /> </div>
+                                    </div>
+
+                                                                    </div><!-- .form_group -->
+                            </div><!-- form_login -->
+            			</form>        			</li>
+			
+                        <li>
+                            <a href="/register"  class="bootstro" data-bootstro-content="<table><tr><td><img src='/images/tour_icon01.png'></td><td><h3>REGISTER AS A MEMBER</h3>Register as a SeedIn member to begin. It’ll only take 12 seconds and it’s free!</td></tr></table>" data-bootstro-width="500px" data-bootstro-placement="bottom" data-bootstro-step="0"><i class="fa fa-user-plus"></i> Sign Up</a>
+                        </li>
+
+                    
+                </ul>
+                
+            </div>
+        </div>
+		
+		<div class="clearboth"></div>
+		
+        <div class="navbar">
+            <div class="wrapper">
+                <a href="/" class="logo left"><img src="/images/logo_seedin.svg?t=1.61" height="80"></a>
+                <div class="mainnav_cont">
+                    <a href="javascript:void(0);" class="mob_menu_toggle"><i class="fa fa-bars"></i></a>
+                    <div class="mainnav">
+
+                        <a href="/" class="logo right">
+                            <img src="/images/logo_afpi.png" style="width: 120px;">
+                        </a>
+                        <a href="/" class="logo right">
+                            <img src="/images/logo_ojk.png" style="height: 52px;">
+                        </a>
+                        <ul style="padding-right: 10px;">
+                                                        
+                                <!--<li id="main_nav_why_invest">
+                                    <a href="/be-an-investor">
+                                        <i class="fa fa-line-chart"></i> Why Invest
+                                    </a>
+                                </li>
+                                <li id="main_nav_why_borrow">
+                                    <a href="/business-loan">
+                                        <i class="fa fa-money"></i> Why Borrow
+                                    </a>
+                                </li>-->
+
+                             
+                            <li id="main_stat"><a href="https://kredible.co.id/statistics"  ><i class="fa fa-bar-chart"></i> Statistics</a></li>
+                            <!--<li id="main_nav_blog"><a><i class="fa fa-bookmark"></i> TKB 90: 0.84%</a></li>-->
+                            <li id="main_nav_blog"><a><i class="fa fa-bookmark"></i> TKB 90: 93.68%</a></li>
+                            <!--<li id="main_nav_blog"><a href="https://kredible.co.id/insights" class="bootstro" data-bootstro-content="<table><tr><td><img src='/images/tour_icon04.png'></td><td><h3>VISIT OUR BLOG</h3>Gain insights, tips and stories of raising capital in Singapore by subscribing to our blog.</td></tr></table>" data-bootstro-width="500px" data-bootstro-placement="bottom" data-bootstro-step="3"  ><i class="fa fa-bookmark"></i> INSIDER INSIGHTS</a></li>
+                            <li><a href="https://events.seedin.tech/weconnect" title="WeConnect" target="_blank"><i class="fa fa-users"></i> WeConnect</a></li>-->
+
+                        </ul>
+                    </div><!-- .mainnav -->
+                </div><!-- .mainnav_cont -->
+            </div>
+        </div><!-- .navbar -->
+	    </div><!-- #topmenu -->
+    <div class="pg-sub main" style="overflow: visible;">
+   		<script src="/asset/plugin/webflow/webflow.js?t5.09" type="text/javascript"></script>
+<link rel="stylesheet" href="/asset/css/nupoints/normalize.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/nupoints/webflow.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/nustat/nustat.css?t5.09"  type="text/css" media="screen" />
+
+<script src="https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js" type="text/javascript"></script>
+<script type="text/javascript">WebFont.load({  google: {    families: ["Maven Pro:regular,500,700,900"]  }});</script>
+<!-- [if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js" type="text/javascript"></script><![endif] -->
+<script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+
+<div class="wrapper">
+    <div style="background: #fff; padding: 20px; color: #2E3192; font-weight: bold">
+        
+        <div class="div-block-2">
+            <h1 class="stat_pg_title">Kredible - Statistics</h1>
+        </div>
+
+        <div class="row" style="margin-right: inherit">
+            <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                TOTAL LOAN<br />ACCUMULATION SINCE ESTABLISHED            </div>
+            <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8" style="background: #2E3192; color: #D7DF23; font-weight: bold; font-size: x-large; padding: 9px; text-align: right">
+                Rp10,196,609,453            </div>
+        </div>
+        <br>
+        <!--<div class="row" style="margin-right: inherit">
+            <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                TOTAL LOAN<br />THIS YEAR            </div>
+            <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8" style="background: #2E3192; color: #D7DF23; font-weight: bold; font-size: x-large; padding: 9px; text-align: right">
+                Rp7,000,000            </div>
+        </div>
+        <br>-->
+        <div class="row" style="margin-right: inherit"  >
+            <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                TOTAL ONGOING LOANS            </div>
+            <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8" style="background: #2E3192; color: #D7DF23; font-weight: bold; font-size: x-large; padding: 9px; text-align: right">
+                Rp584,990,496            </div>
+        </div>
+    </div>
+
+    <div style="background: #FFF; padding: 20px; color: #2E3192; font-weight: bold">
+        <div class="row">
+            <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6" style="text-align: center">
+                TOTAL BORROWER
+                <br><br>
+                <table width="100%">
+                    <tr style="font-size: large">
+                        <td style="color: #fff; padding-right: 10px; background: #00A79D; border: solid #fff" width="50%" class="textright">
+                            1516                        </td>
+                        <td width="50%" class="textleft">PERSONAL</td>
+                    </tr>
+                    <tr style="font-size: large">
+                        <td style="color: #fff; padding-right: 10px; background: #D7DF23; border: solid #fff" width="50%" class="textright">
+                            2                        </td>
+                        <td width="50%" class="textleft">
+                            CORPORATE
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6" style="text-align: center">
+                TOTAL ACTIVE BORROWER
+                <br><br>
+                <table width="100%">
+                    <tr style="font-size: large">
+                        <td style="color: #fff; padding-right: 10px; background: #00A79D; border: solid #fff" width="50%" class="textright">
+                            2                        </td>
+                        <td width="50%" class="textleft">
+                            PERSONAL
+                        </td>
+                    </tr>
+                    <tr style="font-size: large">
+                        <td style="color: #fff; padding-right: 10px; background: #D7DF23; border: solid #fff" width="50%" class="textright">
+                            1                        </td>
+                        <td width="50%" class="textleft">
+                            CORPORATE
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #FFF; padding-top: 20px; font-weight: bold">
+        <div class="w-container">
+            <h2 class="stat_pg_subhead" style="margin-bottom: 8px; background: #f4f4f4; padding: 5px 0 5px 60px">FEE DETAIL</h2>
+            <div class="table-responsive-md">
+                <table class="stats_tbl">
+                    <tbody>
+                        <tr>
+                            <th width="30%"></th>
+                            <th class="textcenter" width="35%">Lowest Loan</th>
+                            <th class="textcenter" width="35%">Highest Loan</th>
+                        </tr>
+                        <tr>
+                            <td>Disbursed Loan Amount</td>
+                            <td style="color: #00A79D">Rp950,000.00</td>
+                            <td style="color: #00A79D">Rp652,800,000.00</td>
+                        </tr>
+                        <tr>
+                            <td>Repayment Amount</td>
+                            <td style="color: #00A79D">Rp1,050,099.00</td>
+                            <td style="color: #00A79D">Rp674,491,206.67</td>
+                        </tr>
+                        <tr>
+                            <td>Total Cost</td>
+                            <td style="color: #00A79D">Rp80,100.00</td>
+                            <td style="color: #00A79D">Rp31,308,061.69</td>
+                        </tr>
+                        <tr>
+                            <td>Total Cost Percentage</td>
+                            <td style="color: #00A79D">2%</td>
+                            <td style="color: #00A79D">23%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!--<div class="stats_tbl_footnote">
+                <h6>How was the sum calculated?</h6>
+                Weighted Average (Per Annum): Weighted Average Rate of Return is the percentage of the sum of all interests (per annum basis), after deducting all fees, from all loans divided by the sum of all the loans disbursed during the year.
+            </div>
+            <div class="text-block-3">Loans are considered as defaults when its repayment date is more than 90 days from contractual repayment date across Singapore, Taiwan, Cambodia and Philippines.<br>
+                <br> Investors to understand that: past performance is not an indicator of future outcomes.</div>
+            </div>-->
+        </div>
+        <div class="stat_bott w-clearfix">
+            <div class="foot_ribbon">
+                <div class="text-block-4">Repayment to Lenders</div>
+            </div>
+            <div class="div-block-4">
+                <div class="foot_number">100%</div>
+                <div class="foot_year">Since 2019</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr style="background: #00A79D; height: 50px">
+<div class="col_3-3">
+    <div style="padding-top: 30px;">
+        <div class="col_1-3">
+            <h2 class="text-center bold">Have a question for us?</h2>
+            <p class="text-center" style="font-size: 17px;">
+                <span>
+                    <i class="fa fa-phone-square" style="color: #00a59b;"></i>
+                    021-50331688
+                </span>
+                &nbsp;&nbsp;
+                <span>
+                    <i class="fa fa-envelope-square" style="color: #00a59b;"></i>
+                    cs@kredible.co.id
+                </span>
+                <br>
+                <span>
+                </span>
+            </p>
+            <p class="text-center">
+                <a href="/kredble-care" id="hm-register-button" class="btn_gold_foot btn-large new_main_color">Kredible Care</a>
+            </p>
+        </div>
+        <div class="col_1-3">
+            <h2 class="text-center bold">Kredible Complaint Service</h2>
+            <p class="text-center" style="font-size: 17px;">
+                <span>
+                    <i class="fa fa-phone-square" style="color: #00a59b;"></i>
+                    021-50331688
+                </span>
+                &nbsp;&nbsp;
+                <span>
+                    <i class="fa fa-envelope-square" style="color: #00a59b;"></i>
+                    help@kredible.co.id
+                </span>
+            </p>
+        </div>
+        <div class="col_1-3">
+            <h2 class="text-center" style="font-weight: bold">Certified By</h2>
+            <p class="text-center">
+                <img src="/images/iso.png" height="50">
+                <img src="/images/kan.png" height="50">
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="clearboth"></div><br><br>
+
+<div class="wrapper">
+    <hr class="hr-img">
+    <div id="disclamer">
+        <h3 style="font-weight: bold; color: #00A79D; text-align: center">ATTENTION</h3>
+
+        <div align="justify">
+            <ol class="number">
+                <li>The Information Technology-based Peer to Peer Lending Service is a civil agreement between Lender and Borrower, so that all risks arising from the agreement are borne entirely by each party.</li>
+                <li>Every Lender is fully responsible for all credit risks of late or default payments. No national entity or authority is responsible for any such risks.</li>
+                <li>The Operator with the approval of the respective Users (Lenders and/or Borrowers) accesses, acquires, stores, administers and/or uses the User&apos;s personal data of Users ("Data Utilization") on or inside objects, electronic devices (including smartphones or phones cellular), hardwares, softwares, electronic documents, applications or electronic systems belonging to Users or controlled by the Users, by notifying the purpose, limitations and mechanisms of the Data Utilization to the Users concerned before obtaining such consent.</li>
+                <li>Lenders who do not have sufficient knowledge and experience on the lending business are advised not to use this service.</li>
+                <li>Borrowers should carefully consider the loan interest rate along with other costs in accordance with the ability to pay off the loan.</li>
+                <li>Every fraudulent activity is recorded digitally in cyberspace and may potentially be informed to the public through social media networks.</li>
+                <li>Every User should read and understand this information before making a decision to become a Lender or Borrower.</li>
+                <li>The Government, in this case the Financial Services Authority, shall not be liable for any breach or non-compliance by the User, either the Lender or the Borrower (either by User&apos;s intent or negligence) of the provisions of the laws and regulations or agreements or agreements between the Operator and the Lender and/or Borrower.</li>
+                <li>Every transaction and lending activity or the implementation of the agreements on lending activity between or involving the Operator, Lender and/or Borrower shall be made through escrow and virtual accounts as required under the Regulation of the Financial Services Authority Number 77 / POJK.01 / 2016 on The Information Technology-based Peer to Peer Lending Service and the violation or non-compliance towards those provisions constitute evidence of a violation of law by the Operator so that the Operator shall bear the indemnity suffered by each User as a direct result of the above breach of the law without prejudice to the right of the User suffering loss according to the Civil Law.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<style>
+    .pg-sub.main{
+        margin-bottom:0;
+    }
+    .modal-body,.modal-title{
+        color:black !important;
+    }
+</style>        
+    </div><!-- .main -->
+	<div class="clearboth"></div>
+</div>
+
+<div class="page_bott">
+    <div class="wrapper">
+        <!-- .qn_box -->
+        <!--
+        <div class="qn_box">
+            <i class="fa fa-question-circle"></i>
+            <div class="qn_content">
+                <h2>Got a question for us?</h2>
+                <table>
+                    <tr>
+                        <td><span>Call us at</span><i class="fa fa-phone"></i></td>
+                        <td>021-50331688 </td>
+                    </tr>
+                    <tr>
+                        <td><span>Email us</span><i class="fa fa-envelope"></i></td>
+                        <td><a href="mailto:help@kredible.co.id">help@kredible.co.id</a></td>
+                    </tr>
+                </table>
+
+            </div>
+			<div class="clearboth"></div>
+			<a href="/faq" class="btn_gold_foot btn" style="font-size:13px; margin-top:10px;">FAQ</a>
+			<a href="/contact-us" class="btn_gold_foot btn" style="font-size:13px; margin-top:10px;">Enquiry Form</a>
+        </div>
+
+        <div class="clearboth"></div>-->
+        
+        <!--            <div class="col_3-3">
+                <h3 class="textcenter funded_head">Funded to Businesses (Current Stats)</h3>
+				<ul class="bott_creditline">
+					<li>
+						<strong>Rp69,043,284</strong>
+					</li>
+				</ul>    
+            </div>--><!-- .col_3-3 -->
+
+            <!--<div class="clearboth"></div>
+      	-->
+
+        <div class="foot_logos">
+			<!--<hr style="background:#365677; height:2px; margin-bottom:2px;">
+			<hr style="background:#365677; margin-top:0;">
+			<h6 style="margin-top:20px; margin-bottom:0;">As seen on:</h6>
+			<img style="margin-bottom:0;" src="/images/foot_logo_yahoo.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_thebusinesstimes.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_straitstimes.png">
+			<img style="margin-bottom:0;" src="/images/foot_logo_thesundaytimes.png">
+            <div class="empty"></div>
+            <img src="/images/foot_logo_zaobao.png" height="60">
+            <img src="/images/foot_logo_capital958.png" height="70">
+            <img src="/images/foot_logo_938live.png" height="70">
+			<img src="/images/foot_logo_e27.png">
+			<img src="/images/foot_logo_talkingpoint.png">
+            <img src="/images/foot_logo_theedge.png" height="70">
+            <img src="/images/foot_logo_dealstreetasia.png">
+			<img src="/images/foot_logo_crowdfunders.png">
+			<img src="/images/foot_logo_crowdfundinsider.png" height="70">
+			<img src="/images/foot_logo_khmertimes.png" height="70">
+			<img src="/images/foot_logo_theasianbanker.png" height="70">
+			<img src="/images/foot_logo_notey.png" height="70">
+			<img src="/images/foot_logo_mynewsdesk.png" height="70">
+            <img src="/images/foot_logo_dna.png" height="70">
+
+			<hr style="background:#365677; margin-bottom:0;">
+			<hr style="background:#365677; height:2px; margin-top:2px;">-->
+			
+			        </div><!-- .foot_logos -->
+        
+        <div class="clearboth"></div>
+        
+    </div><!-- .wrapper -->
+
+    <!--<div class="footer">
+        <div class="wrapper">
+            <div class="left">
+                &copy; Copyright 2021 PT Sinergi Mitra Finansial. All Rights Reserved.
+            </div>
+
+            <div class="right">
+                <a href="/privacy-policy">Privacy Policy</a> |
+                <a href="/terms-of-use">Terms of Use</a> |
+                <a href="/faq">FAQ</a> |
+                Find Us: <a href="#" target="_blank"><i class="fa fa-facebook-square"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-instagram"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-twitter-square"></i></a> &nbsp;<a href="#" target="_blank"><i class="fa fa-linkedin-square"></i></a>
+            </div>
+
+            <div class="clearboth"></div>
+
+            <div class="licenceno">
+                Regulated by Otoritas Jasa Keuangan (OJK)
+            </div>
+        </div>
+    </div>--><!-- .footer -->
+
+    <div class="footer-homepage">
+        <div class="wrapper">
+            <div class="left">
+                <a href="/" class="logo left"><img src="/images/logo_seedin.svg?t=1.61" height="80"></a>
+                <br><br><br>
+                &copy; Copyright 2021 PT Sinergi Mitra Finansial. All Rights Reserved.
+            </div>
+
+            <div class="right">
+                Follow us on social media                <br>
+                <a href="#" target="_blank"><img src="/images/kredble/icon-facebook.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-instagram.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-twitter.png" height="30"></a> &nbsp;<a href="#" target="_blank"><img src="/images/kredble/icon-linkedin.png" height="30"></a>
+            </div>
+
+            <hr class="hr-img-footer">
+        </div>
+    </div>
+
+</div><!-- .page_bott -->
+
+<div class="fixedbg"></div>
+
+<a href="#0" class="backtop">Top</a>
+
+<div id="msgBox" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Message</h4>
+            </div>
+            <div class="modal-body">
+
+            </div>
+            <div class="modal-footer">
+                <span class="addition-text-left " style="float: left" ></span>
+                <button type="button" class="btn btn-primary ok" data-dismiss="modal">OK</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="msgBoxConfirm" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Message</h4>
+            </div>
+            <div class="modal-body">
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-success yes">Yes</button>
+                <button type="button" class="btn btn-gray no">No</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="msgBoxProcessing" class="modal fade" role="dialog" style="display: none;z-index:9999999">
+    <div class="modal-dialog" style="width: 400px">
+        <div class="modal-content">
+            <div class="modal-body">
+                Processing! <i class="fa fa-spinner fa-spin"></i>
+            </div>
+        </div>
+
+    </div>
+</div>
+ 
+
+<div id="module_otp_dialog" class="modal fade" role="dialog" style="display: none;z-index: 99999;">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button class="close" data-dismiss="modal" type="button">×</button>
+                <h6 class="modal-title">One Time Password</h6>
+            </div>
+            
+            <div class="modal-body">
+                <div class="form_group message">
+
+                    <div>
+                        Please enter the One-Time-Password that will be sent to <span class="otpMobile"></span> shortly
+                    </div>
+                    <br />
+                    <div class="module_otp_server_response" style="text-align: left;"> </div>
+                    <label>Enter OTP</label>
+                    <input  class="module_otp_code" type="password"  />
+                   <br />
+                   <i>Click <a href="javascript:void(0)" class="moddule_otp_resend" >here</a> to resend OTP.</i>
+                </div><!-- .form_group -->
+            </div>
+
+            <div class="modal-footer">
+                <div class="buttons">       
+                    <a  class="btn btn_blue moddule_otp_proceed"><i class="fa fa-spinner spin inline-ajax-loader"></i> Proceed</a>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+<div  id="otpModal" class="modal fade" role="dialog" style="display: none;z-index:9999999;" >
+    <div class="modal-dialog" style="width: 400px">
+      <div class="modal-content">
+        <div class="modal-header">
+            <h3>Enter OTP</h3>
+        </div>
+        <div class="modal-body">
+            <div>You will receive a One Time Password on your mobile shortly</div> <br>
+            <div id="otp_server_response" style="margin-bottom: 5px"></div>
+            <div class="text-center">
+                <input name="otp_code" id="otp_code" type="password" class="form-control text-center"   />
+            </div>
+            <br>
+        </div>
+        <div class=" modal-footer"> 
+            <button id="otp_resend" class="btn btn-warning small "> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-resend" class="inline-ajax-loader " height="15">
+                <span >Resend Code</span>
+            </button>
+
+            <button id="otp_proceed" class="btn btn-primary small"> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-proceed" class="inline-ajax-loader" height="15">
+                Proceed            </button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div  id="passwordModal" class="modal fade" role="dialog" style="display: none;z-index:9999999;" >
+    <div class="modal-dialog" style="width: 400px">
+      <div class="modal-content">
+        <div class="modal-header">
+            <h3>Enter Password</h3>
+        </div>
+        <div class="modal-body">
+            <div id="password_server_response" style="margin-bottom: 5px"></div>
+            <div class="text-center">
+                <input name="password" id="password" type="password" class="form-control text-center"   />
+            </div>
+            <br>
+        </div>
+        <div class=" modal-footer"> 
+            <button id="password_proceed" class="btn btn-primary small"> 
+                <img src="/images/loader.svg" id="inline-ajax-loader-proceed" class="inline-ajax-loader" height="15">
+                Proceed            </button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div id="prepareDocusign" class=" modal fade" role="dialog" style="display: none; z-index: 99999 !important">  
+    <div class="modal-dialog">
+        <div class="modal-content" style="padding:45px">
+                       
+            <div class="modal-body form-inline text-center">
+
+                <h2>Preparing Contract.</h2>
+                <img src="/images/loader.svg">
+                
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+
+
+<div id="_modals_"></div>
+
+
+
+	
+
+<link rel="stylesheet" href="/asset/css/flag-icon.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/style.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/custom.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/font-awesome.min.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/responsive.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/css/system.css?t5.09"  type="text/css" media="screen" />
+
+<link rel="stylesheet" href="/asset/fonts/custom_fonts.min.css?t5.09"  type="text/css" media="screen" />
+
+<script src="/asset/js/main.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery-migrate-1.2.1.js?t5.09" type="text/javascript"></script>
+
+<script>    	
+ 
+    $(window).load(function (){ 
+
+        $(window).scroll(function (event) {
+            var scroll = $(window).scrollTop();
+
+            $('.calc_form input').click(function(){
+                $(window).scrollTop( scroll );               
+            });
+
+        });
+
+        if( $('.tips').length > 0 && $.tooltipster ){
+			$('.tips').tooltipster({
+				offsetY: 2,
+				contentAsHTML: true,
+			}); 
+        }
+
+    });
+</script>
+
+<link rel="stylesheet" href="/asset/plugin/lightbox/nivo-lightbox.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/lightbox/default.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/slider/default.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/slider/nivo-slider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/bxslider2/jquery.bxslider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/popup/confirm.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/bootstro/bootstro.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/colorbox2/css/colorbox.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/colorbox2/css/popup.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/flexslider/css/flexslider.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/tooltipster/tooltipster.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/EasyAutocomplete-1.3.5/easy-autocomplete.min.css?t5.09"  type="text/css" media="screen" />
+<link rel="stylesheet" href="/asset/plugin/EasyAutocomplete-1.3.5/easy-autocomplete.themes.min.css?t5.09"  type="text/css" media="screen" />
+<script src="/asset/plugin/routie/routie.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/lightbox/nivo-lightbox.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/slider/jquery.nivo.slider.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bxslider2/jquery.bxslider.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/popup/jquery.simplemodal.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstro.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstrap-tooltip.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/bootstro/bootstrap-popover.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/navscroll/jquery.hashchange.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/navscroll/jquery.malihu.PageScroll2id.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/expand/expand.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/colorbox2/jquery.colorbox.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/colorbox2/jquery.popup.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/jquery.scrollTo-1.4.12/jquery.scrollTo.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/backtop/backtop.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/flexslider/jquery.flexslider.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/scrollup/scroll-up-bar.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/tooltipster/jquery.tooltipster.js?t5.09" type="text/javascript"></script>
+<script src="/asset/plugin/EasyAutocomplete-1.3.5/jquery.easy-autocomplete.min.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/jquery-scrolltofixed.js?t5.09" type="text/javascript"></script>
+<script src="/asset/js/lib.js?t5.09" type="text/javascript"></script>
+ 
+<script> 
+
+var fbLoginCallback = function(json) {
+	if (json.success=='1'){
+        window.location.href = app.urlsite + 'account';
+	} else {
+		modAlert(json.error);
+	}
+};
+
+var fb_login = function(){
+	var newwindow=window.open(app.urlsite + 'site/fblogin','Facebook Login','height=500,width=700');
+	
+	if (window.focus) {
+		newwindow.focus();
+	}
+
+	return false;		   
+}			
+
+$(".btn_loginfb").click(function(e){
+	e.preventDefault();
+	fb_login();
+});
+
+$(function(){
+
+    // IF redirect cookie detected 
+    if( $.cookie('_redirect') != undefined  ){
+        var _r = $.cookie('_redirect');
+        $.removeCookie('_redirect',{path:'/'});
+        window.location.href = _r;
+    }
+
+    // Show login if hash detected
+    // this is use if in case the user session expired then it redirects to login page 
+    if( openLoginModal == true && app.is_guest ){
+        modLogin(null,'')
+    }
+
+});
+
+</script>
+
+
+<div id='prompt_notice' class="prompt" style="display:none"> 
+    <div class='header'></div>
+    <div class='message textleft'>
+        <h2>We have officially shifted our corporate banking services to Bank CIMB Niaga.</h2>
+        Please direct all new top up and funding to the bank details as shown below with effect from <u>16th February 2016</u>.<br><br>
+        
+        <table width="100%">
+                    <tr>
+                <td width="160">Clients_Account_Bank:</td>
+                <td><b>Bank CIMB Niaga</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Address:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Account Name:</td>
+                <td><b>PT. SINERGI MITRA FINANSIAL – CLIENT'S ESCROW</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Account No:</td>
+                <td><b>800161852300</b></td>
+            </tr>
+                    <tr>
+                <td width="160">Swift Code:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Branch Code:</td>
+                <td><b></b></td>
+            </tr>
+                    <tr>
+                <td width="160">Bank Code:</td>
+                <td><b></b></td>
+            </tr>
+                </table>
+    </div>
+</div>
+
+
+    <div class="remodal" data-remodal-id="pop_tour_end" id="pop_tour_end" data-remodal-options="hashTracking: false, closeOnOutsideClick: false, closeOnEscape:false">
+        <h5>Thanks for coming!</h5>
+        <p style="padding:0 15%;">Now, please click here to begin your Kredible member registration.</p>
+        <div class="clearboth"></div>
+        
+        <img src="/images/tour_arrow.png">
+    
+        <div class="btn_cont">
+            <a href="/register" class="btn btn_tourgold" style="text-transform:uppercase;">Register as a Kredible member now</a>
+        </div>
+        <div class="clearboth"></div><br>
+        
+        <img src="/images/tour_guy02.svg" class="tour_guy02">
+    </div>
+
+
+    
+    <script>
+    
+        $(document).ready(function() {
+            $('#signOut').bind('click', function(e) {
+                e.preventDefault();
+
+                setTimeout(function () {
+					window.location.href = app.urlsite + '?logout';
+
+				},500);
+                
+                return false;
+            });
+        });
+    </script>
+    
+    <script>
+		
+	</script>
+
+			<script src='https://www.google.com/recaptcha/api.js'></script>
+	
+            <script type="text/javascript">
+                (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+                m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+                })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+                ga('create',  "UA-56890345-1"  , 'auto');
+                                ga('send', 'pageview');
+        </script>
+    
+<script type="text/javascript" src="/asset/plugin/bootstrap/js/bootstrap.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap/js/bootstrap-toggle.min.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap-datepicker/js/bootstrap-datepicker.min.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/bootstrap-slider/dist/bootstrap-slider.js?t5.09"></script>
+<script type="text/javascript" src="/asset/plugin/remodal/jquery.remodal.js?t5.09"></script>
+<script type="text/javascript" src="/asset/js/jquery.cookie.js?t5.09"></script>
+</body>
+</html>
